@@ -1,0 +1,1384 @@
+/* Field Story: Likii North. All rules are scoped under .sg-likii.
+   The story is led by altitude and the time of day: the altimeter climbs with the reader,
+   and the page takes the colour of the sky at the reading clock. */
+
+/* Tokens */
+.sg-likii {
+  --color-bg: #f4f3ec;
+  --color-surface: #fcfbf6;
+  --color-text: #1c2421;
+  --color-divider: #d8d9cf;
+  --color-muted: #59615a;
+  --color-neutral-400: #b8bcb1;
+  --color-accent: #1d5ca3;
+  --color-accent-ink: #164a85;
+  --color-heath: #9a6418;
+  --color-bike: #10540d;
+  --color-foot: #c95d17;
+  --slope-ink: #ffffff;
+  --sky-top: #1f5fb4;
+  --sky-bottom: #a8cbea;
+  --sky-dark: 0;
+  --font-heading: "Forta", "Jost", system-ui, sans-serif;
+  --font-body: "Jost", system-ui, sans-serif;
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+  --shadow-sm: 0 1px 2px rgba(28, 36, 33, 0.08);
+  --shadow-md: 0 2px 10px rgba(28, 36, 33, 0.12);
+  --shadow-lg: 0 10px 30px rgba(28, 36, 33, 0.16);
+  --pad: clamp(20px, 5vw, 48px);
+  --reserve: 0px;
+}
+
+html[data-theme="dark"] .sg-likii {
+  --color-bg: #151a19;
+  --color-surface: #1e2523;
+  --color-text: #e8ebe4;
+  --color-divider: #333c39;
+  --color-muted: #a9b1aa;
+  --color-neutral-400: #56605b;
+  --color-accent: #82b2e8;
+  --color-accent-ink: #a9cbf2;
+  --color-heath: #d9a457;
+  --color-bike: #8fcf86;
+  --color-foot: #ef9a5f;
+  --slope-ink: #151a19;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 2px 10px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Night at the gate. story.js sets is-night while the reading clock is between dusk and dawn. */
+.sg-likii.is-night {
+  --color-bg: #0e1630;
+  --color-surface: #172242;
+  --color-text: #e6ebf5;
+  --color-divider: #2c3a60;
+  --color-muted: #a9b5cd;
+  --color-neutral-400: #3d4c74;
+  --color-accent: #9cc2f0;
+  --color-accent-ink: #bcd6f6;
+  --color-heath: #e0b36b;
+  --color-bike: #9fd69a;
+  --slope-ink: #0e1630;
+}
+
+/* Page ground */
+.sg-likii {
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+  padding-bottom: 120px;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.65;
+  text-wrap: pretty;
+  transition: background-color 1.2s ease, color 1.2s ease;
+}
+
+/* A wash of the current sky at the top of the viewport, and stars at night. */
+.sg-likii::before,
+.sg-likii::after {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: -1;
+  height: 70vh;
+  pointer-events: none;
+}
+
+.sg-likii::before {
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--sky-bottom) 26%, transparent), transparent);
+  opacity: calc(1 - var(--sky-dark) * 0.6);
+  transition: opacity 1.2s ease;
+}
+
+html[data-theme="dark"] .sg-likii::before {
+  opacity: calc(0.3 - var(--sky-dark) * 0.3);
+}
+
+.sg-likii::after {
+  height: 55vh;
+  opacity: var(--sky-dark);
+  background-image:
+    radial-gradient(1.4px 1.4px at 12% 18%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 27% 8%, #fff 50%, transparent 51%),
+    radial-gradient(1.2px 1.2px at 41% 26%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 58% 12%, #fff 50%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 71% 30%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 84% 9%, #fff 50%, transparent 51%),
+    radial-gradient(1.2px 1.2px at 93% 22%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 6% 40%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 35% 44%, #fff 50%, transparent 51%),
+    radial-gradient(1.3px 1.3px at 66% 46%, #fff 50%, transparent 51%);
+  transition: opacity 1.2s ease;
+}
+
+.sg-likii *,
+.sg-likii *::before,
+.sg-likii *::after {
+  box-sizing: border-box;
+}
+
+.sg-likii a {
+  color: var(--color-accent-ink);
+  text-underline-offset: 3px;
+}
+
+.sg-likii__body a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.sg-likii a:focus-visible,
+.sg-likii video:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}
+
+.sg-likii h1,
+.sg-likii h2,
+.sg-likii h3 {
+  color: inherit;
+  font-family: var(--font-heading);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.05;
+}
+
+.sg-likii img,
+.sg-likii video {
+  max-width: 100%;
+}
+
+.sg-likii__kicker,
+.sg-likii__card-kicker {
+  color: var(--color-accent);
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+/* Hero: the moment at the top, full bleed. */
+.sg-likii__hero {
+  position: relative;
+  display: grid;
+  min-height: min(92vh, 920px);
+  color: #fff;
+  background: #1b2b45;
+}
+
+.sg-likii__hero-image {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.sg-likii__hero-text {
+  position: relative;
+}
+
+.sg-likii__hero-image picture,
+.sg-likii__hero-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 40%;
+}
+
+.sg-likii__hero-text {
+  align-self: end;
+  width: 100%;
+  padding: 24vh var(--pad) clamp(32px, 5vw, 64px);
+  background: linear-gradient(to top, rgba(10, 20, 36, 0.82), rgba(10, 20, 36, 0.45) 45%, transparent);
+}
+
+.sg-likii__hero-text > * {
+  max-width: 980px;
+  margin-inline: auto;
+}
+
+.sg-likii__hero .sg-likii__kicker {
+  display: block;
+  color: #cfe2f7;
+}
+
+.sg-likii__title {
+  margin: 14px auto 0;
+  font-size: clamp(42px, 6.2vw, 92px);
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+}
+
+.sg-likii__subtitle {
+  margin: 18px auto 0;
+  font-size: clamp(18px, 2vw, 23px);
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Ledger: the real elevation profile of both days, with the four steps of the climb below it. */
+.sg-likii__ledger {
+  padding: clamp(28px, 4vw, 48px) var(--pad) 8px;
+}
+
+.sg-likii__profile {
+  max-width: 980px;
+  margin: 0 auto 22px;
+}
+
+.sg-likii__spark {
+  position: relative;
+  height: clamp(110px, 16vw, 170px);
+  margin: 0 52px 0 0;
+}
+
+.sg-likii__spark-svg {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.sg-likii__spark-area {
+  fill: var(--color-accent);
+  opacity: 0.1;
+}
+
+.sg-likii__spark-line {
+  fill: none;
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.sg-likii__spark-line.is-ride {
+  stroke: var(--color-bike);
+}
+
+.sg-likii__spark-line.is-hike {
+  stroke: var(--color-foot);
+}
+
+.sg-likii__spark-grid {
+  position: absolute;
+  left: 0;
+  right: -52px;
+  border-top: 1px dashed var(--color-divider);
+  color: var(--color-muted);
+  font-size: 11px;
+  line-height: 1;
+  text-align: right;
+  padding-top: 3px;
+  font-variant-numeric: tabular-nums;
+}
+
+.sg-likii__spark-sprite {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+/* Map icons from the app (Maki). The same icon marks a place on the profile and in the list. */
+.sg-likii__spark-mark,
+.sg-likii__climb-icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 6px;
+  border-radius: 50%;
+  background: var(--color-text);
+  color: var(--color-bg);
+  fill: currentColor;
+}
+
+.sg-likii__spark-mark svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.sg-likii__spark-mark {
+  position: absolute;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 3px var(--color-bg);
+}
+
+/* How each stretch was travelled: an icon just above the slope, in the colour of its line. */
+.sg-likii__spark-slope {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  width: 24px;
+  height: 24px;
+  padding: 4px;
+  border-radius: 50%;
+  background: var(--color-bike);
+  transform: translate(-50%, calc(-100% - 7px));
+  box-shadow: 0 0 0 2px var(--color-bg);
+}
+
+.sg-likii__spark-slope.is-hike {
+  background: var(--color-foot);
+}
+
+/* The ink is set on the svg itself: a theme rule gives every svg the text colour. White on the dark
+   day colours, dark on the light night colours. */
+.sg-likii__spark-slope svg {
+  display: block;
+  width: 15px;
+  height: 15px;
+  fill: var(--slope-ink);
+}
+
+/* On a narrow profile the climb from Old Moses is too short for an icon: keep the hiker on the
+   descent, below the line, and make the icons smaller. */
+@media (max-width: 599px) {
+  .sg-likii__spark-slope.is-wide-only {
+    display: none;
+  }
+  /* Below the line, clear of the summit mark. */
+  .sg-likii__spark-slope.is-hike {
+    transform: translate(-50%, 7px);
+  }
+  .sg-likii__spark-slope {
+    width: 20px;
+    height: 20px;
+    padding: 3px;
+  }
+  .sg-likii__spark-slope svg {
+    width: 13px;
+    height: 13px;
+  }
+  .sg-likii__spark-mark {
+    width: 26px;
+    height: 26px;
+    padding: 5px;
+  }
+  .sg-likii__spark-mark svg {
+    width: 15px;
+    height: 15px;
+  }
+}
+
+.sg-likii__climb {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 18px;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.sg-likii__climb > div {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 10px;
+  align-items: start;
+  align-content: start;
+}
+
+.sg-likii__climb-icon {
+  grid-row: span 2;
+  box-sizing: border-box;
+}
+
+.sg-likii__climb dt {
+  color: var(--color-muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.sg-likii__climb dd {
+  margin: 0;
+  font-size: clamp(17px, 1.8vw, 21px);
+  font-weight: 600;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 760px) {
+  .sg-likii__climb {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.sg-likii__byline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  max-width: 980px;
+  margin: 28px auto 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-divider);
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.sg-likii__byline strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+/* Body and chapters. Each section is a grid with content, wide and full columns. */
+.sg-likii__body {
+  padding-top: 24px;
+}
+
+@media (min-width: 1200px) {
+  /* Room on the left for the altimeter. */
+  .sg-likii {
+    --reserve: 220px;
+  }
+}
+
+.sg-likii__section,
+.sg-likii__body {
+  --content: min(680px, 100%);
+}
+
+.sg-likii__section {
+  display: grid;
+  grid-template-columns:
+    [full-start] minmax(var(--pad), 1fr)
+    [wide-start] minmax(0, 190px)
+    [content-start] min(680px, calc(100% - 2 * var(--pad))) [content-end]
+    minmax(0, 190px) [wide-end]
+    minmax(var(--pad), 1fr) [full-end];
+  padding-left: var(--reserve);
+  padding-block: clamp(40px, 7vw, 88px) 8px;
+}
+
+.sg-likii__section > * {
+  grid-column: content;
+  min-width: 0;
+}
+
+.sg-likii__section > figure.kg-width-wide,
+.sg-likii__section > .sg-likii__grid,
+.sg-likii__section > .sg-likii__cards,
+.sg-likii__section > .sg-likii__tickets {
+  grid-column: wide;
+}
+
+.sg-likii__section > figure.kg-width-full {
+  grid-column: full;
+}
+
+.sg-likii__chapter-head {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.sg-likii__numeral {
+  color: var(--color-accent);
+  font-family: var(--font-heading);
+  font-size: 15px;
+  letter-spacing: 0.2em;
+}
+
+.sg-likii__numeral::before {
+  content: "";
+  display: inline-block;
+  width: 40px;
+  height: 2px;
+  margin-right: 12px;
+  vertical-align: middle;
+  background: currentColor;
+}
+
+.sg-likii__body h2 {
+  margin: 0;
+  font-size: clamp(36px, 5.2vw, 64px);
+  text-wrap: balance;
+}
+
+.sg-likii__body h3 {
+  margin: 1.6em 0 0.4em;
+  font-size: 26px;
+}
+
+.sg-likii__body p,
+.sg-likii__body ul,
+.sg-likii__body ol {
+  margin: 0 0 1.05em;
+}
+
+.sg-likii__body .sg-likii__meta,
+.sg-likii__body h2 + p:has(> em:only-child) {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.sg-likii__meta em {
+  font-style: normal;
+}
+
+/* The opening: a flash-forward to the top. */
+.sg-likii__section--lede > p:first-of-type:not(.sg-likii__meta) {
+  font-size: clamp(21px, 2.3vw, 26px);
+  line-height: 1.5;
+}
+
+/* Figures */
+.sg-likii__body figure {
+  margin: 1.4em 0 1.8em;
+}
+
+.sg-likii__body figure img,
+.sg-likii__body figure video {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: var(--radius-md);
+}
+
+.sg-likii__body figure picture {
+  display: block;
+}
+
+.sg-likii__body figure video {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #111a2c;
+}
+
+.sg-likii__section > figure.kg-image-card:not(.kg-width-wide):not(.kg-width-full) {
+  justify-self: center;
+  width: min(100%, 520px);
+}
+
+.sg-likii__body figure.kg-width-full img,
+.sg-likii__body figure.kg-width-full video {
+  border-radius: 0;
+}
+
+.sg-likii__body figcaption {
+  max-width: 680px;
+  margin: 10px auto 0;
+  padding-inline: 4px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+/* The route map has a light basemap. Give it a frame in dark modes. */
+.sg-likii__body img[src*="route-map"] {
+  background: #f4f1e6;
+  border: 1px solid var(--color-divider);
+}
+
+.sg-likii__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 14px;
+  align-items: start;
+  margin: 1.4em 0 1.8em;
+}
+
+.sg-likii__grid.is-portrait {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  max-width: 860px;
+  margin-inline: auto;
+  width: 100%;
+}
+
+.sg-likii__body .sg-likii__grid figure {
+  margin: 0;
+}
+
+/* The verdict */
+.sg-likii__body blockquote {
+  margin: 1.6em 0;
+  padding: 4px 0 4px 22px;
+  border-left: 3px solid var(--color-accent);
+  font-family: var(--font-heading);
+  font-size: clamp(22px, 2.6vw, 30px);
+  line-height: 1.3;
+}
+
+.sg-likii__body blockquote p {
+  margin: 0;
+}
+
+/* Practical section */
+.sg-likii__section--cards {
+  margin-top: 40px;
+  border-top: 1px solid var(--color-divider);
+}
+
+.sg-likii__kicker--block {
+  margin: 0 0 8px;
+}
+
+.sg-likii__section--cards h2 + p {
+  color: var(--color-muted);
+}
+
+.sg-likii__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 16px;
+  margin: 1.2em 0 0;
+}
+
+.sg-likii__card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 20px 16px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-divider);
+  border-top: 3px solid var(--color-accent);
+  border-radius: var(--radius-lg);
+}
+
+.sg-likii__body .sg-likii__card h3.sg-likii__card-kicker {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.sg-likii__body .sg-likii__card-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 23px;
+  line-height: 1.15;
+}
+
+.sg-likii__card-title strong {
+  font-weight: 400;
+}
+
+.sg-likii__body .sg-likii__card p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.55;
+}
+
+.sg-likii__body .sg-likii__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.sg-likii__tag {
+  padding: 3px 10px;
+  color: var(--color-accent-ink);
+  background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.sg-likii__section--colophon {
+  padding-top: 32px;
+}
+
+.sg-likii__section--colophon hr {
+  width: 80px;
+  margin: 0 0 18px;
+  border: 0;
+  border-top: 2px solid var(--color-divider);
+}
+
+.sg-likii__body .sg-likii__section--colophon p {
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ---------------------------------------------------------------------------
+   Altimeter. A bar at the bottom of small screens, a panel on the left of wide screens. */
+.sg-likii__alt {
+  position: fixed;
+  left: 10px;
+  right: 10px;
+  bottom: calc(10px + env(safe-area-inset-bottom));
+  z-index: 30;
+  display: grid;
+  grid-template-columns: 50px auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  padding: 6px 12px 6px 6px;
+  color: var(--color-text);
+  background: color-mix(in srgb, var(--color-surface) 90%, transparent);
+  border: 1px solid var(--color-divider);
+  border-radius: 8px;
+  box-shadow: var(--shadow-lg);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity 0.4s ease, transform 0.4s ease, visibility 0s linear 0.4s, background-color 1.2s ease, color 1.2s ease;
+}
+
+.sg-likii.is-ready.is-live .sg-likii__alt {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition: opacity 0.4s ease, transform 0.4s ease, visibility 0s, background-color 1.2s ease, color 1.2s ease;
+}
+
+.sg-likii__alt-sky {
+  position: relative;
+  overflow: hidden;
+  height: 50px;
+  border-radius: 5px;
+  background: linear-gradient(to bottom, var(--sky-top), var(--sky-bottom));
+  transition: background 1.2s ease;
+}
+
+.sg-likii__alt-stars {
+  position: absolute;
+  inset: 0;
+  opacity: var(--sky-dark);
+  background-image:
+    radial-gradient(1px 1px at 20% 30%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 70% 20%, #fff 50%, transparent 51%),
+    radial-gradient(1.2px 1.2px at 45% 55%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 85% 60%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 10% 75%, #fff 50%, transparent 51%);
+}
+
+.sg-likii__alt-sun,
+.sg-likii__alt-moon {
+  position: absolute;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  transition: left 0.6s ease, bottom 0.6s ease, opacity 0.6s ease;
+}
+
+.sg-likii__alt-sun {
+  left: 50%;
+  bottom: 40%;
+  width: 12px;
+  height: 12px;
+  background: #ffd56a;
+  box-shadow: 0 0 10px 3px rgba(255, 213, 106, 0.55);
+}
+
+/* The moon was a few days past full on 27 November 2026. */
+.sg-likii__alt-moon {
+  right: 16%;
+  top: 18%;
+  width: 11px;
+  height: 11px;
+  background: #f4f1e4;
+  box-shadow: inset -3px 0 0 rgba(14, 22, 48, 0.55), 0 0 8px rgba(244, 241, 228, 0.5);
+  opacity: calc((var(--sky-dark) - 0.5) * 2);
+}
+
+.sg-likii__alt-icon {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.45));
+}
+
+.sg-likii__alt-icon svg {
+  display: none;
+  width: 24px;
+  height: 24px;
+}
+
+.sg-likii__alt[data-mode="bike"] .is-bike,
+.sg-likii__alt[data-mode="camp"] .is-camp,
+.sg-likii__alt[data-mode="foot"] .is-foot {
+  display: block;
+}
+
+.sg-likii__alt-read {
+  display: grid;
+  line-height: 1.2;
+}
+
+.sg-likii__alt-ele {
+  font-size: 21px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.sg-likii__alt-clock,
+.sg-likii__alt-zone {
+  color: var(--color-muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.sg-likii__alt-zone {
+  display: none;
+}
+
+.sg-likii__alt-chart {
+  position: relative;
+  height: 40px;
+}
+
+.sg-likii__alt-chart svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.sg-likii__band { opacity: 0.55; }
+.sg-likii__band.is-lower { fill: #e8dfc8; }
+.sg-likii__band.is-forest { fill: #c9dcc0; }
+.sg-likii__band.is-heath { fill: #e3d5b0; }
+.sg-likii__band.is-moorland { fill: #d8d2c2; }
+
+html[data-theme="dark"] .sg-likii__band,
+.sg-likii.is-night .sg-likii__band {
+  opacity: 0.16;
+}
+
+.sg-likii__area {
+  fill: var(--color-text);
+  opacity: 0.08;
+}
+
+.sg-likii__area.is-done {
+  fill: var(--color-accent);
+  opacity: 0.35;
+}
+
+.sg-likii__line {
+  fill: none;
+  stroke: var(--color-text);
+  stroke-width: 1.5;
+}
+
+.sg-likii__leg-mark {
+  stroke: var(--color-muted);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+}
+
+.sg-likii__alt-dot {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  width: 11px;
+  height: 11px;
+  border: 2px solid var(--color-surface);
+  border-radius: 50%;
+  background: var(--color-foot);
+  transform: translate(-50%, -50%);
+  transition: left 0.25s linear, top 0.25s linear;
+}
+
+.sg-likii__alt[data-mode="bike"] .sg-likii__alt-dot { background: var(--color-bike); }
+.sg-likii__alt[data-mode="camp"] .sg-likii__alt-dot { background: var(--color-accent); }
+
+@media (max-width: 420px) {
+  .sg-likii__alt {
+    grid-template-columns: 44px auto minmax(0, 1fr);
+    gap: 10px;
+  }
+  .sg-likii__alt-sky {
+    height: 44px;
+  }
+  .sg-likii__alt-ele {
+    font-size: 19px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .sg-likii__alt {
+    left: 20px;
+    right: auto;
+    top: 50%;
+    bottom: auto;
+    width: 190px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 10px 10px 14px;
+    transform: translate(-8px, -50%);
+  }
+  .sg-likii.is-ready.is-live .sg-likii__alt {
+    transform: translate(0, -50%);
+  }
+  .sg-likii__alt-sky {
+    height: 96px;
+  }
+  .sg-likii__alt-icon {
+    place-items: end start;
+    padding: 0 0 8px 10px;
+  }
+  .sg-likii__alt-ele {
+    font-size: 27px;
+  }
+  .sg-likii__alt-clock,
+  .sg-likii__alt-zone {
+    font-size: 13px;
+  }
+  .sg-likii__alt-zone {
+    display: block;
+    color: var(--color-heath);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .sg-likii__alt-chart {
+    height: 150px;
+  }
+}
+
+/* Leave room for the altimeter bar under the last lines on small screens. */
+@media (max-width: 1199px) {
+  .sg-likii {
+    padding-bottom: 160px;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   App cards (from the Satima story, renamed). */
+/* The trail ticket and the park card sit side by side on wide screens and stack on narrow screens. */
+.sg-likii__tickets {
+  display: grid;
+  gap: 24px;
+  align-items: start;
+  max-width: 1100px;
+  margin-top: 24px;
+}
+
+@media (min-width: 900px) {
+  .sg-likii__tickets {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 360px);
+  }
+}
+
+.sg-likii__ticket {
+  display: flex;
+  color: var(--color-text);
+  text-decoration: none;
+  filter: drop-shadow(var(--shadow-sm));
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.sg-likii__body a.sg-likii__ticket,
+.sg-likii__body a.sg-likii__ticket:hover {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.sg-likii__ticket:hover {
+  transform: translateY(-2px);
+  filter: drop-shadow(var(--shadow-md));
+}
+
+.sg-likii__ticket:hover .sg-likii__ticket-stub {
+  background: #0b3f09;
+}
+
+.sg-likii__ticket:active {
+  transform: translateY(0);
+}
+
+/* Main part. Two notches at the perforation make a full circle with the stub notches. */
+.sg-likii__ticket-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 22px 26px 20px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-divider);
+  border-right: 2px dashed var(--color-neutral-400);
+  border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+  -webkit-mask-image:
+    radial-gradient(circle 13px at 100% 0, transparent 98%, #000 100%),
+    radial-gradient(circle 13px at 100% 100%, transparent 98%, #000 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(circle 13px at 100% 0, transparent 98%, #000 100%),
+    radial-gradient(circle 13px at 100% 100%, transparent 98%, #000 100%);
+  mask-composite: intersect;
+}
+
+.sg-likii__ticket-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.sg-likii__body .sg-likii__ticket-kicker {
+  margin: 0;
+  color: var(--color-accent);
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.sg-likii__ticket-serial {
+  color: var(--color-muted);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.sg-likii__body .sg-likii__ticket-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(24px, 3.2vw, 38px);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1.05;
+  text-wrap: pretty;
+}
+
+.sg-likii__ticket-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 14px 20px;
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-divider);
+}
+
+.sg-likii__ticket-fields > div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.sg-likii__ticket-fields dt {
+  color: var(--color-muted);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.sg-likii__ticket-fields dd {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.sg-likii__body .sg-likii__ticket-note {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Tear-off stub */
+.sg-likii__ticket-stub {
+  flex: 0 0 108px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 0;
+  background: var(--color-bike);
+  color: var(--color-bg);
+  border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+  transition: background 0.25s ease;
+  -webkit-mask-image:
+    radial-gradient(circle 13px at 0 0, transparent 98%, #000 100%),
+    radial-gradient(circle 13px at 0 100%, transparent 98%, #000 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(circle 13px at 0 0, transparent 98%, #000 100%),
+    radial-gradient(circle 13px at 0 100%, transparent 98%, #000 100%);
+  mask-composite: intersect;
+}
+
+.sg-likii__ticket-stub-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-family: var(--font-heading);
+  font-size: 22px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.sg-likii__ticket-barcode {
+  width: 36px;
+  flex: 1 1 auto;
+  min-height: 60px;
+  max-height: 140px;
+  opacity: 0.85;
+  background: repeating-linear-gradient(
+    180deg,
+    currentColor 0 2px, transparent 2px 5px,
+    currentColor 5px 6px, transparent 6px 10px,
+    currentColor 10px 13px, transparent 13px 16px,
+    currentColor 16px 17px, transparent 17px 21px
+  );
+}
+
+.sg-likii__ticket-stub svg {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 400px) {
+  .sg-likii__ticket-main {
+    padding: 18px 18px 16px;
+  }
+  .sg-likii__ticket-stub {
+    flex-basis: 88px;
+  }
+  .sg-likii__ticket-fields {
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  }
+}
+
+/* Park card. It mirrors the park share page at /links/parks/<id>: brand bar, photo, name, and a stub in the park colour. */
+.sg-likii__park {
+  --park: #0097d0;
+  --park-ink: #20251d;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 420px;
+  color: var(--color-text);
+  text-decoration: none;
+  filter: drop-shadow(var(--shadow-sm));
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.sg-likii__body a.sg-likii__park,
+.sg-likii__body a.sg-likii__park:hover {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.sg-likii__park:hover {
+  transform: translateY(-2px);
+  filter: drop-shadow(var(--shadow-md));
+}
+
+.sg-likii__park:active {
+  transform: translateY(0);
+}
+
+.sg-likii__park-head,
+.sg-likii__park-body {
+  background: var(--color-surface);
+  border: 1px solid var(--color-divider);
+}
+
+.sg-likii__park-head {
+  padding-bottom: 14px;
+  border-top: 8px solid var(--park);
+  border-bottom: 0;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  -webkit-mask-image:
+    radial-gradient(circle 12px at 0 100%, transparent 98%, #000 100%),
+    radial-gradient(circle 12px at 100% 100%, transparent 98%, #000 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(circle 12px at 0 100%, transparent 98%, #000 100%),
+    radial-gradient(circle 12px at 100% 100%, transparent 98%, #000 100%);
+  mask-composite: intersect;
+}
+
+.sg-likii__park-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px 10px 12px;
+}
+
+.sg-likii__park-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.sg-likii__body .sg-likii__park-brand img {
+  display: block;
+  width: 26px;
+  height: 26px;
+  margin: 0;
+  border-radius: 50%;
+  background: #10540d;
+}
+
+.sg-likii__park-tag {
+  padding: 5px 12px;
+  color: var(--park-ink);
+  background: var(--park);
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.sg-likii__body .sg-likii__park-photo {
+  display: block;
+  width: calc(100% - 24px);
+  height: auto;
+  margin: 0 12px;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  background: var(--color-divider);
+}
+
+.sg-likii__park-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 18px 18px;
+  border-top: 2px dashed var(--color-neutral-400);
+  border-bottom: 2px dashed var(--color-neutral-400);
+  -webkit-mask-image:
+    radial-gradient(circle 12px at 0 0, transparent 98%, #000 100%),
+    radial-gradient(circle 12px at 100% 0, transparent 98%, #000 100%),
+    radial-gradient(circle 12px at 0 100%, transparent 98%, #000 100%),
+    radial-gradient(circle 12px at 100% 100%, transparent 98%, #000 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(circle 12px at 0 0, transparent 98%, #000 100%),
+    radial-gradient(circle 12px at 100% 0, transparent 98%, #000 100%),
+    radial-gradient(circle 12px at 0 100%, transparent 98%, #000 100%),
+    radial-gradient(circle 12px at 100% 100%, transparent 98%, #000 100%);
+  mask-composite: intersect;
+}
+
+.sg-likii__park-kicker {
+  color: var(--color-muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.sg-likii__body .sg-likii__park-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 30px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1.05;
+}
+
+.sg-likii__body .sg-likii__park-lede {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.sg-likii__park-stub {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 18px 14px;
+  color: var(--park-ink);
+  background: var(--park);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  -webkit-mask-image:
+    radial-gradient(circle 12px at 0 0, transparent 98%, #000 100%),
+    radial-gradient(circle 12px at 100% 0, transparent 98%, #000 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(circle 12px at 0 0, transparent 98%, #000 100%),
+    radial-gradient(circle 12px at 100% 0, transparent 98%, #000 100%);
+  mask-composite: intersect;
+}
+
+.sg-likii__park-cta {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  letter-spacing: 0.03em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.sg-likii__park-note {
+  font-size: 13px;
+  line-height: 1.45;
+  opacity: 0.85;
+}
+
+.sg-likii__park-serial {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid color-mix(in srgb, var(--park-ink) 22%, transparent);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  line-height: 1.3;
+}
+
+.sg-likii__park-barcode {
+  height: 22px;
+  background: repeating-linear-gradient(
+    90deg,
+    currentColor 0 2px, transparent 2px 5px,
+    currentColor 5px 6px, transparent 6px 10px,
+    currentColor 10px 13px, transparent 13px 16px,
+    currentColor 16px 17px, transparent 17px 21px,
+    currentColor 21px 22px, transparent 22px 24px
+  );
+}
+
+/* The ticket stub text sits on the bike green in every mode. */
+.sg-likii__ticket-stub {
+  color: #f4f3ec;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sg-likii,
+  .sg-likii *,
+  .sg-likii::before,
+  .sg-likii::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

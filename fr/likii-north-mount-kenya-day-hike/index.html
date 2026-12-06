@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>Likii North : une randonnée d’une journée sur le Mount Kenya depuis Sirimon · Savanna Guides</title>
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preload" href="/assets/css/app.css?v=c3279e12f0" as="style" />
+    <link rel="preload" href="/assets/js/manifest.js?v=c3279e12f0" as="script" />
+    <link rel="preload" href="/assets/js/vendor.js?v=c3279e12f0" as="script" />
+    <link rel="preload" href="/assets/js/app.js?v=c3279e12f0" as="script" />
+
+      <link rel="preload" href="/assets/stories/likii-north/story.css?v=c3279e12f0" as="style" />
+  <link rel="modulepreload" href="/assets/stories/likii-north/story.js?v=c3279e12f0" />
+
+
+    <style>
+      /* These font-faces are here to make fonts work if the Ghost instance is installed in a subdirectory */
+
+      /* source-sans-pro-regular */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local('SourceSansPro-Regular'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff2?v=c3279e12f0") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff?v=c3279e12f0") format('woff');
+      }
+
+      /* source-sans-pro-600 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: local('SourceSansPro-SemiBold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff2?v=c3279e12f0") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff?v=c3279e12f0") format('woff');
+      }
+
+      /* source-sans-pro-700 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: local('SourceSansPro-Bold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff2?v=c3279e12f0") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff?v=c3279e12f0") format('woff');
+      }
+
+      /* jost-300-light */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-Light.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-300-lightitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-LightItalic.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-400-book */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-Book.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-400-bookitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-BookItalic.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-500-medium */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-Medium.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-500-mediumitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-MediumItalic.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-600-semi */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-Semi.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-600-semiitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-SemiItalic.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-700-bold */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-Bold.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-700-bolditalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-BoldItalic.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* iconmoon */
+      @font-face {
+        font-family: 'icomoon';
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=c3279e12f0");
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=c3279e12f0#iefix") format('embedded-opentype'),
+        url("/assets/fonts/icomoon/icomoon.ttf?101fc3?v=c3279e12f0") format('truetype'),
+        url("/assets/fonts/icomoon/icomoon.woff?101fc3?v=c3279e12f0") format('woff'),
+        url("/assets/fonts/icomoon/icomoon.svg?101fc3?v=c3279e12f0#icomoon") format('svg');
+      }
+    </style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/css/app.css?v=c3279e12f0" media="screen" />
+
+      <link rel="stylesheet" type="text/css" href="/assets/stories/likii-north/story.css?v=c3279e12f0" media="screen" />
+
+
+    
+
+    <meta name="description" content="Randonner jusqu’à Likii North, sur le versant Sirimon du Mount Kenya, en une journée : itinéraire et trace GPS, temps de parcours, altitude, accès depuis Nairobi ou Nanyuki, et une nuit à l’entrée du parc.">
+    <link rel="icon" href="https://savannaguides.com/content/images/size/w256h256/2025/09/app-icon-min-white.png" type="image/png">
+    <link rel="canonical" href="https://savannaguides.com/fr/likii-north-mount-kenya-day-hike/">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Savanna Guides">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Likii North : le Mount Kenya en une journée">
+    <meta property="og:description" content="Une sortie à vélo depuis Nanyuki, une nuit au clair de lune à Sirimon Gate et une journée limpide sur la lande jusqu’au point de vue de Likii North, à environ 4 050 m d’altitude sur le Mount Kenya.">
+    <meta property="og:url" content="https://savannaguides.com/fr/likii-north-mount-kenya-day-hike/">
+    <meta property="og:image" content="https://savannaguides.com/content/images/2026/12/likii-north-story/hero.jpg">
+    <meta property="article:published_time" content="2026-12-06T08:07:48.000Z">
+    <meta property="article:modified_time" content="2026-12-06T08:07:48.000Z">
+    <meta property="article:tag" content="Trails">
+    <meta property="article:tag" content="Mount Kenya">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Likii North : le Mount Kenya en une journée">
+    <meta name="twitter:description" content="Une sortie à vélo depuis Nanyuki, une nuit au clair de lune à Sirimon Gate et une journée limpide sur la lande jusqu’au point de vue de Likii North, à environ 4 050 m d’altitude sur le Mount Kenya.">
+    <meta name="twitter:url" content="https://savannaguides.com/fr/likii-north-mount-kenya-day-hike/">
+    <meta name="twitter:image" content="https://savannaguides.com/content/images/2026/12/likii-north-story/hero.jpg">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Savanna Guides">
+    <meta name="twitter:label2" content="Filed under">
+    <meta name="twitter:data2" content="Trails, Mount Kenya">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="900">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Savanna Guides",
+        "url": "https://savannaguides.com/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Savanna Guides",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/09/app-icon-min-white-3.png",
+            "width": 1024,
+            "height": 1024
+        },
+        "url": "https://savannaguides.com/author/sgt/",
+        "sameAs": [
+            "https://savannaguides.com/",
+            "https://www.instagram.com/savannaguides"
+        ]
+    },
+    "headline": "Likii North : une randonnée d’une journée sur le Mount Kenya depuis Sirimon · Savanna Guides",
+    "url": "https://savannaguides.com/fr/likii-north-mount-kenya-day-hike/",
+    "datePublished": "2026-12-06T08:07:48.000Z",
+    "dateModified": "2026-12-06T08:07:48.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://savannaguides.com/content/images/2026/12/likii-north-story/hero.jpg",
+        "width": 1200,
+        "height": 900
+    },
+    "keywords": "Trails, Mount Kenya",
+    "description": "Une sortie à vélo depuis Nanyuki, une nuit au clair de lune à Sirimon Gate et une journée limpide sur la lande jusqu’au point de vue de Likii North, à environ 4 050 m d’altitude sur le Mount Kenya.",
+    "mainEntityOfPage": "https://savannaguides.com/likii-north-mount-kenya-day-hike/",
+    "inLanguage": "fr"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.0">
+    <link rel="alternate" type="application/rss+xml" title="Savanna Guides" href="https://savannaguides.com/rss/">
+    
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/sodo-search.min.js" data-key="8d28d3b35d87a2006f6822161a" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/main.css" data-sodo-search="https://savannaguides.com/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://savannaguides.com/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=c3279e12f0"></script><style>:root {--ghost-accent-color: #10540d;}</style>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=c3279e12f0">
+    <style>
+@font-face {
+  font-family: 'Forta';
+  src: url('/assets/fonts/Forta.woff') format('woff');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: normal;
+}
+</style>
+
+<style>
+  h1, h2, h3, h4, h5, h6 { font-family: 'Forta'; }
+</style> 
+
+
+<style>
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.95rem;
+    color: #1d1f1d; /* charcoal */
+  }
+
+  thead {
+    background: #f3f7f0; /* pale savanna green */
+  }
+
+  th, td {
+    padding: 8px 12px;
+    border: 1px solid #d6e2d1; /* desaturated green-gray */
+    text-align: center;
+  }
+
+  th {
+    color: #10540d; /* savanna green */
+    font-weight: 600;
+  }
+
+  tbody tr:hover {
+    background: #f8faf7; /* subtle hover hint */
+  }
+</style>
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-42V9F2RPQ5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-42V9F2RPQ5');
+</script>
+
+    <style>
+      :root {
+        --primary-subtle-color: var(--ghost-accent-color) !important;
+      }
+    </style>
+
+    <script>
+      // @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+      const ghostHost = "https://savannaguides.com"
+      // @license-end
+    </script>
+
+
+
+
+    <script>
+      if (typeof Storage !== 'undefined') {
+        const currentSavedTheme = localStorage.getItem('theme')
+
+        if (currentSavedTheme && currentSavedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark')
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light')
+        }
+      }
+    </script>
+      <link rel="alternate" hreflang="en" href="https://savannaguides.com/likii-north-mount-kenya-day-hike/" />
+    <link rel="alternate" hreflang="de" href="https://savannaguides.com/de/likii-north-mount-kenya-day-hike/" />
+    <link rel="alternate" hreflang="fr" href="https://savannaguides.com/fr/likii-north-mount-kenya-day-hike/" />
+    <link rel="alternate" hreflang="es" href="https://savannaguides.com/es/likii-north-mount-kenya-day-hike/" />
+    <link rel="alternate" hreflang="it" href="https://savannaguides.com/it/likii-north-mount-kenya-day-hike/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://savannaguides.com/zh/likii-north-mount-kenya-day-hike/" />
+    <link rel="alternate" hreflang="x-default" href="https://savannaguides.com/likii-north-mount-kenya-day-hike/" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+  </head>
+  <body class="post-template tag-trails tag-en tag-mount-kenya">
+    
+
+
+
+  
+<header class="m-header with-picture js-header"  data-animate="fade-down">
+  <div class="m-mobile-topbar">
+    <button class="m-icon-button in-mobile-topbar js-open-menu" aria-label="Ouvrir le menu" data-i18n="Open menu" data-i18n-attr="aria-label">
+      <span class="icon-menu" aria-hidden="true"></span>
+    </button>
+      <a href="https://savannaguides.com/fr/" class="m-logo sg-brand in-mobile-topbar">
+        <span class="sg-brand__mark">
+          <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+        </span>
+        <span class="sg-brand__wordmark">Savanna Guides</span>
+      </a>
+    <button class="m-icon-button in-mobile-topbar js-open-search"  aria-label="Ouvrir la recherche" data-i18n="Open search" data-i18n-attr="aria-label">
+      <span class="icon-search" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <div class="m-menu js-menu">
+    <button class="m-icon-button outlined as-close-menu js-close-menu" aria-label="Fermer le menu" data-i18n="Close menu" data-i18n-attr="aria-label">
+      <span class="icon-close"></span>
+    </button>
+    <div class="m-menu__main">
+      <div class="l-wrapper">
+        <div class="m-nav js-main-nav">
+          <nav class="m-nav__left js-main-nav-left" role="navigation" aria-label="Menu principal" data-i18n="Main menu" data-i18n-attr="aria-label">
+            <ul>
+                <li class="only-desktop">
+                  <a href="https://savannaguides.com/fr/" class="m-logo sg-brand">
+                    <span class="sg-brand__mark">
+                      <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+                    </span>
+                    <span class="sg-brand__wordmark">Savanna Guides</span>
+                  </a>
+                </li>
+                
+    <li class="nav-home">
+      <a href="https://savannaguides.com/fr/">Accueil</a>
+    </li>
+    <li class="nav-app">
+      <a href="https://savannaguides.com/fr/app/">Application</a>
+    </li>
+    <li class="nav-about">
+      <a href="https://savannaguides.com/fr/about/">À propos</a>
+    </li>
+
+              <li class="submenu-option js-submenu-option">
+                <button class="m-icon-button in-menu-main more js-toggle-submenu" aria-label="Ouvrir le sous-menu" data-i18n="Open submenu" data-i18n-attr="aria-label">
+                  <span class="icon-more" aria-hidden="true"></span>
+                </button>
+                <div class="m-submenu js-submenu">
+                  <div class="l-wrapper in-submenu">
+                    <section class="m-recent-articles">
+                      <h3 class="m-submenu-title in-recent-articles" data-i18n="Recent articles">Articles récents</h3>
+                          <div class="swiper js-recent-slider">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                  <a href="/fr/likii-north-mount-kenya-day-hike/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/likii-north-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/likii-north-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/likii-north-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/likii-north-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/likii-north-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/likii-north-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/likii-north-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/likii-north-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/likii-north-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Likii North : le Mount Kenya en une journée">
+                                      Likii North : le Mount Kenya en une journée
+                                    </h3>
+                                    <span class="m-recent-article__date">il y a 19 minutes</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/fr/hiking-mount-satima-via-dragons-teeth/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/10/satima-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/10/satima-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/10/satima-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/10/satima-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/10/satima-story/hero.jpg 300w,
+      /content/images/size/w600/2026/10/satima-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/10/satima-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/10/satima-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/10/satima-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Satima sous la pluie">
+                                      Satima sous la pluie
+                                    </h3>
+                                    <span class="m-recent-article__date">il y a 2 mois</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/fr/gatamaiyu-trail-hike/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/07/IMG_4382.JPG.webp 300w,
+      /content/images/size/w600/format/webp/2026/07/IMG_4382.JPG.webp 600w,
+      /content/images/size/w1000/format/webp/2026/07/IMG_4382.JPG.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/07/IMG_4382.JPG.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/07/IMG_4382.JPG 300w,
+      /content/images/size/w600/2026/07/IMG_4382.JPG 600w,
+      /content/images/size/w1000/2026/07/IMG_4382.JPG 1000w,
+      /content/images/size/w2000/2026/07/IMG_4382.JPG 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/07/IMG_4382.JPG"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Randonnée sur le sentier de Gatamaiyu">
+                                      Randonnée sur le sentier de Gatamaiyu
+                                    </h3>
+                                    <span class="m-recent-article__date">il y a 4 mois</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/fr/weekend-camping-at-gura-river-camp/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/04/DSC05378.JPG.webp 300w,
+      /content/images/size/w600/format/webp/2026/04/DSC05378.JPG.webp 600w,
+      /content/images/size/w1000/format/webp/2026/04/DSC05378.JPG.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/04/DSC05378.JPG.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/04/DSC05378.JPG 300w,
+      /content/images/size/w600/2026/04/DSC05378.JPG 600w,
+      /content/images/size/w1000/2026/04/DSC05378.JPG 1000w,
+      /content/images/size/w2000/2026/04/DSC05378.JPG 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/04/DSC05378.JPG"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Week-end de camping à Gura River Camp">
+                                      Week-end de camping à Gura River Camp
+                                    </h3>
+                                    <span class="m-recent-article__date">il y a 8 mois</span>
+                                  </a>
+                                </div>
+                            </div>
+                          </div>
+                    </section>
+                    <section class="m-tags">
+                      <h3 class="m-submenu-title" data-i18n="Tags">Tags</h3>
+                        <ul>
+                            <li>
+                              <a href="/fr/tag/aberdare/">Aberdare</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/campsites/">Campings</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/hikes/">Randonnées</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/kiambu/">Kiambu</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/laikipia/">Laikipia</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/mount-kenya/">Mount Kenya</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/ngare-ndare/">Ngare Ndare</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/trails/">Sentiers</a>
+                            </li>
+                        </ul>
+                    </section>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </nav>
+          <div class="m-nav__right">
+            <button class="m-icon-button in-menu-main js-open-search"  aria-label="Ouvrir la recherche" data-i18n="Open search" data-i18n-attr="aria-label">
+              <span class="icon-search" aria-hidden="true"></span>
+            </button>
+            <div class="m-toggle-darkmode js-tooltip" data-tippy-content="Toggle light/dark mode" data-i18n="Toggle dark mode" data-i18n-attr="data-tippy-content" tabindex="0">
+              <label for="toggle-darkmode" class="sr-only" data-i18n-text>
+                Basculer en mode clair/sombre
+              </label>
+              <input id="toggle-darkmode" type="checkbox" class="js-toggle-darkmode">
+              <div>
+                <span class="icon-moon moon" aria-hidden="true"></span>
+                <span class="icon-sunny sun" aria-hidden="true"></span>
+              </div>
+            </div>
+            <details class="m-lang-menu js-lang-menu">
+              <summary class="m-lang-switch" aria-label="Choisir la langue">
+                <span class="icon-globe" aria-hidden="true"></span>
+                <span class="m-lang-switch__text" translate="no" data-lang-current>FR</span>
+              </summary>
+              <ul class="m-lang-menu__list" translate="no">
+                <li><a data-lang-link="en" lang="en" hreflang="en" href="/likii-north-mount-kenya-day-hike/">English</a></li>
+                <li><a data-lang-link="de" lang="de" hreflang="de" href="/de/likii-north-mount-kenya-day-hike/">Deutsch</a></li>
+                <li><a data-lang-link="fr" lang="fr" hreflang="fr" href="/fr/likii-north-mount-kenya-day-hike/" aria-current="true">Français</a></li>
+                <li><a data-lang-link="es" lang="es" hreflang="es" href="/es/likii-north-mount-kenya-day-hike/">Español</a></li>
+                <li><a data-lang-link="it" lang="it" hreflang="it" href="/it/likii-north-mount-kenya-day-hike/">Italiano</a></li>
+                <li><a data-lang-link="zh" lang="zh-Hans" hreflang="zh-Hans" href="/zh/likii-north-mount-kenya-day-hike/">简体中文</a></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</header>
+  <main class="sg-likii"
+  data-label-fri="Fri"
+  data-label-sat="Sat"
+  data-label-mode-bike="By bike"
+  data-label-mode-camp="At camp"
+  data-label-mode-foot="On foot"
+  data-label-zone-lower="Lower slopes"
+  data-label-zone-forest="Forest"
+  data-label-zone-heath="Heath"
+  data-label-zone-moorland="Moorland">
+
+  <header class="sg-likii__hero">
+      <div class="sg-likii__hero-image">
+        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/likii-north-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/likii-north-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/likii-north-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/likii-north-story/hero.jpg.webp 2000w
+    "
+    sizes="100vw"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/likii-north-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/likii-north-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/likii-north-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/likii-north-story/hero.jpg 2000w
+    "
+    sizes="100vw"
+    src="/content/images/size/w2000/2026/12/likii-north-story/hero.jpg"
+    alt="Deux randonneurs sur un monticule rocheux au point de vue de Likii North, avec derrière eux les principaux sommets déchiquetés du Mount Kenya sous un ciel bleu et des nuages blancs"
+    
+    decoding="async"
+  />
+</picture>
+      </div>
+    <div class="sg-likii__hero-text">
+      <span class="sg-likii__kicker">Mount Kenya National Park · Field Story</span>
+      <h1 class="sg-likii__title">Likii North : le Mount Kenya en une journée</h1>
+        <p class="sg-likii__subtitle">Une sortie à vélo depuis Nanyuki, une nuit au clair de lune à Sirimon Gate et une journée limpide sur la lande jusqu’au point de vue de Likii North, à environ 4 050 m d’altitude sur le Mount Kenya.</p>
+    </div>
+  </header>
+
+  <div class="sg-likii__ledger">
+    <figure class="sg-likii__profile">
+      <div class="sg-likii__spark" aria-hidden="true" translate="no">
+  <svg class="sg-likii__spark-sprite" width="0" height="0" focusable="false"><symbol id="sg-likii__spark-icon-town" viewBox="0 0 15 15"><path d="m10.651 6.121c-.0445-.0357-.0999-.05516-.157-.05516s-.1125.01946-.157.05516l-2.245 1.808c-.02881.02323-.05204.05263-.06796.08603-.01593.03341-.02414.06997-.02404.10697v4.625c0 .0671.02666.1315.0741.1789.04745.0474.1118.0741.1789.0741h1.494c.0671 0 .13145-.0267.1789-.0741s.0741-.1118.0741-.1789v-1.747h1v1.747c0 .0671.0267.1315.0741.1789.0475.0474.1118.0741.1789.0741h1.494c.0671 0 .1315-.0267.1789-.0741s.0741-.1118.0741-.1789v-4.627c.0007-.03831-.0074-.07627-.0237-.11095s-.0404-.06514-.0703-.08905zm-.651 3.879h-1v-1h1zm2 0h-1v-1h1zm-6.29-9.184997c-.02299-.034654-.05419-.063081-.09083-.082746s-.07758-.029956-.11917-.029956c-.04158 0-.08252.010291-.11916.029956-.03665.019665-.06785.048092-.09084.082746l-3.248 4.120997c-.02752.0415-.04214.09021-.042.14v7.671c-.00013.0331.00626.0659.0188.0965s.031.0585.0543.082c.02331.0235.05102.0422.08154.0549.03053.0128.06327.0195.09636.0196h2.5c.06632-.0008.12964-.0277.17626-.0749.04661-.0471.07275-.1108.07274-.1771v-1.748h1v1.748c0 .0668.02655.1309.07381.1782s.11136.0738.17819.0738h.748v-6c-.00004-.07511.01684-.14926.04938-.21695.03255-.06769.07993-.12718.13862-.17405l1.812-1.609c0-.05-3.29-4.184997-3.29-4.184997zm-1.71 8.184997h-1v-1h1zm0-3h-1v-1h1zm2 3h-1v-1h1zm0-3h-1v-1h1z"/></symbol><symbol id="sg-likii__spark-icon-gate" viewBox="0 0 15 15"><path d="M1 2.75A.75.75 0 0 1 1.75 2h1.114c.09 0 .18.016.263.048l3.386 1.27A.75.75 0 0 1 7 4.02v5.96a.75.75 0 0 1-.487.702L3 12v.25a.75.75 0 0 1-.75.75h-.5a.75.75 0 0 1-.75-.75v-9.5Zm3 5.736v-4.87a.25.25 0 0 0-.162-.234l-.5-.187A.25.25 0 0 0 3 3.429v5.224c0 .17.167.291.33.237l.5-.166A.25.25 0 0 0 4 8.486ZM5 4.18v3.807a.25.25 0 0 0 .33.238l.5-.167A.25.25 0 0 0 6 7.82V4.366a.25.25 0 0 0-.162-.234l-.5-.187A.25.25 0 0 0 5 4.179Zm9-1.43a.75.75 0 0 0-.75-.75h-1.114a.75.75 0 0 0-.263.048l-3.386 1.27A.75.75 0 0 0 8 4.02v5.96a.75.75 0 0 0 .487.702L12 12v.25c0 .414.336.75.75.75h.5a.75.75 0 0 0 .75-.75v-9.5Zm-2.83 5.974a.25.25 0 0 1-.17-.238v-4.87a.25.25 0 0 1 .162-.234l.5-.187a.25.25 0 0 1 .338.234v5.224a.25.25 0 0 1-.33.237l-.5-.166ZM10 4.179v3.807a.25.25 0 0 1-.33.238l-.5-.167A.25.25 0 0 1 9 7.82V4.366a.25.25 0 0 1 .162-.234l.5-.187a.25.25 0 0 1 .338.234Z"/></symbol><symbol id="sg-likii__spark-icon-campsite" viewBox="0 0 15 15"><path d="M14 10V11C14 11.5523 13.5523 12 13 12H2C1.44772 12 1 11.5523 1 11V10C1 9.44772 1.44772 9.00001 2 9.00001H2.25L7.03206 1.25762C7.24699 0.90965 7.75302 0.909651 7.96794 1.25762L12.75 9.00001H13C13.5523 9.00001 14 9.44772 14 10ZM10.5 9.00001L7.5 4.00001L4.5 9.00001H10.5Z"/></symbol><symbol id="sg-likii__spark-icon-mountain" viewBox="0 0 15 15"><path d="m7.5 1c-.3 0-.4.2-.6.4l-5.8 9.5c-.1.1-.1.3-.1.4 0 .5.4.7.7.7h11.6c.4 0 .7-.2.7-.7 0-.2 0-.2-.1-.4l-5.7-9.5c-.2-.2-.4-.4-.7-.4zm0 1.5 3.3 5.5h-.8l-1.5-1.5-1 1.5-1-1.5-1.5 1.5h-.9z"/></symbol><symbol id="sg-likii__spark-icon-bicycle" viewBox="0 0 15 15"><path d="M7.5,2c-0.6761-0.01-0.6761,1.0096,0,1H9v1.2656l-2.8027,2.334L5.2226,4H5.5c0.6761,0.01,0.6761-1.0096,0-1h-2 c-0.6761-0.01-0.6761,1.0096,0,1h0.6523L5.043,6.375C4.5752,6.1424,4.0559,6,3.5,6C1.5729,6,0,7.5729,0,9.5S1.5729,13,3.5,13 S7,11.4271,7,9.5c0-0.6699-0.2003-1.2911-0.5293-1.8242L9.291,5.3262l0.4629,1.1602C8.7114,7.0937,8,8.2112,8,9.5 c0,1.9271,1.5729,3.5,3.5,3.5S15,11.4271,15,9.5S13.4271,6,11.5,6c-0.2831,0-0.5544,0.0434-0.8184,0.1074L10,4.4023V2.5 c0-0.2761-0.2239-0.5-0.5-0.5H7.5z M3.5,7c0.5923,0,1.1276,0.2119,1.5547,0.5527l-1.875,1.5625 c-0.5109,0.4273,0.1278,1.1945,0.6406,0.7695l1.875-1.5625C5.8835,8.674,6,9.0711,6,9.5C6,10.8866,4.8866,12,3.5,12S1,10.8866,1,9.5 S2.1133,7,3.5,7L3.5,7z M11.5,7C12.8866,7,14,8.1134,14,9.5S12.8866,12,11.5,12S9,10.8866,9,9.5c0-0.877,0.4468-1.6421,1.125-2.0879 l0.9102,2.2734c0.246,0.6231,1.1804,0.2501,0.9297-0.3711l-0.9082-2.2695C11.2009,7.0193,11.3481,7,11.5,7L11.5,7z"/></symbol><symbol id="sg-likii__spark-icon-hiking" viewBox="0 0 15 15"><path d="M9.375 13.75 L9.375 10 C9.375 9.83424 9.309152 9.675268 9.191942 9.558058 L7.941942 8.308058 C7.697864 8.063981 7.302136 8.063981 7.058058 8.308058 C6.813981 8.552136 6.813981 8.947864 7.058058 9.191942 L8.308058 10.441942 L8.125 10 L8.125 13.75 C8.125 14.095178 8.404822 14.375 8.75 14.375 C9.095178 14.375 9.375 14.095178 9.375 13.75 Z M8.116496 8.852749 L8.741496 5.102749 C8.798243 4.762268 8.568231 4.440251 8.227749 4.383504 C7.887268 4.326757 7.565251 4.556769 7.508504 4.897251 L6.883504 8.647251 C6.826757 8.987732 7.056769 9.309749 7.397251 9.366496 C7.737732 9.423243 8.059749 9.193231 8.116496 8.852749 Z M7.5 8.125 L6.25 8.125 C5.904822 8.125 5.625 8.404822 5.625 8.75 C5.625 9.095178 5.904822 9.375 6.25 9.375 L7.5 9.375 C7.845178 9.375 8.125 9.095178 8.125 8.75 C8.125 8.404822 7.845178 8.125 7.5 8.125 Z M7.650464 5.406744 C8.86374 6.822236 9.789238 7.5 11.25 7.5 C11.595178 7.5 11.875 7.220178 11.875 6.875 C11.875 6.529822 11.595178 6.25 11.25 6.25 C10.275415 6.25 9.588283 5.746798 8.599536 4.593256 C8.374897 4.331177 7.980335 4.300826 7.718256 4.525464 C7.456177 4.750103 7.425826 5.144665 7.650464 5.406744 Z M8.566892 4.558009 L8.455142 4.446284 C7.749294 3.740361 6.541387 4.106097 6.345632 5.085098 L5.637138 8.627423 C5.56944 8.965897 5.788948 9.295164 6.127423 9.362862 C6.465897 9.43056 6.795164 9.211052 6.862862 8.872577 L7.571362 5.330221 C7.571362 5.330223 7.571325 5.330234 7.571285 5.330193 L7.683108 5.441991 C7.927213 5.686042 8.322941 5.685997 8.566991 5.441892 C8.811042 5.197787 8.810997 4.802059 8.566892 4.558009 Z M5.643661 8.598415 L4.393661 13.598415 C4.309943 13.933287 4.513543 14.272621 4.848415 14.356339 C5.183287 14.440057 5.522621 14.236457 5.606339 13.901585 L6.856339 8.901585 C6.940057 8.566713 6.736457 8.227379 6.401585 8.143661 C6.066713 8.059943 5.727379 8.263543 5.643661 8.598415 Z M10.625 5.9375 L10.625 13.75 C10.625 14.095178 10.904822 14.375 11.25 14.375 C11.595178 14.375 11.875 14.095178 11.875 13.75 L11.875 5.9375 C11.875 5.592322 11.595178 5.3125 11.25 5.3125 C10.904822 5.3125 10.625 5.592322 10.625 5.9375 Z M5 3.75 L4.825475 3.75 C4.287436 3.75 3.80976 4.094289 3.639621 4.604718 L2.844573 6.989857 C2.735418 7.317322 2.912393 7.671272 3.239858 7.780427 L4.177358 8.092927 C4.534002 8.211809 4.914136 7.991208 4.987863 7.622573 L5.612863 4.497573 C5.690212 4.110828 5.394404 3.75 5 3.75 Z M5 5 L5 4.375 L4.387137 4.252427 L3.762137 7.377427 L4.572642 6.907073 L3.635142 6.594573 L4.030427 7.385143 L4.825477 4.999999 C4.825477 4.999999 4.825476 5 4.825475 5 L5 5 Z M8.4375 2.1875 C8.4375 2.187503 8.437503 2.1875 8.4375 2.1875 C8.437497 2.1875 8.4375 2.187503 8.4375 2.1875 C8.4375 2.187497 8.437497 2.1875 8.4375 2.1875 C8.437503 2.1875 8.4375 2.187497 8.4375 2.1875 Z M9.6875 2.1875 C9.6875 1.497145 9.127863 0.9375 8.4375 0.9375 C7.747137 0.9375 7.1875 1.497145 7.1875 2.1875 C7.1875 2.877855 7.747137 3.4375 8.4375 3.4375 C9.127863 3.4375 9.6875 2.877855 9.6875 2.1875 Z"/></symbol></svg>
+  <svg class="sg-likii__spark-svg" viewBox="0 0 1000 160" preserveAspectRatio="none" focusable="false">
+    <path class="sg-likii__spark-area" d="M0 146.8L29.1 147.1L52.1 145.1L68.4 145.6L83.3 143.7L105.5 144.2L124.8 142.1L160.9 139.5L185.1 138.7L204.6 136.9L226.8 136.1L271.4 130.9L286.9 130.7L312.4 126.5L327.5 125.7L349.2 123.5L363.9 121.7L372.2 119.9L387.4 118.5L406.1 114.2L420.6 112.3L443.1 105.5L456.1 103.1L472.4 102.9L496.4 101.4L508.6 97.9L541.7 90.2L543.8 90.3L552.3 88.6L561.4 88.2L569.6 86.2L586.1 80.7L600.6 78L621.1 69.9L631.6 67.5L657.1 63.1L672.8 61.8L685.6 59.1L694.9 56.3L698.3 53.9L700.4 54L706.7 52.7L717 49.3L743.7 38.3L758.1 34.3L772.5 29.2L799 17.7L838.4 13.2L842.5 12.2L848.6 8.6L850.6 8.1L853.6 8.3L857.6 10.9L863.7 12.9L894.8 16.7L901 16.9L929.7 29.1L944.2 34.2L958.7 38.3L994 52.3L1000.4 53.7L1003.4 53.3L1003.4 160L0 160Z"/>
+    <path class="sg-likii__spark-line is-ride" d="M0 146.8L29.1 147.1L52.1 145.1L68.4 145.6L83.3 143.7L105.5 144.2L124.8 142.1L160.9 139.5L185.1 138.7L204.6 136.9L226.8 136.1L271.4 130.9L288.9 130.5L312.4 126.5L329.7 125.5L363.9 121.7L372.2 119.9L387.4 118.5L406.1 114.2L420.6 112.3L443.1 105.5L456.1 103.1L472.4 102.9L496.4 101.4L508.6 97.9L541.7 90.2L543.8 90.3L552.3 88.6L561.4 88.2L569.6 86.2L586.1 80.7L600.6 78L621.1 69.9L631.6 67.5L657.1 63.1L672.8 61.8L685.6 59.1L694.9 56.3" vector-effect="non-scaling-stroke"/>
+    <path class="sg-likii__spark-line is-hike" d="M698.3 53.9L700.4 54L706.7 52.7L717 49.3L743.7 38.3L758.1 34.3L772.5 29.2L799 17.7L838.4 13.2L842.5 12.2L848.6 8.6L851.5 8.1L853.6 8.3L857.6 10.9L863.7 12.9L894.8 16.7L901 16.9L929.7 29.1L944.2 34.2L958.7 38.3L994 52.3L1000.4 53.7L1003.4 53.3" vector-effect="non-scaling-stroke"/>
+  </svg>
+  <span class="sg-likii__spark-grid" style="top:91.67%">2,000 m</span>
+  <span class="sg-likii__spark-grid" style="top:50%">3,000 m</span>
+  <span class="sg-likii__spark-grid" style="top:8.33%">4,000 m</span>
+  <span class="sg-likii__spark-slope is-ride" style="left:22.83%;top:84.96%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-bicycle"/></svg></span>
+  <span class="sg-likii__spark-slope is-ride" style="left:57.57%;top:52.77%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-bicycle"/></svg></span>
+  <span class="sg-likii__spark-slope is-hike is-wide-only" style="left:77.31%;top:18.09%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-hiking"/></svg></span>
+  <span class="sg-likii__spark-slope is-hike" style="left:92.57%;top:17.18%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-hiking"/></svg></span>
+  <span class="sg-likii__spark-mark is-town" style="left:0%;top:91.75%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-town"/></svg></span>
+  <span class="sg-likii__spark-mark is-gate" style="left:45.65%;top:64.38%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-gate"/></svg></span>
+  <span class="sg-likii__spark-mark is-campsite" style="left:69.83%;top:33.63%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-campsite"/></svg></span>
+  <span class="sg-likii__spark-mark is-mountain" style="left:84.79%;top:5.67%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-mountain"/></svg></span>
+</div>
+    </figure>
+    <dl class="sg-likii__climb">
+      <div><svg class="sg-likii__climb-icon" viewBox="0 0 15 15" aria-hidden="true" focusable="false"><use href="#sg-likii__spark-icon-town"/></svg><dt>Vendredi après-midi</dt><dd>Nanyuki · 2 006 m</dd></div>
+      <div><svg class="sg-likii__climb-icon" viewBox="0 0 15 15" aria-hidden="true" focusable="false"><use href="#sg-likii__spark-icon-gate"/></svg><dt>Vendredi soir</dt><dd>Sirimon Gate · 2 655 m</dd></div>
+      <div><svg class="sg-likii__climb-icon" viewBox="0 0 15 15" aria-hidden="true" focusable="false"><use href="#sg-likii__spark-icon-campsite"/></svg><dt>Samedi matin</dt><dd>Old Moses · 3 390 m</dd></div>
+      <div><svg class="sg-likii__climb-icon" viewBox="0 0 15 15" aria-hidden="true" focusable="false"><use href="#sg-likii__spark-icon-mountain"/></svg><dt>Samedi midi</dt><dd>Likii North · 4 050 m</dd></div>
+    </dl>
+    <p class="sg-likii__byline">
+      <span>Par <strong>Savanna Guides</strong></span>
+      <span>Visité les 27 et 28 novembre 2026</span>
+      <span>Publié le 6 décembre 2026</span>
+      <span>34,6 km à vélo · 12,5 km à pied</span>
+      <span>7 min de lecture</span>
+    </p>
+  </div>
+
+  <div class="sg-likii__body">
+    <h2 id="above-the-likii-north-valley">Au-dessus de la vallée de Likii North</h2><p><em>Point de vue de Likii North · environ 4 050 m · samedi 28 novembre 2026</em></p><p>Batian et Nelion, les principaux sommets du Mount Kenya, se dressaient droit devant moi, nets sur un ciel limpide. Je me trouvais sur un monticule rocheux dominant la vallée de Likii North, un samedi, peu après une heure de l’après-midi. Derrière moi, la lande dévalait jusqu’aux plaines.</p><p>J’avais quitté mon domicile de Nanyuki la veille après-midi, à vélo. Ce fut la plus belle randonnée d’une journée que j’aie faite sur le Mount Kenya.</p><figure class="kg-card kg-image-card kg-width-wide"><a href="https://savannaguides.com/content/images/2026/12/likii-north-story/route-map.jpg"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/likii-north-story/route-map.jpg.webp 600w, /content/images/size/w1000/format/webp/2026/12/likii-north-story/route-map.jpg.webp 1000w, /content/images/size/w1600/format/webp/2026/12/likii-north-story/route-map.jpg.webp 1600w, /content/images/size/w2400/format/webp/2026/12/likii-north-story/route-map.jpg.webp 2400w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/route-map.jpg" class="kg-image" alt="Plan de l’itinéraire de Nanyuki au Mount Kenya : un tracé continu à vélo vers l’est depuis les environs de Nanyuki, puis vers le sud par la route de Sirimon à travers la forêt, en passant par Sirimon Gate jusqu’à Old Moses, puis un tracé pointillé à pied vers le sud-est jusqu’au point de vue de Likii North, avec Batian plus loin au sud-est" loading="lazy" width="3506" height="2904" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/route-map.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/route-map.jpg 1000w, https://savannaguides.com/content/images/size/w1600/2026/12/likii-north-story/route-map.jpg 1600w, https://savannaguides.com/content/images/size/w2400/2026/12/likii-north-story/route-map.jpg 2400w" sizes="(min-width: 1200px) 1200px"></picture></a></figure><h2 id="up-from-nanyuki">En montant depuis Nanyuki</h2><p><em>Vendredi 27 novembre · après-midi · 26 km à vélo · 2 000 → 2 650 m</em></p><p>J’habite à Nanyuki, et Sirimon Gate est bien plus proche de chez moi que Nairobi. Le groupe Outdoorer devait quitter Nairobi à quatre heures et demie le samedi matin ; je suis donc monté à vélo jusqu’à la montagne la veille après-midi et j’ai dormi à l’entrée du parc.</p><p>Je suis parti un peu avant deux heures, le matériel de camping chargé sur le vélo. La route est goudronnée jusqu’à l’entrée et grimpe presque tout du long, environ 750 mètres sur 26 km. Avec le chargement, ce fut plus dur que prévu.</p><p>À trois heures et demie, j’étais à l’embranchement du parc. Le dernier tronçon jusqu’à l’entrée concentrait l’essentiel de la montée, et il m’a fallu plus de deux heures.</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/turnoff-sign.jpg" class="kg-image" alt="Un vélo chargé appuyé contre un panneau orange du Kenya Wildlife Service pour le Mount Kenya National Park and Reserve, indiquant Sirimon Gate, Mathenge Campsite et Sirimon Bandas à 9 km" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/turnoff-sign.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/turnoff-sign.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/turnoff-sign.jpg 1600w" sizes="(min-width: 1200px) 1200px"><figcaption>L’embranchement du parc, en milieu d’après-midi.</figcaption></figure><p>J’ai atteint l’entrée un peu avant six heures, quatre heures après mon départ.</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/gate-arrival.jpg" class="kg-image" alt="Le vélo chargé contre un pilier de pierre à Sirimon Gate, à côté d’un panneau rouge concernant la réservation d’Austrian Hut et d’un crâne de buffle" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/gate-arrival.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/gate-arrival.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/gate-arrival.jpg 1200w" sizes="(min-width: 1200px) 1200px"><figcaption>Sirimon Gate, au terme de la première journée à vélo.</figcaption></figure><figure class="kg-card kg-image-card kg-width-wide"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/park-roads-sign.jpg" class="kg-image" alt="Un panneau jaune et blanc « National Park Roads » à l’entrée, signalant routes étroites, virages sans visibilité, fortes pentes, limitation à 30 km/h et animaux sauvages" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/park-roads-sign.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/park-roads-sign.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/park-roads-sign.jpg 1200w" sizes="(min-width: 1200px) 1200px"></figure><h2 id="a-lawn-by-the-gate">Une pelouse près de l’entrée</h2><p><em>Sirimon Gate · environ 2 650 m · vendredi soir</em></p><p>J’ai campé sur une petite pelouse à côté des logements du personnel, à l’entrée du parc.</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/gate-lawn.jpg" class="kg-image" alt="Une vaste pelouse verte bordée d’arbres sous un ciel du soir, avec un panneau solaire sur un support d’un côté" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/gate-lawn.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/gate-lawn.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/gate-lawn.jpg 1600w" sizes="(min-width: 1200px) 1200px"><figcaption>La pelouse près des logements du personnel, peu après mon arrivée.</figcaption></figure><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/likii-north-story/gate-dusk.jpg.webp 600w, /content/images/size/w1000/format/webp/2026/12/likii-north-story/gate-dusk.jpg.webp 1000w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/gate-dusk.jpg" class="kg-image" alt="Le bâtiment de Sirimon Gate, avec son toit sombre et pentu, ses piliers de pierre et ses boiseries rouges, éclairé au crépuscule" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/gate-dusk.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/gate-dusk.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/gate-dusk.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture></figure><p>J’ai monté la tente à la tombée du jour.</p><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/likii-north-story/tent-dusk.jpg.webp 600w, /content/images/size/w1000/format/webp/2026/12/likii-north-story/tent-dusk.jpg.webp 1000w, /content/images/format/webp/2026/12/likii-north-story/tent-dusk.jpg.webp 1600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/tent-dusk.jpg" class="kg-image" alt="Montage d’une tente grise une place sur une pelouse au crépuscule, à côté d’une clôture grillagée et d’un vélo chargé, avec des maisons du personnel et des voitures garées à l’arrière-plan" loading="lazy" width="1600" height="900" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/tent-dusk.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/tent-dusk.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/tent-dusk.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture></figure><p>La nuit fut claire et calme. La lune, pleine quelques jours plus tôt, éclairait la pelouse, et des zèbres venaient brouter l’herbe près de l’entrée. Je m’attendais à une nuit froide à 2 650 mètres, mais j’ai dormi au chaud.</p>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/likii-north-story/gate-nightfall-1843.mp4" poster="https://savannaguides.com/content/images/2026/12/likii-north-story/clip-gate-nightfall-1843.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="Crépuscule sur la pelouse et le bâtiment de Sirimon Gate, une seule lumière allumée"></video><figcaption>La nuit tombe sur l’entrée du parc.</figcaption></figure>
+<!--kg-card-end: html-->
+
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/likii-north-story/gate-dawn-0642.mp4" poster="https://savannaguides.com/content/images/2026/12/likii-north-story/clip-gate-dawn-0642.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="Le vélo chargé en silhouette sur le ciel de l’aube, vu depuis la véranda de Sirimon Gate"></video><figcaption>Premières lueurs, depuis la véranda.</figcaption></figure>
+<!--kg-card-end: html-->
+<p>Le matin, j’ai préparé mon petit-déjeuner sur la véranda et rechargé le vélo. J’étais sur la route du parc avant sept heures.</p>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/likii-north-story/loading-bike-0643.mp4" poster="https://savannaguides.com/content/images/2026/12/likii-north-story/clip-loading-bike-0643.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="Accéléré du chargement d’un vélo sur la véranda d’un bâtiment de Sirimon Gate"></video></figure>
+<!--kg-card-end: html-->
+<h2 id="pushing-to-old-moses">En poussant le vélo jusqu’à Old Moses</h2><p><em>Samedi 28 novembre · tôt le matin · 9 km à vélo · 2 650 → 3 350 m</em></p><p>Depuis l’entrée, une route goudronnée grimpe sur 9 km jusqu’à Old Moses Camp. Elle s’élève d’environ 700 mètres, avec par endroits des pentes avoisinant 14 %. Avec le chargement, j’ai poussé le vélo sur une bonne partie du trajet.</p><p>Un kilomètre et demi au-dessus de l’entrée, un panneau signale le point de vue de Sirimon Gorge. Le soleil n’avait pas encore atteint le fond des gorges.</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/likii-north-story/sirimon-gorge.jpg.webp 600w, /content/images/size/w1000/format/webp/2026/12/likii-north-story/sirimon-gorge.jpg.webp 1000w, /content/images/size/w1600/format/webp/2026/12/likii-north-story/sirimon-gorge.jpg.webp 1600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/sirimon-gorge.jpg" class="kg-image" alt="Une gorge profonde et boisée dans l’ombre du petit matin, avec une forêt ensoleillée sur le versant opposé et les plaines dans la brume au-delà" loading="lazy" width="2000" height="1500" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/sirimon-gorge.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/sirimon-gorge.jpg 1000w, https://savannaguides.com/content/images/size/w1600/2026/12/likii-north-story/sirimon-gorge.jpg 1600w, https://savannaguides.com/content/images/2026/12/likii-north-story/sirimon-gorge.jpg 2000w" sizes="(min-width: 1200px) 1200px"></picture><figcaption>Sirimon Gorge.</figcaption></figure><p>La partie basse de la route traverse la forêt. Plus haut, les arbres cèdent la place aux broussailles et la vue s’ouvre sur les plaines.</p>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/likii-north-story/forest-road-0730.mp4" poster="https://savannaguides.com/content/images/2026/12/likii-north-story/clip-forest-road-0730.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="Une route goudronnée à travers une haute forêt sous un ciel bleu, avec un cycliste qui monte vers l’objectif"></video></figure>
+<!--kg-card-end: html-->
+<figure class="kg-card kg-image-card"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/forest-bike.jpg" class="kg-image" alt="Le vélo chargé, arrêté près d’un panneau signalant des virages sur une étroite route goudronnée en forêt, tandis que le soleil bas filtre entre les arbres" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/forest-bike.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/forest-bike.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/forest-bike.jpg 1200w" sizes="(min-width: 720px) 720px"></figure>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/likii-north-story/pushing-plains-0821.mp4" poster="https://savannaguides.com/content/images/2026/12/likii-north-story/clip-pushing-plains-0821.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="Un cycliste gravit une route bétonnée à travers les broussailles, avec un arbre mort et les plaines tout en bas"></video></figure>
+<!--kg-card-end: html-->
+<p>Juste en contrebas d’Old Moses, un troupeau de cobes à croissant se tenait dans une clairière au bord de la route.</p>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/likii-north-story/waterbuck-0934.mp4" poster="https://savannaguides.com/content/images/2026/12/likii-north-story/clip-waterbuck-0934.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="Un troupeau d’environ huit cobes à croissant, debout ou couchés dans une clairière herbeuse bordée de bruyère, sous un ciel bleu parsemé de nuages blancs"></video></figure>
+<!--kg-card-end: html-->
+<p>J’ai atteint Old Moses un peu avant dix heures, trois heures après avoir quitté l’entrée du parc, et j’y ai retrouvé le groupe Outdoorer. Ils étaient montés par la même route, en bus depuis Nairobi.</p><figure class="kg-card kg-image-card kg-width-wide"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/old-moses-sign.jpg" class="kg-image" alt="Un panneau vert indiquant Old Moses Camp, altitude 3300 m au-dessus du niveau de la mer, avec les sommets du Mount Kenya, minuscules à l’horizon" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/old-moses-sign.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/old-moses-sign.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/old-moses-sign.jpg 1600w" sizes="(min-width: 1200px) 1200px"></figure><h2 id="heath-and-moorland">Bruyères et landes</h2><p><em>Samedi · fin de matinée · 5 km à pied · 3 400 → 3 950 m</em></p><p>Nous sommes partis peu après dix heures. Nous étions environ 25, soit un car plein, et nous nous sommes vite répartis en trois groupes : un groupe rapide en tête, un groupe intermédiaire et un groupe en queue. Le rythme était régulier.</p>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/likii-north-story/setting-off-1004.mp4" poster="https://savannaguides.com/content/images/2026/12/likii-north-story/clip-setting-off-1004.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="Des randonneurs en file indienne sur un étroit chemin à travers la bruyère et les touffes d'herbe, avec les sommets lointains du Mount Kenya à l'horizon"></video><figcaption>Au départ d'Old Moses.</figcaption></figure>
+<!--kg-card-end: html-->
+<p>Old Moses se trouve au-dessus de la forêt : la marche est donc à découvert dès le départ, d'abord dans la bruyère, puis dans la lande à touffes d'herbe. Le sentier traverse deux vallées, celles de la Likii et de l'Ontulili. À cette altitude, ces rivières ne sont que des ruisseaux.</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/likii-north-story/view-back.jpg.webp 600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/view-back.jpg" class="kg-image" alt="Des arbustes de bruyère au premier plan et les plaines tout en bas sous un ciel dégagé" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/view-back.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/view-back.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/view-back.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture><figcaption>Regard en arrière sur le chemin parcouru.</figcaption></figure><p>Au bout d'une heure environ, un poteau indicateur marque l'embranchement où le chemin de Likii North quitte l'itinéraire principal de Sirimon vers Shipton’s Camp. Les sommets sont restés en vue pendant une grande partie du trajet.</p><figure class="kg-card kg-image-card kg-width-wide"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/tussock-plains.jpg" class="kg-image" alt="Des touffes d'herbe sur une pente, avec les plaines et un ciel dégagé au-delà" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/tussock-plains.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/tussock-plains.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/tussock-plains.jpg 1200w" sizes="(min-width: 1200px) 1200px"></figure><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/junction.jpg" class="kg-image" alt="L'auteur près d'un poteau indicateur en bois marqué Likii North, parmi la bruyère et les touffes d'herbe" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/junction.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/junction.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/junction.jpg 1200w" sizes="(min-width: 1200px) 1200px"><figcaption>L'embranchement de Likii North, à environ 3 700 m.</figcaption></figure><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/likii-north-story/moorland-ridge.jpg.webp 600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/moorland-ridge.jpg" class="kg-image" alt="Une lande dorée de touffes d'herbe s'élevant vers une longue crête sous un ciel bleu parsemé de nuages blancs" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/moorland-ridge.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/moorland-ridge.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/moorland-ridge.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture></figure><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/peaks-trail.jpg" class="kg-image" alt="Un sentier caillouteux à travers les touffes d'herbe en direction des sommets déchiquetés du Mount Kenya, avec un bâton de marche au premier plan" loading="lazy" width="2000" height="1500" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/peaks-trail.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/peaks-trail.jpg 1000w, https://savannaguides.com/content/images/size/w1600/2026/12/likii-north-story/peaks-trail.jpg 1600w, https://savannaguides.com/content/images/2026/12/likii-north-story/peaks-trail.jpg 2000w" sizes="(min-width: 1200px) 1200px"><figcaption>Le sentier, avec Batian et Nelion droit devant.</figcaption></figure><h2 id="likii-north">Likii North</h2><p><em>Samedi · midi · environ 4 050 m</em></p><p>Dans la dernière partie de la montée, les séneçons géants et les lobélies se faisaient plus nombreux parmi les touffes d'herbe.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/lobelia.jpg" class="kg-image" alt="Une lobélie géante : une haute hampe florale verte jaillissant d'une rosette de feuilles épineuses au milieu de touffes d'herbe dorées" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/lobelia.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/lobelia.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/lobelia.jpg 1200w" sizes="(min-width: 720px) 720px"><figcaption>Une lobélie géante au bord du sentier.</figcaption></figure><p>Tous les groupes ont atteint le point de vue avant l'heure limite de demi-tour. J'y suis arrivé peu après treize heures, environ 700 mètres au-dessus d'Old Moses et trois heures après le départ. Le panorama était immense : les sommets tout proches, droit devant, au-dessus de la vallée de Likii North, et les plaines loin en contrebas derrière nous.</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/rocky-moorland.jpg" class="kg-image" alt="Une lande rocailleuse de touffes d'herbe descendant vers les plaines, sous des nuages blancs" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/rocky-moorland.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/rocky-moorland.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/rocky-moorland.jpg 1200w" sizes="(min-width: 1200px) 1200px"><figcaption>Les plaines derrière nous.</figcaption></figure><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/valley-wall.jpg" class="kg-image" alt="Le versant abrupt d'une vallée montant vers des sommets déchiquetés sur fond de ciel bleu, avec une petite silhouette au pied de la pente" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/valley-wall.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/valley-wall.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/valley-wall.jpg 1200w" sizes="(min-width: 1200px) 1200px"><figcaption>La vallée de Likii North, sous les sommets.</figcaption></figure><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/viewpoint-portrait.jpg" class="kg-image" alt="L'auteur, haut vert et short rouge, debout sur des rochers au point de vue de Likii North, saluant de la main, avec les sommets déchiquetés du Mount Kenya derrière lui" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/viewpoint-portrait.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/viewpoint-portrait.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/viewpoint-portrait.jpg 1200w" sizes="(min-width: 1200px) 1200px"><figcaption>Au point de vue, avec Batian et Nelion dans mon dos.</figcaption></figure><p>Nous y sommes restés près d'une heure avant d'entamer la descente.</p><h2 id="the-long-way-down">La longue descente</h2><p><em>Samedi après-midi · 12,5 km aller-retour · descente jusqu'à 3 400 m</em></p><p>Nous sommes redescendus par le même chemin, et le temps est resté sec.</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/everlastings.jpg" class="kg-image" alt="Une lande de touffes d'herbe parsemée de petites fleurs blanches, un monticule rocheux et des plaines lointaines sous des nuages gris et blancs" loading="lazy" width="2000" height="1500" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/everlastings.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/everlastings.jpg 1000w, https://savannaguides.com/content/images/size/w1600/2026/12/likii-north-story/everlastings.jpg 1600w, https://savannaguides.com/content/images/2026/12/likii-north-story/everlastings.jpg 2000w" sizes="(min-width: 1200px) 1200px"><figcaption>Pendant la descente.</figcaption></figure><p>Nous étions de retour à Old Moses peu après seize heures, environ six heures après notre départ. Je n'ai vu aucun animal sur le sentier lui-même, mais en redescendant à vélo vers l'entrée du parc, j'ai revu les cobes à croissant, de nouveau de sortie. À l'entrée, le bus d'Outdoorer m'a ramené à Nanyuki sur sa route vers Nairobi.</p><h2 id="before-you-go">Avant de partir</h2><h3 id="the-practical-bit">Côté pratique</h3><h3 id="getting-there">Y aller</h3><p><strong>Deux options</strong></p><p>J'ai fait la randonnée avec Outdoorer, qui propose Likii North en excursion à la journée en bus depuis Nairobi. Consultez <a href="https://www.outdoorer.co/events">leur calendrier des sorties</a>. Chaque page de sortie indique la date, le prix, ce que comprend le billet et une liste d'équipement.</p><p>Depuis Nanyuki, Sirimon Gate se trouve à environ 26 km par la route. Les 9 derniers km commencent à un embranchement signalé. Une route goudronnée continue sur 9 km de l'entrée du parc jusqu'à Old Moses. J'ai fait les deux à vélo.</p><p><em>Excursion depuis Nairobi · Depuis Nanyuki par la route</em></p><h3 id="time">Durée</h3><p><strong>Environ six heures</strong></p><p>Le jour de ma sortie, nous sommes partis d'Old Moses peu après dix heures, avons atteint le point de vue peu après treize heures et étions de retour peu après seize heures. Le groupe avait une heure limite de demi-tour fixe, afin que chacun ait quitté le sentier bien avant la tombée de la nuit.</p><p><em>Environ 6 h · Aller-retour</em></p><h3 id="altitude">Altitude</h3><p><strong>Un grand saut d'altitude</strong></p><p>La marche commence à environ 3 400 m et se termine à environ 4 050 m. Si vous partez de Nairobi le matin même, c'est beaucoup de dénivelé en quelques heures. J'avais l'avantage d'avoir passé une nuit à l'entrée du parc, à 2 650 m.</p><h3 id="weather">Météo</h3><p><strong>Au sec cette fois</strong></p><p>Ma journée a été sèche et dégagée du début à la fin. Lors de ma précédente visite, en décembre 2025, le temps changeait plusieurs fois par jour.</p><h3 id="park-fees">Droits d'entrée</h3><p><strong>Renseignez-vous auprès du KWS</strong></p><p>Si vous y allez par vos propres moyens, vérifiez les droits de conservation en vigueur auprès du <a href="https://www.kws.go.ke/">KWS</a> avant de partir.</p><h3 id="camping-at-the-gate">Camper à l'entrée du parc</h3><p><strong>Une pelouse près des logements du personnel</strong></p><p>J'ai campé sur une petite pelouse à côté des logements du personnel à Sirimon Gate. Demandez à l'entrée où vous pouvez planter votre tente, et réglez-y les éventuels frais.</p><h3 id="from-the-tracks">D'après les traces</h3><p><strong>Les chiffres</strong></p><p>Randonnée : 12,5 km aller-retour depuis Old Moses, environ 700 m de dénivelé positif et négatif. Il nous a fallu un peu plus de six heures, dont près d'une heure au sommet.</p><p>À vélo : 26 km et environ 750 m de dénivelé positif de Nanyuki jusqu’à l’entrée du parc, puis 9 km et 700 m de montée jusqu’à Old Moses.</p><h3 id="downloads">Téléchargements</h3><p><strong>Les traces GPS</strong></p><p><a href="https://savannaguides.com/content/files/2026/12/likii-north-hike-2026-11-28.gpx">Randonnée Likii North, 28 novembre 2026 (GPX)</a></p><p><a href="https://savannaguides.com/content/files/2026/12/likii-north-ride-2026-11-27.gpx">Sortie à vélo, de Nanyuki à Old Moses, 27–28 novembre 2026 (GPX)</a></p><p>La trace à vélo démarre à quelques kilomètres de chez moi.</p><h3 id="longer">Plus long</h3><p><strong>Une boucle de deux jours</strong></p><p>Likii North permet aussi de redescendre depuis Shipton’s Camp. Je l’ai empruntée à la descente, au terme d’une boucle de deux jours en décembre 2025 : <a href="https://savannaguides.com/fr/returning-to-mount-kenya/">Retour au Mount Kenya</a>.</p><h3 id="in-the-app">Dans l’application</h3><p><strong>Likii North et Mount Kenya</strong></p><p>L’application Savanna Guides propose le sentier Likii North, avec son itinéraire et sa carte hors ligne, ainsi qu’un guide du Mount Kenya National Park.</p><p><a href="https://savannaguides.com/links/trails/ke-likii-north">Ouvrir le sentier Likii North dans l’application Savanna Guides</a></p><p><a href="https://savannaguides.com/links/parks/ke-mount-kenya">Ouvrir le Mount Kenya National Park dans l’application Savanna Guides</a></p><hr><p>Textes, photographies et vidéos de Matt Gathu. Visite sur le terrain : 27–28 novembre 2026.</p>
+  </div>
+
+  <template class="sg-likii__ticket-template">
+    <a class="sg-likii__ticket" href="/links/trails/ke-likii-north" aria-label="Open the Likii North trail in the Savanna Guides app">
+      <div class="sg-likii__ticket-main">
+        <div class="sg-likii__ticket-head">
+          <span class="sg-likii__ticket-kicker">Savanna Guides app · Trail</span>
+          <span class="sg-likii__ticket-serial">KE · Mount Kenya · Sirimon</span>
+        </div>
+        <h3 class="sg-likii__ticket-title">Likii North</h3>
+        <dl class="sg-likii__ticket-fields">
+          <div><dt>Side</dt><dd>Sirimon</dd></div>
+          <div><dt>Start</dt><dd>Old Moses Camp</dd></div>
+          <div><dt>Type</dt><dd>Out and back</dd></div>
+          <div><dt>My track</dt><dd>12.5 km</dd></div>
+        </dl>
+        <p class="sg-likii__ticket-note">Opens the trail in the Savanna Guides app, with the GPS track, waypoints and offline map. If the app isn't installed you'll land on the website instead.</p>
+      </div>
+      <div class="sg-likii__ticket-stub">
+        <span class="sg-likii__ticket-stub-label">Open trail</span>
+        <div class="sg-likii__ticket-barcode" aria-hidden="true"></div>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+      </div>
+    </a>
+  </template>
+
+  <template class="sg-likii__park-template">
+    <a class="sg-likii__park" href="/links/parks/ke-mount-kenya" aria-label="Open Mount Kenya National Park in the Savanna Guides app">
+      <div class="sg-likii__park-head">
+        <div class="sg-likii__park-bar">
+          <span class="sg-likii__park-brand"><picture><source type="image/webp" srcset="/assets/app/app-icon-white-circle.png.webp"><img src="/assets/app/app-icon-white-circle.png?v=c3279e12f0" alt="" width="26" height="26"></picture>Savanna Guides</span>
+          <span class="sg-likii__park-tag">Park</span>
+        </div>
+        <img class="sg-likii__park-photo" src="/assets/stories/likii-north/mount-kenya.webp?v=c3279e12f0" alt="" width="800" height="1066" loading="lazy" decoding="async">
+      </div>
+      <div class="sg-likii__park-body">
+        <span class="sg-likii__park-kicker">Kenya</span>
+        <h3 class="sg-likii__park-title">Mount Kenya</h3>
+        <p class="sg-likii__park-lede">Come touch the sky</p>
+      </div>
+      <div class="sg-likii__park-stub">
+        <span class="sg-likii__park-cta">Open in Savanna Guides</span>
+        <span class="sg-likii__park-note">Maps, photos and the full guide. Works offline.</span>
+        <span class="sg-likii__park-serial">
+          <span class="sg-likii__park-barcode" aria-hidden="true"></span>
+          <span>ke-mount-kenya</span>
+        </span>
+      </div>
+    </a>
+  </template>
+
+  <aside class="sg-likii__alt" aria-hidden="true" data-mode="bike">
+    <div class="sg-likii__alt-sky">
+      <span class="sg-likii__alt-stars"></span>
+      <span class="sg-likii__alt-sun" data-alt="sun"></span>
+      <span class="sg-likii__alt-moon"></span>
+      <span class="sg-likii__alt-icon">
+        <svg class="is-bike" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"></circle><circle cx="18.5" cy="17.5" r="3.5"></circle><circle cx="15" cy="5" r="1"></circle><path d="M12 17.5V14l-3-3 4-3 2 3h2"></path></svg>
+        <svg class="is-camp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 21 14 3"></path><path d="M20.5 21 10 3"></path><path d="M15.5 21 12 15l-3.5 6"></path><path d="M2 21h20"></path></svg>
+        <svg class="is-foot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"></path><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"></path><path d="M16 17h4"></path><path d="M4 13h4"></path></svg>
+      </span>
+    </div>
+    <div class="sg-likii__alt-read">
+      <span class="sg-likii__alt-ele" data-alt="ele">· m</span>
+      <span class="sg-likii__alt-clock" data-alt="clock"></span>
+      <span class="sg-likii__alt-zone" data-alt="zone"></span>
+    </div>
+    <div class="sg-likii__alt-chart" data-alt="chart">
+      <span class="sg-likii__alt-dot" data-alt="dot"></span>
+    </div>
+  </aside>
+</main>
+
+
+
+      
+<div class="m-search js-search" role="dialog" aria-modal="true" aria-label="Rechercher" data-i18n="Search" data-i18n-attr="aria-label">
+  <button class="m-icon-button outlined as-close-search js-close-search" aria-label="Fermer la recherche" data-i18n="Close search" data-i18n-attr="aria-label">
+    <span class="icon-close" aria-hidden="true"></span>
+  </button>
+  <div class="m-search__content">
+    <form class="m-search__form">
+      <div class="pos-relative">
+        <span class="icon-search m-search-icon" aria-hidden="true"></span>
+        <label for="search-input" class="sr-only" data-i18n="Type to search">
+          Tapez pour rechercher
+        </label>
+        <input id="search-input" type="text" class="m-input in-search js-input-search" placeholder="Tapez pour rechercher" data-i18n="Type to search" data-i18n-attr="placeholder">
+      </div>
+    </form>
+    <div class="js-search-results hide"></div>
+    <p class="m-not-found align-center hide js-no-results" data-i18n="No results for your search, try something different.">
+      Aucun résultat pour votre recherche. Essayez autre chose.
+    </p>
+  </div>
+</div>
+
+    
+<footer class="m-footer">
+  <div class="m-footer__content">
+    <nav class="m-footer-social">
+      <a href="https://savannaguides.com/rss" aria-label="RSS">
+        <span class="icon-rss" aria-hidden="true"></span>
+      </a>
+    </nav>
+    <p class="m-footer-copyright">
+      <span>Savanna Guides © 2026</span>
+    </p>
+
+  </div>
+</footer>
+    <script defer src="/assets/js/manifest.js?v=c3279e12f0"></script>
+    <script defer src="/assets/js/vendor.js?v=c3279e12f0"></script>
+    <script defer src="/assets/js/app.js?v=c3279e12f0"></script>
+
+      <script type="module" src="/assets/stories/likii-north/story.js?v=c3279e12f0"></script>
+
+
+    
+  </body>
+</html>

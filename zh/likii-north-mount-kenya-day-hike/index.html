@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>Likii North：从 Sirimon 出发的 Mount Kenya 一日徒步 · Savanna Guides</title>
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preload" href="/assets/css/app.css?v=c3279e12f0" as="style" />
+    <link rel="preload" href="/assets/js/manifest.js?v=c3279e12f0" as="script" />
+    <link rel="preload" href="/assets/js/vendor.js?v=c3279e12f0" as="script" />
+    <link rel="preload" href="/assets/js/app.js?v=c3279e12f0" as="script" />
+
+      <link rel="preload" href="/assets/stories/likii-north/story.css?v=c3279e12f0" as="style" />
+  <link rel="modulepreload" href="/assets/stories/likii-north/story.js?v=c3279e12f0" />
+
+
+    <style>
+      /* These font-faces are here to make fonts work if the Ghost instance is installed in a subdirectory */
+
+      /* source-sans-pro-regular */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local('SourceSansPro-Regular'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff2?v=c3279e12f0") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff?v=c3279e12f0") format('woff');
+      }
+
+      /* source-sans-pro-600 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: local('SourceSansPro-SemiBold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff2?v=c3279e12f0") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff?v=c3279e12f0") format('woff');
+      }
+
+      /* source-sans-pro-700 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: local('SourceSansPro-Bold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff2?v=c3279e12f0") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff?v=c3279e12f0") format('woff');
+      }
+
+      /* jost-300-light */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-Light.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-300-lightitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-LightItalic.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-400-book */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-Book.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-400-bookitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-BookItalic.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-500-medium */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-Medium.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-500-mediumitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-MediumItalic.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-600-semi */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-Semi.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-600-semiitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-SemiItalic.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-700-bold */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-Bold.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* jost-700-bolditalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-BoldItalic.ttf?v=c3279e12f0") format('truetype');
+      }
+
+      /* iconmoon */
+      @font-face {
+        font-family: 'icomoon';
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=c3279e12f0");
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=c3279e12f0#iefix") format('embedded-opentype'),
+        url("/assets/fonts/icomoon/icomoon.ttf?101fc3?v=c3279e12f0") format('truetype'),
+        url("/assets/fonts/icomoon/icomoon.woff?101fc3?v=c3279e12f0") format('woff'),
+        url("/assets/fonts/icomoon/icomoon.svg?101fc3?v=c3279e12f0#icomoon") format('svg');
+      }
+    </style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/css/app.css?v=c3279e12f0" media="screen" />
+
+      <link rel="stylesheet" type="text/css" href="/assets/stories/likii-north/story.css?v=c3279e12f0" media="screen" />
+
+
+    
+
+    <meta name="description" content="一天之内徒步 Mount Kenya（肯尼亚山）Sirimon 一侧的 Likii North：路线与 GPS 轨迹、用时、海拔、从 Nairobi 或 Nanyuki 前往的交通，以及在入口处过夜。">
+    <link rel="icon" href="https://savannaguides.com/content/images/size/w256h256/2025/09/app-icon-min-white.png" type="image/png">
+    <link rel="canonical" href="https://savannaguides.com/zh/likii-north-mount-kenya-day-hike/">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Savanna Guides">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Likii North：Mount Kenya 一日行">
+    <meta property="og:description" content="从 Nanyuki 骑车出发，在 Sirimon Gate 度过一个月光皎洁的夜晚，再趁着晴朗的一天穿越高山荒原，抵达 Mount Kenya（肯尼亚山）海拔约 4,050 m 的 Likii North 观景点。">
+    <meta property="og:url" content="https://savannaguides.com/zh/likii-north-mount-kenya-day-hike/">
+    <meta property="og:image" content="https://savannaguides.com/content/images/2026/12/likii-north-story/hero.jpg">
+    <meta property="article:published_time" content="2026-12-06T08:07:48.000Z">
+    <meta property="article:modified_time" content="2026-12-06T08:07:48.000Z">
+    <meta property="article:tag" content="Trails">
+    <meta property="article:tag" content="Mount Kenya">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Likii North：Mount Kenya 一日行">
+    <meta name="twitter:description" content="从 Nanyuki 骑车出发，在 Sirimon Gate 度过一个月光皎洁的夜晚，再趁着晴朗的一天穿越高山荒原，抵达 Mount Kenya（肯尼亚山）海拔约 4,050 m 的 Likii North 观景点。">
+    <meta name="twitter:url" content="https://savannaguides.com/zh/likii-north-mount-kenya-day-hike/">
+    <meta name="twitter:image" content="https://savannaguides.com/content/images/2026/12/likii-north-story/hero.jpg">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Savanna Guides">
+    <meta name="twitter:label2" content="Filed under">
+    <meta name="twitter:data2" content="Trails, Mount Kenya">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="900">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Savanna Guides",
+        "url": "https://savannaguides.com/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Savanna Guides",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/09/app-icon-min-white-3.png",
+            "width": 1024,
+            "height": 1024
+        },
+        "url": "https://savannaguides.com/author/sgt/",
+        "sameAs": [
+            "https://savannaguides.com/",
+            "https://www.instagram.com/savannaguides"
+        ]
+    },
+    "headline": "Likii North：从 Sirimon 出发的 Mount Kenya 一日徒步 · Savanna Guides",
+    "url": "https://savannaguides.com/zh/likii-north-mount-kenya-day-hike/",
+    "datePublished": "2026-12-06T08:07:48.000Z",
+    "dateModified": "2026-12-06T08:07:48.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://savannaguides.com/content/images/2026/12/likii-north-story/hero.jpg",
+        "width": 1200,
+        "height": 900
+    },
+    "keywords": "Trails, Mount Kenya",
+    "description": "从 Nanyuki 骑车出发，在 Sirimon Gate 度过一个月光皎洁的夜晚，再趁着晴朗的一天穿越高山荒原，抵达 Mount Kenya（肯尼亚山）海拔约 4,050 m 的 Likii North 观景点。",
+    "mainEntityOfPage": "https://savannaguides.com/likii-north-mount-kenya-day-hike/",
+    "inLanguage": "zh-Hans"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.0">
+    <link rel="alternate" type="application/rss+xml" title="Savanna Guides" href="https://savannaguides.com/rss/">
+    
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/sodo-search.min.js" data-key="8d28d3b35d87a2006f6822161a" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/main.css" data-sodo-search="https://savannaguides.com/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://savannaguides.com/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=c3279e12f0"></script><style>:root {--ghost-accent-color: #10540d;}</style>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=c3279e12f0">
+    <style>
+@font-face {
+  font-family: 'Forta';
+  src: url('/assets/fonts/Forta.woff') format('woff');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: normal;
+}
+</style>
+
+<style>
+  h1, h2, h3, h4, h5, h6 { font-family: 'Forta'; }
+</style> 
+
+
+<style>
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.95rem;
+    color: #1d1f1d; /* charcoal */
+  }
+
+  thead {
+    background: #f3f7f0; /* pale savanna green */
+  }
+
+  th, td {
+    padding: 8px 12px;
+    border: 1px solid #d6e2d1; /* desaturated green-gray */
+    text-align: center;
+  }
+
+  th {
+    color: #10540d; /* savanna green */
+    font-weight: 600;
+  }
+
+  tbody tr:hover {
+    background: #f8faf7; /* subtle hover hint */
+  }
+</style>
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-42V9F2RPQ5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-42V9F2RPQ5');
+</script>
+
+    <style>
+      :root {
+        --primary-subtle-color: var(--ghost-accent-color) !important;
+      }
+    </style>
+
+    <script>
+      // @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+      const ghostHost = "https://savannaguides.com"
+      // @license-end
+    </script>
+
+
+
+
+    <script>
+      if (typeof Storage !== 'undefined') {
+        const currentSavedTheme = localStorage.getItem('theme')
+
+        if (currentSavedTheme && currentSavedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark')
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light')
+        }
+      }
+    </script>
+      <link rel="alternate" hreflang="en" href="https://savannaguides.com/likii-north-mount-kenya-day-hike/" />
+    <link rel="alternate" hreflang="de" href="https://savannaguides.com/de/likii-north-mount-kenya-day-hike/" />
+    <link rel="alternate" hreflang="fr" href="https://savannaguides.com/fr/likii-north-mount-kenya-day-hike/" />
+    <link rel="alternate" hreflang="es" href="https://savannaguides.com/es/likii-north-mount-kenya-day-hike/" />
+    <link rel="alternate" hreflang="it" href="https://savannaguides.com/it/likii-north-mount-kenya-day-hike/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://savannaguides.com/zh/likii-north-mount-kenya-day-hike/" />
+    <link rel="alternate" hreflang="x-default" href="https://savannaguides.com/likii-north-mount-kenya-day-hike/" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="it_IT" />
+  </head>
+  <body class="post-template tag-trails tag-en tag-mount-kenya">
+    
+
+
+
+  
+<header class="m-header with-picture js-header"  data-animate="fade-down">
+  <div class="m-mobile-topbar">
+    <button class="m-icon-button in-mobile-topbar js-open-menu" aria-label="打开菜单" data-i18n="Open menu" data-i18n-attr="aria-label">
+      <span class="icon-menu" aria-hidden="true"></span>
+    </button>
+      <a href="https://savannaguides.com/zh/" class="m-logo sg-brand in-mobile-topbar">
+        <span class="sg-brand__mark">
+          <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+        </span>
+        <span class="sg-brand__wordmark">Savanna Guides</span>
+      </a>
+    <button class="m-icon-button in-mobile-topbar js-open-search"  aria-label="打开搜索" data-i18n="Open search" data-i18n-attr="aria-label">
+      <span class="icon-search" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <div class="m-menu js-menu">
+    <button class="m-icon-button outlined as-close-menu js-close-menu" aria-label="关闭菜单" data-i18n="Close menu" data-i18n-attr="aria-label">
+      <span class="icon-close"></span>
+    </button>
+    <div class="m-menu__main">
+      <div class="l-wrapper">
+        <div class="m-nav js-main-nav">
+          <nav class="m-nav__left js-main-nav-left" role="navigation" aria-label="主菜单" data-i18n="Main menu" data-i18n-attr="aria-label">
+            <ul>
+                <li class="only-desktop">
+                  <a href="https://savannaguides.com/zh/" class="m-logo sg-brand">
+                    <span class="sg-brand__mark">
+                      <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+                    </span>
+                    <span class="sg-brand__wordmark">Savanna Guides</span>
+                  </a>
+                </li>
+                
+    <li class="nav-home">
+      <a href="https://savannaguides.com/zh/">首页</a>
+    </li>
+    <li class="nav-app">
+      <a href="https://savannaguides.com/zh/app/">应用</a>
+    </li>
+    <li class="nav-about">
+      <a href="https://savannaguides.com/zh/about/">关于</a>
+    </li>
+
+              <li class="submenu-option js-submenu-option">
+                <button class="m-icon-button in-menu-main more js-toggle-submenu" aria-label="打开子菜单" data-i18n="Open submenu" data-i18n-attr="aria-label">
+                  <span class="icon-more" aria-hidden="true"></span>
+                </button>
+                <div class="m-submenu js-submenu">
+                  <div class="l-wrapper in-submenu">
+                    <section class="m-recent-articles">
+                      <h3 class="m-submenu-title in-recent-articles" data-i18n="Recent articles">近期文章</h3>
+                          <div class="swiper js-recent-slider">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                  <a href="/zh/likii-north-mount-kenya-day-hike/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/likii-north-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/likii-north-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/likii-north-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/likii-north-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/likii-north-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/likii-north-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/likii-north-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/likii-north-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/likii-north-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Likii North：Mount Kenya 一日行">
+                                      Likii North：Mount Kenya 一日行
+                                    </h3>
+                                    <span class="m-recent-article__date">19分钟前</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/zh/hiking-mount-satima-via-dragons-teeth/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/10/satima-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/10/satima-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/10/satima-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/10/satima-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/10/satima-story/hero.jpg 300w,
+      /content/images/size/w600/2026/10/satima-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/10/satima-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/10/satima-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/10/satima-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="雨中的 Satima">
+                                      雨中的 Satima
+                                    </h3>
+                                    <span class="m-recent-article__date">2个月前</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/zh/gatamaiyu-trail-hike/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/07/IMG_4382.JPG.webp 300w,
+      /content/images/size/w600/format/webp/2026/07/IMG_4382.JPG.webp 600w,
+      /content/images/size/w1000/format/webp/2026/07/IMG_4382.JPG.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/07/IMG_4382.JPG.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/07/IMG_4382.JPG 300w,
+      /content/images/size/w600/2026/07/IMG_4382.JPG 600w,
+      /content/images/size/w1000/2026/07/IMG_4382.JPG 1000w,
+      /content/images/size/w2000/2026/07/IMG_4382.JPG 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/07/IMG_4382.JPG"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Gatamaiyu 徒步路线">
+                                      Gatamaiyu 徒步路线
+                                    </h3>
+                                    <span class="m-recent-article__date">4个月前</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/zh/weekend-camping-at-gura-river-camp/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/04/DSC05378.JPG.webp 300w,
+      /content/images/size/w600/format/webp/2026/04/DSC05378.JPG.webp 600w,
+      /content/images/size/w1000/format/webp/2026/04/DSC05378.JPG.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/04/DSC05378.JPG.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/04/DSC05378.JPG 300w,
+      /content/images/size/w600/2026/04/DSC05378.JPG 600w,
+      /content/images/size/w1000/2026/04/DSC05378.JPG 1000w,
+      /content/images/size/w2000/2026/04/DSC05378.JPG 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/04/DSC05378.JPG"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="周末露营：Gura River Camp">
+                                      周末露营：Gura River Camp
+                                    </h3>
+                                    <span class="m-recent-article__date">8个月前</span>
+                                  </a>
+                                </div>
+                            </div>
+                          </div>
+                    </section>
+                    <section class="m-tags">
+                      <h3 class="m-submenu-title" data-i18n="Tags">标签</h3>
+                        <ul>
+                            <li>
+                              <a href="/zh/tag/aberdare/">Aberdare</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/campsites/">露营地</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/hikes/">徒步</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/kiambu/">Kiambu</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/laikipia/">Laikipia</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/mount-kenya/">Mount Kenya</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/ngare-ndare/">Ngare Ndare</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/trails/">徒步路线</a>
+                            </li>
+                        </ul>
+                    </section>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </nav>
+          <div class="m-nav__right">
+            <button class="m-icon-button in-menu-main js-open-search"  aria-label="打开搜索" data-i18n="Open search" data-i18n-attr="aria-label">
+              <span class="icon-search" aria-hidden="true"></span>
+            </button>
+            <div class="m-toggle-darkmode js-tooltip" data-tippy-content="Toggle light/dark mode" data-i18n="Toggle dark mode" data-i18n-attr="data-tippy-content" tabindex="0">
+              <label for="toggle-darkmode" class="sr-only" data-i18n-text>
+                切换浅色/深色模式
+              </label>
+              <input id="toggle-darkmode" type="checkbox" class="js-toggle-darkmode">
+              <div>
+                <span class="icon-moon moon" aria-hidden="true"></span>
+                <span class="icon-sunny sun" aria-hidden="true"></span>
+              </div>
+            </div>
+            <details class="m-lang-menu js-lang-menu">
+              <summary class="m-lang-switch" aria-label="选择语言">
+                <span class="icon-globe" aria-hidden="true"></span>
+                <span class="m-lang-switch__text" translate="no" data-lang-current>ZH</span>
+              </summary>
+              <ul class="m-lang-menu__list" translate="no">
+                <li><a data-lang-link="en" lang="en" hreflang="en" href="/likii-north-mount-kenya-day-hike/">English</a></li>
+                <li><a data-lang-link="de" lang="de" hreflang="de" href="/de/likii-north-mount-kenya-day-hike/">Deutsch</a></li>
+                <li><a data-lang-link="fr" lang="fr" hreflang="fr" href="/fr/likii-north-mount-kenya-day-hike/">Français</a></li>
+                <li><a data-lang-link="es" lang="es" hreflang="es" href="/es/likii-north-mount-kenya-day-hike/">Español</a></li>
+                <li><a data-lang-link="it" lang="it" hreflang="it" href="/it/likii-north-mount-kenya-day-hike/">Italiano</a></li>
+                <li><a data-lang-link="zh" lang="zh-Hans" hreflang="zh-Hans" href="/zh/likii-north-mount-kenya-day-hike/" aria-current="true">简体中文</a></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</header>
+  <main class="sg-likii"
+  data-label-fri="Fri"
+  data-label-sat="Sat"
+  data-label-mode-bike="By bike"
+  data-label-mode-camp="At camp"
+  data-label-mode-foot="On foot"
+  data-label-zone-lower="Lower slopes"
+  data-label-zone-forest="Forest"
+  data-label-zone-heath="Heath"
+  data-label-zone-moorland="Moorland">
+
+  <header class="sg-likii__hero">
+      <div class="sg-likii__hero-image">
+        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/likii-north-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/likii-north-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/likii-north-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/likii-north-story/hero.jpg.webp 2000w
+    "
+    sizes="100vw"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/likii-north-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/likii-north-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/likii-north-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/likii-north-story/hero.jpg 2000w
+    "
+    sizes="100vw"
+    src="/content/images/size/w2000/2026/12/likii-north-story/hero.jpg"
+    alt="两名徒步者站在 Likii North 观景点的岩石小丘上，身后是蓝天白云下 Mount Kenya 嶙峋的主峰"
+    
+    decoding="async"
+  />
+</picture>
+      </div>
+    <div class="sg-likii__hero-text">
+      <span class="sg-likii__kicker">Mount Kenya National Park · Field Story</span>
+      <h1 class="sg-likii__title">Likii North：Mount Kenya 一日行</h1>
+        <p class="sg-likii__subtitle">从 Nanyuki 骑车出发，在 Sirimon Gate 度过一个月光皎洁的夜晚，再趁着晴朗的一天穿越高山荒原，抵达 Mount Kenya（肯尼亚山）海拔约 4,050 m 的 Likii North 观景点。</p>
+    </div>
+  </header>
+
+  <div class="sg-likii__ledger">
+    <figure class="sg-likii__profile">
+      <div class="sg-likii__spark" aria-hidden="true" translate="no">
+  <svg class="sg-likii__spark-sprite" width="0" height="0" focusable="false"><symbol id="sg-likii__spark-icon-town" viewBox="0 0 15 15"><path d="m10.651 6.121c-.0445-.0357-.0999-.05516-.157-.05516s-.1125.01946-.157.05516l-2.245 1.808c-.02881.02323-.05204.05263-.06796.08603-.01593.03341-.02414.06997-.02404.10697v4.625c0 .0671.02666.1315.0741.1789.04745.0474.1118.0741.1789.0741h1.494c.0671 0 .13145-.0267.1789-.0741s.0741-.1118.0741-.1789v-1.747h1v1.747c0 .0671.0267.1315.0741.1789.0475.0474.1118.0741.1789.0741h1.494c.0671 0 .1315-.0267.1789-.0741s.0741-.1118.0741-.1789v-4.627c.0007-.03831-.0074-.07627-.0237-.11095s-.0404-.06514-.0703-.08905zm-.651 3.879h-1v-1h1zm2 0h-1v-1h1zm-6.29-9.184997c-.02299-.034654-.05419-.063081-.09083-.082746s-.07758-.029956-.11917-.029956c-.04158 0-.08252.010291-.11916.029956-.03665.019665-.06785.048092-.09084.082746l-3.248 4.120997c-.02752.0415-.04214.09021-.042.14v7.671c-.00013.0331.00626.0659.0188.0965s.031.0585.0543.082c.02331.0235.05102.0422.08154.0549.03053.0128.06327.0195.09636.0196h2.5c.06632-.0008.12964-.0277.17626-.0749.04661-.0471.07275-.1108.07274-.1771v-1.748h1v1.748c0 .0668.02655.1309.07381.1782s.11136.0738.17819.0738h.748v-6c-.00004-.07511.01684-.14926.04938-.21695.03255-.06769.07993-.12718.13862-.17405l1.812-1.609c0-.05-3.29-4.184997-3.29-4.184997zm-1.71 8.184997h-1v-1h1zm0-3h-1v-1h1zm2 3h-1v-1h1zm0-3h-1v-1h1z"/></symbol><symbol id="sg-likii__spark-icon-gate" viewBox="0 0 15 15"><path d="M1 2.75A.75.75 0 0 1 1.75 2h1.114c.09 0 .18.016.263.048l3.386 1.27A.75.75 0 0 1 7 4.02v5.96a.75.75 0 0 1-.487.702L3 12v.25a.75.75 0 0 1-.75.75h-.5a.75.75 0 0 1-.75-.75v-9.5Zm3 5.736v-4.87a.25.25 0 0 0-.162-.234l-.5-.187A.25.25 0 0 0 3 3.429v5.224c0 .17.167.291.33.237l.5-.166A.25.25 0 0 0 4 8.486ZM5 4.18v3.807a.25.25 0 0 0 .33.238l.5-.167A.25.25 0 0 0 6 7.82V4.366a.25.25 0 0 0-.162-.234l-.5-.187A.25.25 0 0 0 5 4.179Zm9-1.43a.75.75 0 0 0-.75-.75h-1.114a.75.75 0 0 0-.263.048l-3.386 1.27A.75.75 0 0 0 8 4.02v5.96a.75.75 0 0 0 .487.702L12 12v.25c0 .414.336.75.75.75h.5a.75.75 0 0 0 .75-.75v-9.5Zm-2.83 5.974a.25.25 0 0 1-.17-.238v-4.87a.25.25 0 0 1 .162-.234l.5-.187a.25.25 0 0 1 .338.234v5.224a.25.25 0 0 1-.33.237l-.5-.166ZM10 4.179v3.807a.25.25 0 0 1-.33.238l-.5-.167A.25.25 0 0 1 9 7.82V4.366a.25.25 0 0 1 .162-.234l.5-.187a.25.25 0 0 1 .338.234Z"/></symbol><symbol id="sg-likii__spark-icon-campsite" viewBox="0 0 15 15"><path d="M14 10V11C14 11.5523 13.5523 12 13 12H2C1.44772 12 1 11.5523 1 11V10C1 9.44772 1.44772 9.00001 2 9.00001H2.25L7.03206 1.25762C7.24699 0.90965 7.75302 0.909651 7.96794 1.25762L12.75 9.00001H13C13.5523 9.00001 14 9.44772 14 10ZM10.5 9.00001L7.5 4.00001L4.5 9.00001H10.5Z"/></symbol><symbol id="sg-likii__spark-icon-mountain" viewBox="0 0 15 15"><path d="m7.5 1c-.3 0-.4.2-.6.4l-5.8 9.5c-.1.1-.1.3-.1.4 0 .5.4.7.7.7h11.6c.4 0 .7-.2.7-.7 0-.2 0-.2-.1-.4l-5.7-9.5c-.2-.2-.4-.4-.7-.4zm0 1.5 3.3 5.5h-.8l-1.5-1.5-1 1.5-1-1.5-1.5 1.5h-.9z"/></symbol><symbol id="sg-likii__spark-icon-bicycle" viewBox="0 0 15 15"><path d="M7.5,2c-0.6761-0.01-0.6761,1.0096,0,1H9v1.2656l-2.8027,2.334L5.2226,4H5.5c0.6761,0.01,0.6761-1.0096,0-1h-2 c-0.6761-0.01-0.6761,1.0096,0,1h0.6523L5.043,6.375C4.5752,6.1424,4.0559,6,3.5,6C1.5729,6,0,7.5729,0,9.5S1.5729,13,3.5,13 S7,11.4271,7,9.5c0-0.6699-0.2003-1.2911-0.5293-1.8242L9.291,5.3262l0.4629,1.1602C8.7114,7.0937,8,8.2112,8,9.5 c0,1.9271,1.5729,3.5,3.5,3.5S15,11.4271,15,9.5S13.4271,6,11.5,6c-0.2831,0-0.5544,0.0434-0.8184,0.1074L10,4.4023V2.5 c0-0.2761-0.2239-0.5-0.5-0.5H7.5z M3.5,7c0.5923,0,1.1276,0.2119,1.5547,0.5527l-1.875,1.5625 c-0.5109,0.4273,0.1278,1.1945,0.6406,0.7695l1.875-1.5625C5.8835,8.674,6,9.0711,6,9.5C6,10.8866,4.8866,12,3.5,12S1,10.8866,1,9.5 S2.1133,7,3.5,7L3.5,7z M11.5,7C12.8866,7,14,8.1134,14,9.5S12.8866,12,11.5,12S9,10.8866,9,9.5c0-0.877,0.4468-1.6421,1.125-2.0879 l0.9102,2.2734c0.246,0.6231,1.1804,0.2501,0.9297-0.3711l-0.9082-2.2695C11.2009,7.0193,11.3481,7,11.5,7L11.5,7z"/></symbol><symbol id="sg-likii__spark-icon-hiking" viewBox="0 0 15 15"><path d="M9.375 13.75 L9.375 10 C9.375 9.83424 9.309152 9.675268 9.191942 9.558058 L7.941942 8.308058 C7.697864 8.063981 7.302136 8.063981 7.058058 8.308058 C6.813981 8.552136 6.813981 8.947864 7.058058 9.191942 L8.308058 10.441942 L8.125 10 L8.125 13.75 C8.125 14.095178 8.404822 14.375 8.75 14.375 C9.095178 14.375 9.375 14.095178 9.375 13.75 Z M8.116496 8.852749 L8.741496 5.102749 C8.798243 4.762268 8.568231 4.440251 8.227749 4.383504 C7.887268 4.326757 7.565251 4.556769 7.508504 4.897251 L6.883504 8.647251 C6.826757 8.987732 7.056769 9.309749 7.397251 9.366496 C7.737732 9.423243 8.059749 9.193231 8.116496 8.852749 Z M7.5 8.125 L6.25 8.125 C5.904822 8.125 5.625 8.404822 5.625 8.75 C5.625 9.095178 5.904822 9.375 6.25 9.375 L7.5 9.375 C7.845178 9.375 8.125 9.095178 8.125 8.75 C8.125 8.404822 7.845178 8.125 7.5 8.125 Z M7.650464 5.406744 C8.86374 6.822236 9.789238 7.5 11.25 7.5 C11.595178 7.5 11.875 7.220178 11.875 6.875 C11.875 6.529822 11.595178 6.25 11.25 6.25 C10.275415 6.25 9.588283 5.746798 8.599536 4.593256 C8.374897 4.331177 7.980335 4.300826 7.718256 4.525464 C7.456177 4.750103 7.425826 5.144665 7.650464 5.406744 Z M8.566892 4.558009 L8.455142 4.446284 C7.749294 3.740361 6.541387 4.106097 6.345632 5.085098 L5.637138 8.627423 C5.56944 8.965897 5.788948 9.295164 6.127423 9.362862 C6.465897 9.43056 6.795164 9.211052 6.862862 8.872577 L7.571362 5.330221 C7.571362 5.330223 7.571325 5.330234 7.571285 5.330193 L7.683108 5.441991 C7.927213 5.686042 8.322941 5.685997 8.566991 5.441892 C8.811042 5.197787 8.810997 4.802059 8.566892 4.558009 Z M5.643661 8.598415 L4.393661 13.598415 C4.309943 13.933287 4.513543 14.272621 4.848415 14.356339 C5.183287 14.440057 5.522621 14.236457 5.606339 13.901585 L6.856339 8.901585 C6.940057 8.566713 6.736457 8.227379 6.401585 8.143661 C6.066713 8.059943 5.727379 8.263543 5.643661 8.598415 Z M10.625 5.9375 L10.625 13.75 C10.625 14.095178 10.904822 14.375 11.25 14.375 C11.595178 14.375 11.875 14.095178 11.875 13.75 L11.875 5.9375 C11.875 5.592322 11.595178 5.3125 11.25 5.3125 C10.904822 5.3125 10.625 5.592322 10.625 5.9375 Z M5 3.75 L4.825475 3.75 C4.287436 3.75 3.80976 4.094289 3.639621 4.604718 L2.844573 6.989857 C2.735418 7.317322 2.912393 7.671272 3.239858 7.780427 L4.177358 8.092927 C4.534002 8.211809 4.914136 7.991208 4.987863 7.622573 L5.612863 4.497573 C5.690212 4.110828 5.394404 3.75 5 3.75 Z M5 5 L5 4.375 L4.387137 4.252427 L3.762137 7.377427 L4.572642 6.907073 L3.635142 6.594573 L4.030427 7.385143 L4.825477 4.999999 C4.825477 4.999999 4.825476 5 4.825475 5 L5 5 Z M8.4375 2.1875 C8.4375 2.187503 8.437503 2.1875 8.4375 2.1875 C8.437497 2.1875 8.4375 2.187503 8.4375 2.1875 C8.4375 2.187497 8.437497 2.1875 8.4375 2.1875 C8.437503 2.1875 8.4375 2.187497 8.4375 2.1875 Z M9.6875 2.1875 C9.6875 1.497145 9.127863 0.9375 8.4375 0.9375 C7.747137 0.9375 7.1875 1.497145 7.1875 2.1875 C7.1875 2.877855 7.747137 3.4375 8.4375 3.4375 C9.127863 3.4375 9.6875 2.877855 9.6875 2.1875 Z"/></symbol></svg>
+  <svg class="sg-likii__spark-svg" viewBox="0 0 1000 160" preserveAspectRatio="none" focusable="false">
+    <path class="sg-likii__spark-area" d="M0 146.8L29.1 147.1L52.1 145.1L68.4 145.6L83.3 143.7L105.5 144.2L124.8 142.1L160.9 139.5L185.1 138.7L204.6 136.9L226.8 136.1L271.4 130.9L286.9 130.7L312.4 126.5L327.5 125.7L349.2 123.5L363.9 121.7L372.2 119.9L387.4 118.5L406.1 114.2L420.6 112.3L443.1 105.5L456.1 103.1L472.4 102.9L496.4 101.4L508.6 97.9L541.7 90.2L543.8 90.3L552.3 88.6L561.4 88.2L569.6 86.2L586.1 80.7L600.6 78L621.1 69.9L631.6 67.5L657.1 63.1L672.8 61.8L685.6 59.1L694.9 56.3L698.3 53.9L700.4 54L706.7 52.7L717 49.3L743.7 38.3L758.1 34.3L772.5 29.2L799 17.7L838.4 13.2L842.5 12.2L848.6 8.6L850.6 8.1L853.6 8.3L857.6 10.9L863.7 12.9L894.8 16.7L901 16.9L929.7 29.1L944.2 34.2L958.7 38.3L994 52.3L1000.4 53.7L1003.4 53.3L1003.4 160L0 160Z"/>
+    <path class="sg-likii__spark-line is-ride" d="M0 146.8L29.1 147.1L52.1 145.1L68.4 145.6L83.3 143.7L105.5 144.2L124.8 142.1L160.9 139.5L185.1 138.7L204.6 136.9L226.8 136.1L271.4 130.9L288.9 130.5L312.4 126.5L329.7 125.5L363.9 121.7L372.2 119.9L387.4 118.5L406.1 114.2L420.6 112.3L443.1 105.5L456.1 103.1L472.4 102.9L496.4 101.4L508.6 97.9L541.7 90.2L543.8 90.3L552.3 88.6L561.4 88.2L569.6 86.2L586.1 80.7L600.6 78L621.1 69.9L631.6 67.5L657.1 63.1L672.8 61.8L685.6 59.1L694.9 56.3" vector-effect="non-scaling-stroke"/>
+    <path class="sg-likii__spark-line is-hike" d="M698.3 53.9L700.4 54L706.7 52.7L717 49.3L743.7 38.3L758.1 34.3L772.5 29.2L799 17.7L838.4 13.2L842.5 12.2L848.6 8.6L851.5 8.1L853.6 8.3L857.6 10.9L863.7 12.9L894.8 16.7L901 16.9L929.7 29.1L944.2 34.2L958.7 38.3L994 52.3L1000.4 53.7L1003.4 53.3" vector-effect="non-scaling-stroke"/>
+  </svg>
+  <span class="sg-likii__spark-grid" style="top:91.67%">2,000 m</span>
+  <span class="sg-likii__spark-grid" style="top:50%">3,000 m</span>
+  <span class="sg-likii__spark-grid" style="top:8.33%">4,000 m</span>
+  <span class="sg-likii__spark-slope is-ride" style="left:22.83%;top:84.96%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-bicycle"/></svg></span>
+  <span class="sg-likii__spark-slope is-ride" style="left:57.57%;top:52.77%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-bicycle"/></svg></span>
+  <span class="sg-likii__spark-slope is-hike is-wide-only" style="left:77.31%;top:18.09%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-hiking"/></svg></span>
+  <span class="sg-likii__spark-slope is-hike" style="left:92.57%;top:17.18%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-hiking"/></svg></span>
+  <span class="sg-likii__spark-mark is-town" style="left:0%;top:91.75%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-town"/></svg></span>
+  <span class="sg-likii__spark-mark is-gate" style="left:45.65%;top:64.38%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-gate"/></svg></span>
+  <span class="sg-likii__spark-mark is-campsite" style="left:69.83%;top:33.63%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-campsite"/></svg></span>
+  <span class="sg-likii__spark-mark is-mountain" style="left:84.79%;top:5.67%"><svg viewBox="0 0 15 15" focusable="false"><use href="#sg-likii__spark-icon-mountain"/></svg></span>
+</div>
+    </figure>
+    <dl class="sg-likii__climb">
+      <div><svg class="sg-likii__climb-icon" viewBox="0 0 15 15" aria-hidden="true" focusable="false"><use href="#sg-likii__spark-icon-town"/></svg><dt>周五下午</dt><dd>Nanyuki · 2,006 m</dd></div>
+      <div><svg class="sg-likii__climb-icon" viewBox="0 0 15 15" aria-hidden="true" focusable="false"><use href="#sg-likii__spark-icon-gate"/></svg><dt>周五晚上</dt><dd>Sirimon Gate · 2,655 m</dd></div>
+      <div><svg class="sg-likii__climb-icon" viewBox="0 0 15 15" aria-hidden="true" focusable="false"><use href="#sg-likii__spark-icon-campsite"/></svg><dt>周六上午</dt><dd>Old Moses · 3,390 m</dd></div>
+      <div><svg class="sg-likii__climb-icon" viewBox="0 0 15 15" aria-hidden="true" focusable="false"><use href="#sg-likii__spark-icon-mountain"/></svg><dt>周六午间</dt><dd>Likii North · 4,050 m</dd></div>
+    </dl>
+    <p class="sg-likii__byline">
+      <span>作者：<strong>Savanna Guides</strong></span>
+      <span>到访时间：2026年十一月27–28日</span>
+      <span>发布于 2026年十二月6日</span>
+      <span>骑行 34.6 km · 徒步 12.5 km</span>
+      <span>7 分钟阅读</span>
+    </p>
+  </div>
+
+  <div class="sg-likii__body">
+    <h2 id="above-the-likii-north-valley">Likii North 山谷之上</h2><p><em>Likii North 观景点 · 海拔约 4,050 m · 2026年十一月28日 星期六</em></p><p>Mount Kenya（肯尼亚山）的两座主峰 Batian 和 Nelion 就矗立在正前方，在晴空下轮廓分明。那是一个周六，刚过下午一点，我站在 Likii North 山谷上方的一座岩石小丘上。身后，高山荒原一路向下延伸，直到平原。</p><p>前一天下午，我骑着自行车从 Nanyuki 的家出发。结果，这成了我在 Mount Kenya 走过的最棒的一次一日徒步。</p><figure class="kg-card kg-image-card kg-width-wide"><a href="https://savannaguides.com/content/images/2026/12/likii-north-story/route-map.jpg"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/likii-north-story/route-map.jpg.webp 600w, /content/images/size/w1000/format/webp/2026/12/likii-north-story/route-map.jpg.webp 1000w, /content/images/size/w1600/format/webp/2026/12/likii-north-story/route-map.jpg.webp 1600w, /content/images/size/w2400/format/webp/2026/12/likii-north-story/route-map.jpg.webp 2400w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/route-map.jpg" class="kg-image" alt="从 Nanyuki 前往 Mount Kenya 的路线街道图：实线为骑行路线，从 Nanyuki 附近向东，再沿 Sirimon 公路向南穿过森林，经过 Sirimon Gate 抵达 Old Moses；虚线为步行路线，向东南通往 Likii North 观景点，Batian 位于更远的东南方" loading="lazy" width="3506" height="2904" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/route-map.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/route-map.jpg 1000w, https://savannaguides.com/content/images/size/w1600/2026/12/likii-north-story/route-map.jpg 1600w, https://savannaguides.com/content/images/size/w2400/2026/12/likii-north-story/route-map.jpg 2400w" sizes="(min-width: 1200px) 1200px"></picture></a></figure><h2 id="up-from-nanyuki">从 Nanyuki 出发上山</h2><p><em>星期五，十一月27日 · 下午 · 骑行26 km · 2,000 → 2,650 m</em></p><p>我住在 Nanyuki，从家门口到 Sirimon Gate 比到 Nairobi 近得多。Outdoorer 的队伍要在周六凌晨四点半从 Nairobi 出发，所以我提前一天下午骑车上山，在入口处过夜。</p><p>快到两点时，我把露营装备绑上自行车出发了。通往入口的路全程铺装，大部分是上坡，26 km 内爬升约 750 米。驮着行李，这比我预想的要吃力。</p><p>三点半，我到了进入公园的岔路口。最后通往入口的这一段集中了大部分爬升，我骑了两个多小时。</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/turnoff-sign.jpg" class="kg-image" alt="一辆驮满行李的自行车靠在 Kenya Wildlife Service 的橙色 Mount Kenya National Park and Reserve 指示牌上，牌子标示前方 9 km 为 Sirimon Gate、Mathenge Campsite 和 Sirimon Bandas" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/turnoff-sign.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/turnoff-sign.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/turnoff-sign.jpg 1600w" sizes="(min-width: 1200px) 1200px"><figcaption>午后时分，进入公园的岔路口。</figcaption></figure><p>快到六点时，我抵达了入口，距出发已有四个小时。</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/gate-arrival.jpg" class="kg-image" alt="驮满行李的自行车靠在 Sirimon Gate 的石柱上，旁边是一块关于预订 Austrian Hut 的红色告示牌和一具水牛头骨" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/gate-arrival.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/gate-arrival.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/gate-arrival.jpg 1200w" sizes="(min-width: 1200px) 1200px"><figcaption>Sirimon Gate，第一天骑行的终点。</figcaption></figure><figure class="kg-card kg-image-card kg-width-wide"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/park-roads-sign.jpg" class="kg-image" alt="入口处一块黄白相间的国家公园道路告示牌，列出道路狭窄、视线受阻的弯道、陡坡、30 km/h 限速以及野生动物出没等提示" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/park-roads-sign.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/park-roads-sign.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/park-roads-sign.jpg 1200w" sizes="(min-width: 1200px) 1200px"></figure><h2 id="a-lawn-by-the-gate">入口旁的一片草坪</h2><p><em>Sirimon Gate · 约 2,650 m · 周五夜</em></p><p>我在入口处员工宿舍旁的一小片草坪上扎营。</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/gate-lawn.jpg" class="kg-image" alt="傍晚天空下，一片宽阔的绿色草坪，四周环绕着树木，一侧架着一块太阳能板" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/gate-lawn.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/gate-lawn.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/gate-lawn.jpg 1600w" sizes="(min-width: 1200px) 1200px"><figcaption>员工宿舍旁的草坪，我刚到不久。</figcaption></figure><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/likii-north-story/gate-dusk.jpg.webp 600w, /content/images/size/w1000/format/webp/2026/12/likii-north-story/gate-dusk.jpg.webp 1000w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/gate-dusk.jpg" class="kg-image" alt="Sirimon Gate 的建筑，陡峭的深色屋顶、石柱和红色木构件，黄昏时亮着灯" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/gate-dusk.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/gate-dusk.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/gate-dusk.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture></figure><p>天色渐暗时，我搭好了帐篷。</p><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/likii-north-story/tent-dusk.jpg.webp 600w, /content/images/size/w1000/format/webp/2026/12/likii-north-story/tent-dusk.jpg.webp 1000w, /content/images/format/webp/2026/12/likii-north-story/tent-dusk.jpg.webp 1600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/tent-dusk.jpg" class="kg-image" alt="黄昏时在草坪上搭一顶灰色单人帐篷，旁边是铁丝围栏和驮满行李的自行车，后方是员工住房和停着的汽车" loading="lazy" width="1600" height="900" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/tent-dusk.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/tent-dusk.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/tent-dusk.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture></figure><p>夜晚晴朗而宁静。满月刚过几天，月光洒满草坪，斑马来到入口附近吃草。我原以为在 2,650 米的海拔会冷得难熬，结果却睡得很暖和。</p>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/likii-north-story/gate-nightfall-1843.mp4" poster="https://savannaguides.com/content/images/2026/12/likii-north-story/clip-gate-nightfall-1843.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="Sirimon Gate 的草坪和入口建筑笼罩在暮色中，亮着一盏灯"></video><figcaption>入口处，夜幕降临。</figcaption></figure>
+<!--kg-card-end: html-->
+
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/likii-north-story/gate-dawn-0642.mp4" poster="https://savannaguides.com/content/images/2026/12/likii-north-story/clip-gate-dawn-0642.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="从 Sirimon Gate 的门廊望去，驮满行李的自行车在黎明天空下的剪影"></video><figcaption>门廊上的第一缕晨光。</figcaption></figure>
+<!--kg-card-end: html-->
+<p>早上，我在门廊上做了早餐，把行李绑回自行车。不到七点，我就已经骑上了公园里的道路。</p>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/likii-north-story/loading-bike-0643.mp4" poster="https://savannaguides.com/content/images/2026/12/likii-north-story/clip-loading-bike-0643.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="在 Sirimon Gate 一栋建筑的门廊上给自行车装行李的延时影像"></video></figure>
+<!--kg-card-end: html-->
+<h2 id="pushing-to-old-moses">推车前往 Old Moses</h2><p><em>11月28日星期六 · 清晨 · 骑行 9 km · 2,650 → 3,350 m</em></p><p>从入口出发，一条铺装道路爬升 9 km 通往 Old Moses Camp。全程爬升约 700 米，有些路段坡度接近 14%。驮着行李，我很多路段都是推车上去的。</p><p>入口上方一公里半处，一块指示牌标出了 Sirimon Gorge 观景点。此时阳光还没有照进峡谷。</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/likii-north-story/sirimon-gorge.jpg.webp 600w, /content/images/size/w1000/format/webp/2026/12/likii-north-story/sirimon-gorge.jpg.webp 1000w, /content/images/size/w1600/format/webp/2026/12/likii-north-story/sirimon-gorge.jpg.webp 1600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/sirimon-gorge.jpg" class="kg-image" alt="清晨阴影中一道林木茂密的深峡，对岸的森林沐浴在阳光里，远处平原笼罩在薄雾中" loading="lazy" width="2000" height="1500" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/sirimon-gorge.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/sirimon-gorge.jpg 1000w, https://savannaguides.com/content/images/size/w1600/2026/12/likii-north-story/sirimon-gorge.jpg 1600w, https://savannaguides.com/content/images/2026/12/likii-north-story/sirimon-gorge.jpg 2000w" sizes="(min-width: 1200px) 1200px"></picture><figcaption>Sirimon Gorge。</figcaption></figure><p>道路下段穿行在森林中。再往上，树木渐渐让位于灌丛，平原的景色豁然开朗。</p>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/likii-north-story/forest-road-0730.mp4" poster="https://savannaguides.com/content/images/2026/12/likii-north-story/clip-forest-road-0730.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="蓝天下一条穿过高大森林的铺装道路，一名骑行者正朝镜头骑来"></video></figure>
+<!--kg-card-end: html-->
+<figure class="kg-card kg-image-card"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/forest-bike.jpg" class="kg-image" alt="满载行装的自行车停在一条穿林而过的狭窄柏油路旁，身边立着弯道警示牌，低斜的阳光透过树林洒落" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/forest-bike.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/forest-bike.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/forest-bike.jpg 1200w" sizes="(min-width: 720px) 720px"></figure>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/likii-north-story/pushing-plains-0821.mp4" poster="https://savannaguides.com/content/images/2026/12/likii-north-story/clip-pushing-plains-0821.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="一名骑行者沿着穿过灌丛的水泥路向上骑来，旁边是一棵枯树，远处下方是广阔的平原"></video></figure>
+<!--kg-card-end: html-->
+<p>就在 Old Moses 下方不远处，一群水羚站在路旁的空地上。</p>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/likii-north-story/waterbuck-0934.mp4" poster="https://savannaguides.com/content/images/2026/12/likii-north-story/clip-waterbuck-0934.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="大约八头水羚或站或卧，聚在一片边缘长满石楠的草地上，头顶是蓝天白云"></video></figure>
+<!--kg-card-end: html-->
+<p>我在十点前不久抵达 Old Moses，距离从入口出发已有三个小时，并在那里与 Outdoorer 的队伍会合。他们从 Nairobi（内罗毕）乘大巴沿同一条路上山。</p><figure class="kg-card kg-image-card kg-width-wide"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/old-moses-sign.jpg" class="kg-image" alt="一块绿色指示牌，上面写着 Old Moses Camp，海拔 3300 m，Mount Kenya（肯尼亚山）的山峰在地平线上显得小小的" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/old-moses-sign.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/old-moses-sign.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/old-moses-sign.jpg 1600w" sizes="(min-width: 1200px) 1200px"></figure><h2 id="heath-and-moorland">石楠灌丛与高山荒原</h2><p><em>周六 · 上午晚些时候 · 步行 5 km · 3,400 → 3,950 m</em></p><p>我们十点刚过便出发了。一行大约 25 人，正好一车，很快就分成了三组：前面的快速组、中间组和收尾组。节奏一直很稳。</p>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/likii-north-story/setting-off-1004.mp4" poster="https://savannaguides.com/content/images/2026/12/likii-north-story/clip-setting-off-1004.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="徒步者排成一列，走在穿过石楠和丛生草的窄径上，Mount Kenya（肯尼亚山）的山峰在远方地平线上"></video><figcaption>从 Old Moses 出发。</figcaption></figure>
+<!--kg-card-end: html-->
+<p>Old Moses 位于森林线以上，所以一出发视野便很开阔：先是石楠灌丛，随后是丛生草荒原。徒步路线穿过两条河谷，分别是 Likii 河和 Ontulili 河。在这样的高度，河流不过是几条小溪。</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/likii-north-story/view-back.jpg.webp 600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/view-back.jpg" class="kg-image" alt="前景是石楠灌木，远处下方是晴空下的平原" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/view-back.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/view-back.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/view-back.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture><figcaption>回望来路。</figcaption></figure><p>走了大约一小时，一块路标标示出岔路口：Likii North 小径在此离开通往 Shipton’s Camp 的 Sirimon 主线。一路上大部分时间，群峰都在视野之中。</p><figure class="kg-card kg-image-card kg-width-wide"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/tussock-plains.jpg" class="kg-image" alt="山坡上的丛生草，远处是平原和晴朗的天空" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/tussock-plains.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/tussock-plains.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/tussock-plains.jpg 1200w" sizes="(min-width: 1200px) 1200px"></figure><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/junction.jpg" class="kg-image" alt="作者站在一块写着 Likii North 的木制路标旁，四周是石楠和丛生草" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/junction.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/junction.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/junction.jpg 1200w" sizes="(min-width: 1200px) 1200px"><figcaption>Likii North 岔路口，海拔约 3,700 m。</figcaption></figure><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/likii-north-story/moorland-ridge.jpg.webp 600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/moorland-ridge.jpg" class="kg-image" alt="金黄色的丛生草荒原向上延伸，连接一道长长的山脊，头顶是蓝天白云" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/moorland-ridge.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/moorland-ridge.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/moorland-ridge.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture></figure><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/peaks-trail.jpg" class="kg-image" alt="一条石径穿过丛生草，通向 Mount Kenya（肯尼亚山）嶙峋的主峰，前景是一根登山杖" loading="lazy" width="2000" height="1500" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/peaks-trail.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/peaks-trail.jpg 1000w, https://savannaguides.com/content/images/size/w1600/2026/12/likii-north-story/peaks-trail.jpg 1600w, https://savannaguides.com/content/images/2026/12/likii-north-story/peaks-trail.jpg 2000w" sizes="(min-width: 1200px) 1200px"><figcaption>徒步路线前方便是 Batian 峰和 Nelion 峰。</figcaption></figure><h2 id="likii-north">Likii North</h2><p><em>周六 · 中午 · 海拔约 4,050 m</em></p><p>在攀登的最后一段，丛生草间出现了更多巨型千里光和半边莲。</p><figure class="kg-card kg-image-card kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/lobelia.jpg" class="kg-image" alt="一株巨型半边莲：高高的绿色花穗从一丛带刺的莲座状叶片中升起，周围是金黄色的丛生草" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/lobelia.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/lobelia.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/lobelia.jpg 1200w" sizes="(min-width: 720px) 720px"><figcaption>徒步路线旁的一株巨型半边莲。</figcaption></figure><p>每个小组都在折返时间之前抵达了观景点。我在一点刚过到达，比 Old Moses 高出约 700 米，距离出发已有三个小时。眼前是一幅开阔的全景：前方群峰近在咫尺，耸立在 Likii North 山谷之上；身后则是远在下方的平原。</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/rocky-moorland.jpg" class="kg-image" alt="布满丛生草的岩石荒原一路向下延伸至平原，天上飘着白云" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/rocky-moorland.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/rocky-moorland.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/rocky-moorland.jpg 1200w" sizes="(min-width: 1200px) 1200px"><figcaption>身后的平原。</figcaption></figure><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/valley-wall.jpg" class="kg-image" alt="陡峭的谷壁向上延伸至蓝天下嶙峋的山峰，坡脚处有一个小小的人影" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/valley-wall.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/valley-wall.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/valley-wall.jpg 1200w" sizes="(min-width: 1200px) 1200px"><figcaption>群峰之下的 Likii North 山谷。</figcaption></figure><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/viewpoint-portrait.jpg" class="kg-image" alt="作者身穿绿色上衣和红色短裤，站在 Likii North 观景点的岩石上挥手，身后是 Mount Kenya（肯尼亚山）嶙峋的主峰" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/viewpoint-portrait.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/viewpoint-portrait.jpg 1000w, https://savannaguides.com/content/images/2026/12/likii-north-story/viewpoint-portrait.jpg 1200w" sizes="(min-width: 1200px) 1200px"><figcaption>在观景点，身后是 Batian 峰和 Nelion 峰。</figcaption></figure><p>我们在那里待了将近一个小时，才开始下山。</p><h2 id="the-long-way-down">漫长的下山路</h2><p><em>周六下午 · 往返 12.5 km · 下降至 3,400 m</em></p><p>我们原路返回，天气一直保持晴好干爽。</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/everlastings.jpg" class="kg-image" alt="丛生草荒原上点缀着白色小花，有一座岩石小丘，远处是平原，天空中灰白云层交错" loading="lazy" width="2000" height="1500" srcset="https://savannaguides.com/content/images/size/w600/2026/12/likii-north-story/everlastings.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/likii-north-story/everlastings.jpg 1000w, https://savannaguides.com/content/images/size/w1600/2026/12/likii-north-story/everlastings.jpg 1600w, https://savannaguides.com/content/images/2026/12/likii-north-story/everlastings.jpg 2000w" sizes="(min-width: 1200px) 1200px"><figcaption>下山途中。</figcaption></figure><p>四点刚过，我们便回到了 Old Moses，距离出发约六个小时。徒步路线上我没有看到野生动物，但骑车下山前往大门的路上，那群水羚又出现了。到了大门，Outdoorer 的大巴在返回 Nairobi 的途中顺路载我回到了 Nanyuki。</p><h2 id="before-you-go">出发之前</h2><h3 id="the-practical-bit">实用信息</h3><h3 id="getting-there">如何前往</h3><p><strong>两种前往方式</strong></p><p>我是跟着 Outdoorer 一起走的，他们组织从 Nairobi（内罗毕）乘大巴出发的 Likii North 一日游。你可以在<a href="https://www.outdoorer.co/events">他们的活动日历</a>上查找。每个行程页面都列有日期、价格、票价包含的内容以及装备清单。</p><p>从 Nanyuki 出发，经公路到 Sirimon Gate 约 26 km，最后 9 km 从一个有路标的岔路口开始。从大门到 Old Moses 还有一条 9 km 的柏油路。这两段我都是骑车完成的。</p><p><em>从 Nairobi 出发一日游 · 从 Nanyuki 经公路前往</em></p><h3 id="time">时间</h3><p><strong>约六小时</strong></p><p>那天我们十点刚过从 Old Moses 出发，一点刚过抵达观景点，四点刚过便回来了。团队设定了固定的折返时间，确保所有人都能在黄昏前早早离开徒步路线。</p><p><em>约 6 小时 · 原路往返</em></p><h3 id="altitude">海拔</h3><p><strong>海拔骤升</strong></p><p>这段徒步从约 3,400 m 开始，到约 4,050 m 结束。如果当天早上从 Nairobi 出发，几个小时内要爬升的高度相当可观。我的优势是在海拔 2,650 m 的大门处过了一夜。</p><h3 id="weather">风雨</h3><p><strong>这次天气干爽</strong></p><p>这一天从头到尾都天气干爽、晴空万里。而我上一次来访是在2025年12月，那时一天之内天气就要变好几回。</p><h3 id="park-fees">公园费用</h3><p><strong>请向 KWS 确认</strong></p><p>如果你自行前往，出发前请向 <a href="https://www.kws.go.ke/">KWS</a> 确认当前的保护费标准。</p><h3 id="camping-at-the-gate">在大门处露营</h3><p><strong>员工宿舍旁的草坪</strong></p><p>我在 Sirimon Gate 员工宿舍旁的一小块草坪上露营。请在大门处询问可以在哪里扎营，并在那里缴纳相关费用。</p><h3 id="from-the-tracks">轨迹数据</h3><p><strong>数据一览</strong></p><p>徒步：从 Old Moses 往返 12.5 km，累计爬升和下降各约 700 m。我们用时六个多小时，其中在山顶停留了将近一个小时。</p><p>骑行路段：从 Nanyuki 到大门 26 km，爬升约 750 m；再到 Old Moses 9 km，爬升 700 m。</p><h3 id="downloads">下载</h3><p><strong>GPS 轨迹</strong></p><p><a href="https://savannaguides.com/content/files/2026/12/likii-north-hike-2026-11-28.gpx">Likii North 徒步，2026年11月28日（GPX）</a></p><p><a href="https://savannaguides.com/content/files/2026/12/likii-north-ride-2026-11-27.gpx">骑行：Nanyuki 至 Old Moses，2026年十一月27–28日（GPX）</a></p><p>这条骑行轨迹的起点离我家只有几公里。</p><h3 id="longer">更长的行程</h3><p><strong>两日环线</strong></p><p>Likii North 也是从 Shipton’s Camp 下山的一条路线。2025年十二月，我在一次两天环线徒步的尾声沿这条路下山：<a href="https://savannaguides.com/zh/returning-to-mount-kenya/">重返 Mount Kenya</a>。</p><h3 id="in-the-app">在应用中</h3><p><strong>Likii North 与 Mount Kenya</strong></p><p>Savanna Guides 应用收录了 Likii North 徒步路线，附路线和离线地图，还有一份 Mount Kenya National Park 指南。</p><p><a href="https://savannaguides.com/links/trails/ke-likii-north">在 Savanna Guides 应用中打开 Likii North 徒步路线</a></p><p><a href="https://savannaguides.com/links/parks/ke-mount-kenya">在 Savanna Guides 应用中打开 Mount Kenya National Park</a></p><hr><p>文字、摄影与视频：Matt Gathu。实地探访：2026年11月27–28日。</p>
+  </div>
+
+  <template class="sg-likii__ticket-template">
+    <a class="sg-likii__ticket" href="/links/trails/ke-likii-north" aria-label="Open the Likii North trail in the Savanna Guides app">
+      <div class="sg-likii__ticket-main">
+        <div class="sg-likii__ticket-head">
+          <span class="sg-likii__ticket-kicker">Savanna Guides app · Trail</span>
+          <span class="sg-likii__ticket-serial">KE · Mount Kenya · Sirimon</span>
+        </div>
+        <h3 class="sg-likii__ticket-title">Likii North</h3>
+        <dl class="sg-likii__ticket-fields">
+          <div><dt>Side</dt><dd>Sirimon</dd></div>
+          <div><dt>Start</dt><dd>Old Moses Camp</dd></div>
+          <div><dt>Type</dt><dd>Out and back</dd></div>
+          <div><dt>My track</dt><dd>12.5 km</dd></div>
+        </dl>
+        <p class="sg-likii__ticket-note">Opens the trail in the Savanna Guides app, with the GPS track, waypoints and offline map. If the app isn't installed you'll land on the website instead.</p>
+      </div>
+      <div class="sg-likii__ticket-stub">
+        <span class="sg-likii__ticket-stub-label">Open trail</span>
+        <div class="sg-likii__ticket-barcode" aria-hidden="true"></div>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+      </div>
+    </a>
+  </template>
+
+  <template class="sg-likii__park-template">
+    <a class="sg-likii__park" href="/links/parks/ke-mount-kenya" aria-label="Open Mount Kenya National Park in the Savanna Guides app">
+      <div class="sg-likii__park-head">
+        <div class="sg-likii__park-bar">
+          <span class="sg-likii__park-brand"><picture><source type="image/webp" srcset="/assets/app/app-icon-white-circle.png.webp"><img src="/assets/app/app-icon-white-circle.png?v=c3279e12f0" alt="" width="26" height="26"></picture>Savanna Guides</span>
+          <span class="sg-likii__park-tag">Park</span>
+        </div>
+        <img class="sg-likii__park-photo" src="/assets/stories/likii-north/mount-kenya.webp?v=c3279e12f0" alt="" width="800" height="1066" loading="lazy" decoding="async">
+      </div>
+      <div class="sg-likii__park-body">
+        <span class="sg-likii__park-kicker">Kenya</span>
+        <h3 class="sg-likii__park-title">Mount Kenya</h3>
+        <p class="sg-likii__park-lede">Come touch the sky</p>
+      </div>
+      <div class="sg-likii__park-stub">
+        <span class="sg-likii__park-cta">Open in Savanna Guides</span>
+        <span class="sg-likii__park-note">Maps, photos and the full guide. Works offline.</span>
+        <span class="sg-likii__park-serial">
+          <span class="sg-likii__park-barcode" aria-hidden="true"></span>
+          <span>ke-mount-kenya</span>
+        </span>
+      </div>
+    </a>
+  </template>
+
+  <aside class="sg-likii__alt" aria-hidden="true" data-mode="bike">
+    <div class="sg-likii__alt-sky">
+      <span class="sg-likii__alt-stars"></span>
+      <span class="sg-likii__alt-sun" data-alt="sun"></span>
+      <span class="sg-likii__alt-moon"></span>
+      <span class="sg-likii__alt-icon">
+        <svg class="is-bike" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"></circle><circle cx="18.5" cy="17.5" r="3.5"></circle><circle cx="15" cy="5" r="1"></circle><path d="M12 17.5V14l-3-3 4-3 2 3h2"></path></svg>
+        <svg class="is-camp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 21 14 3"></path><path d="M20.5 21 10 3"></path><path d="M15.5 21 12 15l-3.5 6"></path><path d="M2 21h20"></path></svg>
+        <svg class="is-foot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"></path><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"></path><path d="M16 17h4"></path><path d="M4 13h4"></path></svg>
+      </span>
+    </div>
+    <div class="sg-likii__alt-read">
+      <span class="sg-likii__alt-ele" data-alt="ele">· m</span>
+      <span class="sg-likii__alt-clock" data-alt="clock"></span>
+      <span class="sg-likii__alt-zone" data-alt="zone"></span>
+    </div>
+    <div class="sg-likii__alt-chart" data-alt="chart">
+      <span class="sg-likii__alt-dot" data-alt="dot"></span>
+    </div>
+  </aside>
+</main>
+
+
+
+      
+<div class="m-search js-search" role="dialog" aria-modal="true" aria-label="搜索" data-i18n="Search" data-i18n-attr="aria-label">
+  <button class="m-icon-button outlined as-close-search js-close-search" aria-label="关闭搜索" data-i18n="Close search" data-i18n-attr="aria-label">
+    <span class="icon-close" aria-hidden="true"></span>
+  </button>
+  <div class="m-search__content">
+    <form class="m-search__form">
+      <div class="pos-relative">
+        <span class="icon-search m-search-icon" aria-hidden="true"></span>
+        <label for="search-input" class="sr-only" data-i18n="Type to search">
+          输入关键词搜索
+        </label>
+        <input id="search-input" type="text" class="m-input in-search js-input-search" placeholder="输入关键词搜索" data-i18n="Type to search" data-i18n-attr="placeholder">
+      </div>
+    </form>
+    <div class="js-search-results hide"></div>
+    <p class="m-not-found align-center hide js-no-results" data-i18n="No results for your search, try something different.">
+      没有找到相关结果，请换个关键词试试。
+    </p>
+  </div>
+</div>
+
+    
+<footer class="m-footer">
+  <div class="m-footer__content">
+    <nav class="m-footer-social">
+      <a href="https://savannaguides.com/rss" aria-label="RSS">
+        <span class="icon-rss" aria-hidden="true"></span>
+      </a>
+    </nav>
+    <p class="m-footer-copyright">
+      <span>Savanna Guides © 2026</span>
+    </p>
+
+  </div>
+</footer>
+    <script defer src="/assets/js/manifest.js?v=c3279e12f0"></script>
+    <script defer src="/assets/js/vendor.js?v=c3279e12f0"></script>
+    <script defer src="/assets/js/app.js?v=c3279e12f0"></script>
+
+      <script type="module" src="/assets/stories/likii-north/story.js?v=c3279e12f0"></script>
+
+
+    
+  </body>
+</html>
