@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>Assistenza Savanna Guides</title>
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preload" href="/assets/css/app.css?v=c79b40bc1c" as="style" />
+    <link rel="preload" href="/assets/js/manifest.js?v=c79b40bc1c" as="script" />
+    <link rel="preload" href="/assets/js/vendor.js?v=c79b40bc1c" as="script" />
+    <link rel="preload" href="/assets/js/app.js?v=c79b40bc1c" as="script" />
+
+      <link rel="preload" href="/assets/css/post.css?v=c79b40bc1c" as="style" />
+  <link rel="preload" href="/assets/js/page.js?v=c79b40bc1c" as="script" />
+
+
+    <style>
+      /* These font-faces are here to make fonts work if the Ghost instance is installed in a subdirectory */
+
+      /* source-sans-pro-regular */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local('SourceSansPro-Regular'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff2?v=c79b40bc1c") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff?v=c79b40bc1c") format('woff');
+      }
+
+      /* source-sans-pro-600 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: local('SourceSansPro-SemiBold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff2?v=c79b40bc1c") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff?v=c79b40bc1c") format('woff');
+      }
+
+      /* source-sans-pro-700 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: local('SourceSansPro-Bold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff2?v=c79b40bc1c") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff?v=c79b40bc1c") format('woff');
+      }
+
+      /* jost-300-light */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-Light.ttf?v=c79b40bc1c") format('truetype');
+      }
+
+      /* jost-300-lightitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-LightItalic.ttf?v=c79b40bc1c") format('truetype');
+      }
+
+      /* jost-400-book */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-Book.ttf?v=c79b40bc1c") format('truetype');
+      }
+
+      /* jost-400-bookitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-BookItalic.ttf?v=c79b40bc1c") format('truetype');
+      }
+
+      /* jost-500-medium */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-Medium.ttf?v=c79b40bc1c") format('truetype');
+      }
+
+      /* jost-500-mediumitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-MediumItalic.ttf?v=c79b40bc1c") format('truetype');
+      }
+
+      /* jost-600-semi */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-Semi.ttf?v=c79b40bc1c") format('truetype');
+      }
+
+      /* jost-600-semiitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-SemiItalic.ttf?v=c79b40bc1c") format('truetype');
+      }
+
+      /* jost-700-bold */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-Bold.ttf?v=c79b40bc1c") format('truetype');
+      }
+
+      /* jost-700-bolditalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-BoldItalic.ttf?v=c79b40bc1c") format('truetype');
+      }
+
+      /* iconmoon */
+      @font-face {
+        font-family: 'icomoon';
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=c79b40bc1c");
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=c79b40bc1c#iefix") format('embedded-opentype'),
+        url("/assets/fonts/icomoon/icomoon.ttf?101fc3?v=c79b40bc1c") format('truetype'),
+        url("/assets/fonts/icomoon/icomoon.woff?101fc3?v=c79b40bc1c") format('woff'),
+        url("/assets/fonts/icomoon/icomoon.svg?101fc3?v=c79b40bc1c#icomoon") format('svg');
+      }
+    </style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/css/app.css?v=c79b40bc1c" media="screen" />
+
+      <link rel="stylesheet" type="text/css" href="/assets/css/post.css?v=c79b40bc1c" media="screen" />
+
+
+    
+
+    <meta name="description" content="Assistenza per l'app Savanna Guides: risposte alle domande più frequenti, soluzioni ai problemi comuni e come contattare il team di supporto.">
+    <link rel="icon" href="https://savannaguides.com/content/images/size/w256h256/2025/09/app-icon-min-white.png" type="image/png">
+    <link rel="canonical" href="https://savannaguides.com/it/support/">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Savanna Guides">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Assistenza Savanna Guides">
+    <meta property="og:description" content="Assistenza per l'app Savanna Guides: risposte alle domande più frequenti, soluzioni ai problemi comuni e come contattare il team di supporto.">
+    <meta property="og:url" content="https://savannaguides.com/it/support/">
+    <meta property="og:image" content="https://savannaguides.com/content/images/2025/09/DSC04560.JPG">
+    <meta property="article:published_time" content="2026-12-17T14:53:02.000Z">
+    <meta property="article:modified_time" content="2026-12-17T14:53:02.000Z">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Assistenza Savanna Guides">
+    <meta name="twitter:description" content="Assistenza per l'app Savanna Guides: risposte alle domande più frequenti, soluzioni ai problemi comuni e come contattare il team di supporto.">
+    <meta name="twitter:url" content="https://savannaguides.com/it/support/">
+    <meta name="twitter:image" content="https://savannaguides.com/content/images/2025/09/DSC04560.JPG">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Savanna Guides">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Savanna Guides",
+        "url": "https://savannaguides.com/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Savanna Guides",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/09/app-icon-min-white-3.png",
+            "width": 1024,
+            "height": 1024
+        },
+        "url": "https://savannaguides.com/author/sgt/",
+        "sameAs": [
+            "https://savannaguides.com/",
+            "https://www.instagram.com/savannaguides"
+        ]
+    },
+    "headline": "Assistenza Savanna Guides",
+    "url": "https://savannaguides.com/it/support/",
+    "datePublished": "2026-12-17T14:53:02.000Z",
+    "dateModified": "2026-12-17T14:53:02.000Z",
+    "description": "Benvenuto nella pagina di assistenza di Savanna Guides! Qui trovi le risposte alle domande più frequenti, consigli per risolvere i problemi e risorse per sfruttare al meglio la nostra app. Se hai ancora bisogno di aiuto, non esitare a contattare il nostro team di supporto. Domande frequenti (FAQ) 1. Come scarico l'app? Puoi scaricare Savanna Guides dall'App Store o da Google Play. Ti basta cercare “Savanna Guides” e toccare “Installa”. 2. Mi serve una connessione internet per usare l'app? No, l'app",
+    "mainEntityOfPage": "https://savannaguides.com/support/",
+    "inLanguage": "it"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.0">
+    <link rel="alternate" type="application/rss+xml" title="Savanna Guides" href="https://savannaguides.com/rss/">
+    
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/sodo-search.min.js" data-key="8d28d3b35d87a2006f6822161a" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/main.css" data-sodo-search="https://savannaguides.com/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://savannaguides.com/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=c79b40bc1c"></script><style>:root {--ghost-accent-color: #10540d;}</style>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=c79b40bc1c">
+    <style>
+@font-face {
+  font-family: 'Forta';
+  src: url('/assets/fonts/Forta.woff') format('woff');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: normal;
+}
+</style>
+
+<style>
+  h1, h2, h3, h4, h5, h6 { font-family: 'Forta'; }
+</style> 
+
+
+<style>
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.95rem;
+    color: #1d1f1d; /* charcoal */
+  }
+
+  thead {
+    background: #f3f7f0; /* pale savanna green */
+  }
+
+  th, td {
+    padding: 8px 12px;
+    border: 1px solid #d6e2d1; /* desaturated green-gray */
+    text-align: center;
+  }
+
+  th {
+    color: #10540d; /* savanna green */
+    font-weight: 600;
+  }
+
+  tbody tr:hover {
+    background: #f8faf7; /* subtle hover hint */
+  }
+</style>
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-42V9F2RPQ5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-42V9F2RPQ5');
+</script>
+
+    <style>
+      :root {
+        --primary-subtle-color: var(--ghost-accent-color) !important;
+      }
+    </style>
+
+    <script>
+      // @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+      const ghostHost = "https://savannaguides.com"
+      // @license-end
+    </script>
+
+
+
+
+    <script>
+      if (typeof Storage !== 'undefined') {
+        const currentSavedTheme = localStorage.getItem('theme')
+
+        if (currentSavedTheme && currentSavedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark')
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light')
+        }
+      }
+    </script>
+      <link rel="alternate" hreflang="en" href="https://savannaguides.com/support/" />
+    <link rel="alternate" hreflang="de" href="https://savannaguides.com/de/support/" />
+    <link rel="alternate" hreflang="fr" href="https://savannaguides.com/fr/support/" />
+    <link rel="alternate" hreflang="es" href="https://savannaguides.com/es/support/" />
+    <link rel="alternate" hreflang="it" href="https://savannaguides.com/it/support/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://savannaguides.com/zh/support/" />
+    <link rel="alternate" hreflang="x-default" href="https://savannaguides.com/support/" />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+  </head>
+  <body class="page-template page-support">
+    
+
+
+
+  
+<header class="m-header  js-header"  data-animate="fade-down">
+  <div class="m-mobile-topbar">
+    <button class="m-icon-button in-mobile-topbar js-open-menu" aria-label="Apri menu" data-i18n="Open menu" data-i18n-attr="aria-label">
+      <span class="icon-menu" aria-hidden="true"></span>
+    </button>
+      <a href="https://savannaguides.com/it/" class="m-logo sg-brand in-mobile-topbar">
+        <span class="sg-brand__mark">
+          <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+        </span>
+        <span class="sg-brand__wordmark">Savanna Guides</span>
+      </a>
+    <button class="m-icon-button in-mobile-topbar js-open-search"  aria-label="Apri ricerca" data-i18n="Open search" data-i18n-attr="aria-label">
+      <span class="icon-search" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <div class="m-menu js-menu">
+    <button class="m-icon-button outlined as-close-menu js-close-menu" aria-label="Chiudi menu" data-i18n="Close menu" data-i18n-attr="aria-label">
+      <span class="icon-close"></span>
+    </button>
+    <div class="m-menu__main">
+      <div class="l-wrapper">
+        <div class="m-nav js-main-nav">
+          <nav class="m-nav__left js-main-nav-left" role="navigation" aria-label="Menu principale" data-i18n="Main menu" data-i18n-attr="aria-label">
+            <ul>
+                <li class="only-desktop">
+                  <a href="https://savannaguides.com/it/" class="m-logo sg-brand">
+                    <span class="sg-brand__mark">
+                      <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+                    </span>
+                    <span class="sg-brand__wordmark">Savanna Guides</span>
+                  </a>
+                </li>
+                
+    <li class="nav-home">
+      <a href="https://savannaguides.com/it/">Home</a>
+    </li>
+    <li class="nav-app">
+      <a href="https://savannaguides.com/it/app/">App</a>
+    </li>
+    <li class="nav-about">
+      <a href="https://savannaguides.com/it/about/">Chi siamo</a>
+    </li>
+
+              <li class="submenu-option js-submenu-option">
+                <button class="m-icon-button in-menu-main more js-toggle-submenu" aria-label="Apri sottomenu" data-i18n="Open submenu" data-i18n-attr="aria-label">
+                  <span class="icon-more" aria-hidden="true"></span>
+                </button>
+                <div class="m-submenu js-submenu">
+                  <div class="l-wrapper in-submenu">
+                    <section class="m-recent-articles" data-i18n-fallback>
+                      <h3 class="m-submenu-title in-recent-articles" data-i18n="Recent articles">Articoli recenti</h3>
+                          <div class="swiper js-recent-slider">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                  <a href="/it/likii-north-mount-kenya-day-hike/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/likii-north-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/likii-north-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/likii-north-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/likii-north-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/likii-north-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/likii-north-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/likii-north-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/likii-north-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/likii-north-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Likii North: il Mount Kenya in un giorno">
+                                      Likii North: il Mount Kenya in un giorno
+                                    </h3>
+                                    <span class="m-recent-article__date">11 giorni fa</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/it/hiking-mount-satima-via-dragons-teeth/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/10/satima-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/10/satima-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/10/satima-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/10/satima-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/10/satima-story/hero.jpg 300w,
+      /content/images/size/w600/2026/10/satima-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/10/satima-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/10/satima-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/10/satima-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Satima sotto la pioggia">
+                                      Satima sotto la pioggia
+                                    </h3>
+                                    <span class="m-recent-article__date">2 mesi fa</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/it/gatamaiyu-trail-hike/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/07/IMG_4382.JPG.webp 300w,
+      /content/images/size/w600/format/webp/2026/07/IMG_4382.JPG.webp 600w,
+      /content/images/size/w1000/format/webp/2026/07/IMG_4382.JPG.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/07/IMG_4382.JPG.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/07/IMG_4382.JPG 300w,
+      /content/images/size/w600/2026/07/IMG_4382.JPG 600w,
+      /content/images/size/w1000/2026/07/IMG_4382.JPG 1000w,
+      /content/images/size/w2000/2026/07/IMG_4382.JPG 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/07/IMG_4382.JPG"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Escursione sul sentiero Gatamaiyu">
+                                      Escursione sul sentiero Gatamaiyu
+                                    </h3>
+                                    <span class="m-recent-article__date">5 mesi fa</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/it/weekend-camping-at-gura-river-camp/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/04/DSC05378.JPG.webp 300w,
+      /content/images/size/w600/format/webp/2026/04/DSC05378.JPG.webp 600w,
+      /content/images/size/w1000/format/webp/2026/04/DSC05378.JPG.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/04/DSC05378.JPG.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/04/DSC05378.JPG 300w,
+      /content/images/size/w600/2026/04/DSC05378.JPG 600w,
+      /content/images/size/w1000/2026/04/DSC05378.JPG 1000w,
+      /content/images/size/w2000/2026/04/DSC05378.JPG 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/04/DSC05378.JPG"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Weekend in tenda al Gura River Camp">
+                                      Weekend in tenda al Gura River Camp
+                                    </h3>
+                                    <span class="m-recent-article__date">8 mesi fa</span>
+                                  </a>
+                                </div>
+                            </div>
+                          </div>
+                    </section>
+                    <section class="m-tags" data-i18n-fallback>
+                      <h3 class="m-submenu-title" data-i18n="Tags">Tag</h3>
+                        <ul>
+                            <li>
+                              <a href="/it/tag/aberdare/">Aberdare</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/campsites/">Campeggi</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/hikes/">Escursioni</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/kiambu/">Kiambu</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/laikipia/">Laikipia</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/mount-kenya/">Mount Kenya</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/ngare-ndare/">Ngare Ndare</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/trails/">Sentieri</a>
+                            </li>
+                        </ul>
+                    </section>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </nav>
+          <div class="m-nav__right">
+            <button class="m-icon-button in-menu-main js-open-search"  aria-label="Apri ricerca" data-i18n="Open search" data-i18n-attr="aria-label">
+              <span class="icon-search" aria-hidden="true"></span>
+            </button>
+            <div class="m-toggle-darkmode js-tooltip" data-tippy-content="Toggle light/dark mode" data-i18n="Toggle dark mode" data-i18n-attr="data-tippy-content" tabindex="0">
+              <label for="toggle-darkmode" class="sr-only" data-i18n-text>
+                Attiva/disattiva modalità chiara/scura
+              </label>
+              <input id="toggle-darkmode" type="checkbox" class="js-toggle-darkmode">
+              <div>
+                <span class="icon-moon moon" aria-hidden="true"></span>
+                <span class="icon-sunny sun" aria-hidden="true"></span>
+              </div>
+            </div>
+            <details class="m-lang-menu js-lang-menu">
+              <summary class="m-lang-switch" aria-label="Scegli la lingua">
+                <span class="icon-globe" aria-hidden="true"></span>
+                <span class="m-lang-switch__text" translate="no" data-lang-current>IT</span>
+              </summary>
+              <ul class="m-lang-menu__list" translate="no">
+                <li><a data-lang-link="en" lang="en" hreflang="en" href="/support/">English</a></li>
+                <li><a data-lang-link="de" lang="de" hreflang="de" href="/de/support/">Deutsch</a></li>
+                <li><a data-lang-link="fr" lang="fr" hreflang="fr" href="/fr/support/">Français</a></li>
+                <li><a data-lang-link="es" lang="es" hreflang="es" href="/es/support/">Español</a></li>
+                <li><a data-lang-link="it" lang="it" hreflang="it" href="/it/support/" aria-current="true">Italiano</a></li>
+                <li><a data-lang-link="zh" lang="zh-Hans" hreflang="zh-Hans" href="/zh/support/">简体中文</a></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</header>
+
+<main class="main-wrap">
+    
+  <section class="m-hero no-picture " data-animate="fade">
+    <div class="m-hero__content" data-animate="fade-down">
+      <h1 class="m-hero-title bigger">Assistenza Savanna Guides</h1>
+    </div>
+    </section>
+    <article>
+      <div class="l-content">
+        <div class="l-wrapper in-post" data-animate="fade-up">
+          <div class="l-post-content">
+            <div class="pos-relative js-post-content">
+              <p>Benvenuto nella pagina di assistenza di <strong>Savanna Guides</strong>! Qui trovi le risposte alle domande più frequenti, consigli per risolvere i problemi e risorse per sfruttare al meglio la nostra app. Se hai ancora bisogno di aiuto, non esitare a contattare il nostro team di supporto.</p><hr><h2 id="frequently-asked-questions-faqs">Domande frequenti (FAQ)</h2><p><strong>1. Come scarico l'app?</strong><br>Puoi scaricare <em>Savanna Guides</em> dall'<a href="https://apps.apple.com/us/app/savanna-parks-guide/id6636470632">App Store</a> o da <a href="https://play.google.com/store/apps/details?id=com.mgk.savannaguides">Google Play</a>. Ti basta cercare “Savanna Guides” e toccare “Installa”.</p><p><strong>2. Mi serve una connessione internet per usare l'app?</strong><br>No, l'app funziona offline. Una volta scaricata la guida di un sentiero o di un parco, mappe e dettagli restano accessibili anche nelle zone senza connessione. Il download dei sentieri è gratuito, mentre quello dei parchi fa parte di Premium. Alcune funzioni, come gli aggiornamenti periodici, richiedono però l'accesso a internet.</p><p><strong>3. Come scarico le guide dei parchi?</strong><br>Puoi scaricare le guide dedicate ai singoli parchi direttamente nell'app, selezionando il parco che ti interessa. In questo modo tutte le informazioni, comprese mappe e punti d'interesse, saranno disponibili offline. Il download dei parchi fa parte di Premium.</p><p><strong>4. Come aggiorno la mia guida?</strong><br>Aggiorniamo regolarmente le guide dei parchi con nuove informazioni e miglioramenti. Gli aggiornamenti sono automatici.</p><p><strong>5. L'app è disponibile in più lingue?</strong><br>Sì, al momento l'app è disponibile in inglese e presto arriveranno altre lingue.</p><p><strong>6. Come salvo i miei posti preferiti?</strong><br>Puoi salvare i tuoi sentieri, campeggi e punti panoramici preferiti toccando l'icona a forma di cuore accanto ai dettagli del luogo. Trovi tutti i posti salvati nella scheda “Preferiti”.</p><p><strong>7. Quali dispositivi sono supportati?</strong><br>L'app è compatibile con la maggior parte dei dispositivi iOS e Android, smartphone e tablet compresi. Per un'esperienza ottimale ti consigliamo di usare l'ultima versione del sistema operativo.</p><p><strong>8. Come contatto l'assistenza?</strong><br>Se hai bisogno di ulteriore aiuto, scorri fino alla sezione “Contattaci” per scoprire come raggiungere il nostro team di supporto.</p><hr><h2 id="troubleshooting">Risoluzione dei problemi</h2><p><strong>1. L'app si chiude o si blocca</strong></p><ul><li>Assicurati che l'app sia aggiornata all'ultima versione controllando gli aggiornamenti sull'App Store o su Google Play.</li><li>Chiudi completamente l'app e riavvia il dispositivo.</li><li>Se necessario, disinstalla e reinstalla l'app.</li></ul><p><strong>2. Le mappe non si caricano</strong></p><ul><li>Assicurati che il dispositivo abbia spazio sufficiente per scaricare i dati delle mappe.</li><li>Controlla la connessione internet. Per il primo download potresti dover riconnetterti al Wi-Fi o attivare i dati mobili.</li><li>Se sei offline, verifica di aver scaricato la guida del parco che contiene la mappa che vuoi consultare.</li></ul><p><strong>3. Non riesco a scaricare le guide dei parchi</strong></p><ul><li>Assicurati di avere abbastanza spazio libero sul dispositivo.</li><li>Controlla la connessione internet per il primo download.</li><li>Riavvia l'app e prova di nuovo a scaricare.</li></ul><hr><h2 id="contact-us">Contattaci</h2><p>Hai ancora bisogno di aiuto? Il nostro team di supporto è qui per te!</p><ul><li><strong>Email:</strong> <a href="mailto:hello@savannaguides.com">hello@savannaguides.com</a></li><li><strong>Telefono:</strong> +254-702-006-545 (lun-ven, dalle 9 del mattino alle 5 del pomeriggio, ora EAT)</li></ul><p>Cerchiamo di rispondere a tutte le richieste entro 24 ore nei giorni feriali.</p><hr><h2 id="tips-for-optimizing-your-experience">Consigli per un'esperienza ottimale</h2><ul><li><strong>Tieni l'app aggiornata:</strong> gli aggiornamenti periodici ti garantiscono le informazioni più recenti sui parchi, nuove funzioni e correzioni di bug. Attiva gli aggiornamenti automatici nelle impostazioni del tuo store.</li><li><strong>Consenti l'accesso alla posizione:</strong> per una navigazione precisa e per trovare i punti d'interesse vicini, assicurati di aver attivato i servizi di localizzazione per l'app nelle impostazioni del dispositivo.</li><li><strong>Gestisci i dati offline:</strong> per non esaurire lo spazio di archiviazione, puoi eliminare le guide dei parchi scaricate al termine della visita. Ti basta andare su “Gestisci download” nelle impostazioni.</li><li><strong>Usa la funzione Preferiti:</strong> segna i tuoi posti preferiti per creare un itinerario personalizzato e ritrovarli facilmente quando sei in esplorazione.</li></ul><hr><h2 id="app-permissions">Autorizzazioni dell'app</h2><p>Ecco quali autorizzazioni ti chiediamo e perché:</p><ul><li><strong>Posizione:</strong> per aiutarti a orientarti nei parchi e trovare i punti d'interesse vicini.</li><li><strong>Archiviazione:</strong> per salvare mappe offline, guide e i tuoi luoghi preferiti.</li><li><strong>Notifiche push:</strong> per tenerti informato su novità, consigli e offerte speciali.</li></ul><hr><h2 id="data-privacy-terms-of-service">Privacy dei dati e Termini di servizio</h2><p>La tua privacy è importante per noi. Leggi la nostra <strong>Informativa sulla privacy</strong> e i <strong>Termini di servizio</strong> per capire come gestiamo i tuoi dati e proteggiamo le tue informazioni.</p><hr><p>Grazie per aver scelto <em>Savanna Guides</em>. Non vediamo l'ora di far parte della tua prossima avventura!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+</main>
+
+
+
+      
+<div class="m-search js-search" role="dialog" aria-modal="true" aria-label="Cerca" data-i18n="Search" data-i18n-attr="aria-label">
+  <button class="m-icon-button outlined as-close-search js-close-search" aria-label="Chiudi ricerca" data-i18n="Close search" data-i18n-attr="aria-label">
+    <span class="icon-close" aria-hidden="true"></span>
+  </button>
+  <div class="m-search__content">
+    <form class="m-search__form">
+      <div class="pos-relative">
+        <span class="icon-search m-search-icon" aria-hidden="true"></span>
+        <label for="search-input" class="sr-only" data-i18n="Type to search">
+          Digita per cercare
+        </label>
+        <input id="search-input" type="text" class="m-input in-search js-input-search" placeholder="Digita per cercare" data-i18n="Type to search" data-i18n-attr="placeholder">
+      </div>
+    </form>
+    <div class="js-search-results hide"></div>
+    <p class="m-not-found align-center hide js-no-results" data-i18n="No results for your search, try something different.">
+      Nessun risultato per la tua ricerca, prova con qualcos'altro.
+    </p>
+  </div>
+</div>
+
+    
+<footer class="m-footer">
+  <div class="m-footer__content">
+    <nav class="m-footer-social">
+      <a href="https://savannaguides.com/rss" aria-label="RSS">
+        <span class="icon-rss" aria-hidden="true"></span>
+      </a>
+    </nav>
+    <p class="m-footer-copyright">
+      <span>Savanna Guides © 2026</span>
+    </p>
+
+  </div>
+</footer>
+    <script defer src="/assets/js/manifest.js?v=c79b40bc1c"></script>
+    <script defer src="/assets/js/vendor.js?v=c79b40bc1c"></script>
+    <script defer src="/assets/js/app.js?v=c79b40bc1c"></script>
+
+      <script defer src="/assets/js/page.js?v=c79b40bc1c"></script>
+
+
+    
+  </body>
+</html>
