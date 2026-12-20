@@ -15,7 +15,6 @@ export const SEGMENTS = [
   { name: 'rain', id: 'ch-07', from: 'topLeave', to: 'kitambasye', layout: 'rain' },
   { name: 'kitambasye', id: 'ch-08', from: 'kitambasye', to: 'end', layout: 'climb' },
   { name: 'before-you-go', id: 'before-you-go', from: null, layout: 'notices' },
-  { name: 'colophon', id: 'colophon', from: null, layout: 'colophon' },
 ];
 
 // The signs in the order of the walk, as waypoint ids. The numbers on the trail strip, on the route

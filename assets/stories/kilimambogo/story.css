@@ -719,21 +719,6 @@ html[data-theme="dark"] .sg-kili {
   }
 }
 
-.sg-kili__scene--colophon .sg-kili__page {
-  padding-top: 8px;
-  text-align: center;
-}
-
-.sg-kili__scene--colophon hr {
-  display: none;
-}
-
-.sg-kili__body .sg-kili__scene--colophon p {
-  color: var(--pencil);
-  font-family: var(--font-hand);
-  font-size: 18px;
-}
-
 /* ---------------------------------------------------------------------------
    The trail ticket, drawn by hand: an ink outline, hand lettering, and a stub in red marker. */
 .sg-kili__tickets {
