@@ -729,7 +729,6 @@ html[data-theme="dark"] .sg-kili {
 .sg-kili__body a.sg-kili__ticket,
 .sg-kili__body a.sg-kili__ticket:hover {
   display: flex;
-  flex-direction: column;
   border: 2.5px solid var(--ink);
   border-radius: var(--hand-b);
   background: var(--paper);
@@ -746,8 +745,9 @@ html[data-theme="dark"] .sg-kili {
 }
 
 .sg-kili__ticket-main {
+  flex: 1;
   min-width: 0;
-  padding: 20px 24px 18px 26px;
+  padding: 20px 22px 18px 26px;
 }
 
 .sg-kili__ticket-head {
@@ -816,11 +816,12 @@ html[data-theme="dark"] .sg-kili {
 .sg-kili__ticket-stub {
   display: flex;
   flex: none;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  padding: 14px 22px;
-  border-top: 2.5px dashed var(--ink);
+  gap: 14px;
+  width: 84px;
+  border-left: 2.5px dashed var(--ink);
   background:
     repeating-linear-gradient(-58deg, transparent 0 7px, var(--marker-light) 7px 9px),
     var(--marker);
@@ -833,6 +834,8 @@ html[data-theme="dark"] .sg-kili {
   letter-spacing: 0.04em;
   line-height: 1;
   text-transform: uppercase;
+  writing-mode: vertical-rl;
+  rotate: 180deg;
 }
 
 .sg-kili__ticket-barcode {
@@ -842,6 +845,12 @@ html[data-theme="dark"] .sg-kili {
 .sg-kili .sg-kili__ticket-stub svg path {
   stroke: currentColor;
   stroke-width: 2.6;
+}
+
+@media (max-width: 400px) {
+  .sg-kili__ticket-stub {
+    width: 62px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
