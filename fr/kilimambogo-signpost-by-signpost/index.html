@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>Le Kilimambogo, panneau après panneau</title>
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preload" href="/assets/css/app.css?v=0a6bfcfdd1" as="style" />
+    <link rel="preload" href="/assets/js/manifest.js?v=0a6bfcfdd1" as="script" />
+    <link rel="preload" href="/assets/js/vendor.js?v=0a6bfcfdd1" as="script" />
+    <link rel="preload" href="/assets/js/app.js?v=0a6bfcfdd1" as="script" />
+
+      <link rel="preload" href="/assets/stories/kilimambogo/story.css?v=0a6bfcfdd1" as="style" />
+  <link rel="modulepreload" href="/assets/stories/kilimambogo/story.js?v=0a6bfcfdd1" />
+
+
+    <style>
+      /* These font-faces are here to make fonts work if the Ghost instance is installed in a subdirectory */
+
+      /* source-sans-pro-regular */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local('SourceSansPro-Regular'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff2?v=0a6bfcfdd1") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff?v=0a6bfcfdd1") format('woff');
+      }
+
+      /* source-sans-pro-600 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: local('SourceSansPro-SemiBold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff2?v=0a6bfcfdd1") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff?v=0a6bfcfdd1") format('woff');
+      }
+
+      /* source-sans-pro-700 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: local('SourceSansPro-Bold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff2?v=0a6bfcfdd1") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff?v=0a6bfcfdd1") format('woff');
+      }
+
+      /* jost-300-light */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-Light.ttf?v=0a6bfcfdd1") format('truetype');
+      }
+
+      /* jost-300-lightitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-LightItalic.ttf?v=0a6bfcfdd1") format('truetype');
+      }
+
+      /* jost-400-book */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-Book.ttf?v=0a6bfcfdd1") format('truetype');
+      }
+
+      /* jost-400-bookitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-BookItalic.ttf?v=0a6bfcfdd1") format('truetype');
+      }
+
+      /* jost-500-medium */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-Medium.ttf?v=0a6bfcfdd1") format('truetype');
+      }
+
+      /* jost-500-mediumitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-MediumItalic.ttf?v=0a6bfcfdd1") format('truetype');
+      }
+
+      /* jost-600-semi */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-Semi.ttf?v=0a6bfcfdd1") format('truetype');
+      }
+
+      /* jost-600-semiitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-SemiItalic.ttf?v=0a6bfcfdd1") format('truetype');
+      }
+
+      /* jost-700-bold */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-Bold.ttf?v=0a6bfcfdd1") format('truetype');
+      }
+
+      /* jost-700-bolditalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-BoldItalic.ttf?v=0a6bfcfdd1") format('truetype');
+      }
+
+      /* iconmoon */
+      @font-face {
+        font-family: 'icomoon';
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=0a6bfcfdd1");
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=0a6bfcfdd1#iefix") format('embedded-opentype'),
+        url("/assets/fonts/icomoon/icomoon.ttf?101fc3?v=0a6bfcfdd1") format('truetype'),
+        url("/assets/fonts/icomoon/icomoon.woff?101fc3?v=0a6bfcfdd1") format('woff'),
+        url("/assets/fonts/icomoon/icomoon.svg?101fc3?v=0a6bfcfdd1#icomoon") format('svg');
+      }
+    </style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/css/app.css?v=0a6bfcfdd1" media="screen" />
+
+      <link rel="stylesheet" type="text/css" href="/assets/stories/kilimambogo/story.css?v=0a6bfcfdd1" media="screen" />
+
+
+    
+
+    <meta name="description" content="Randonnée sur le Kilimambogo, dans le parc national d’Ol Donyo Sabuk : itinéraire balisé et trace GPS, horaires, droits d’entrée, eau, sentiers Mavia Maiyu et Kitambasye, et ce qui vous attend au sommet.">
+    <link rel="icon" href="https://savannaguides.com/content/images/size/w256h256/2025/09/app-icon-min-white.png" type="image/png">
+    <link rel="canonical" href="https://savannaguides.com/fr/kilimambogo-signpost-by-signpost/">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Savanna Guides">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Le Kilimambogo, panneau après panneau">
+    <meta property="og:description" content="Une première randonnée d’entraînement en vue du Mount Kenya : 14 km aller-retour sur l’Ol Donyo Sabuk, par sentiers et piste du parc, avec un panneau rouge à chaque étape et une pluie battante à la descente.">
+    <meta property="og:url" content="https://savannaguides.com/fr/kilimambogo-signpost-by-signpost/">
+    <meta property="og:image" content="https://savannaguides.com/content/images/2026/12/kilimambogo-story/hero.jpg">
+    <meta property="article:published_time" content="2026-12-20T06:51:13.000Z">
+    <meta property="article:modified_time" content="2026-12-20T06:51:13.000Z">
+    <meta property="article:tag" content="Trails">
+    <meta property="article:tag" content="Ol Donyo Sabuk">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Le Kilimambogo, panneau après panneau">
+    <meta name="twitter:description" content="Une première randonnée d’entraînement en vue du Mount Kenya : 14 km aller-retour sur l’Ol Donyo Sabuk, par sentiers et piste du parc, avec un panneau rouge à chaque étape et une pluie battante à la descente.">
+    <meta name="twitter:url" content="https://savannaguides.com/fr/kilimambogo-signpost-by-signpost/">
+    <meta name="twitter:image" content="https://savannaguides.com/content/images/2026/12/kilimambogo-story/hero.jpg">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Savanna Guides">
+    <meta name="twitter:label2" content="Filed under">
+    <meta name="twitter:data2" content="Trails, Ol Donyo Sabuk">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="900">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Savanna Guides",
+        "url": "https://savannaguides.com/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Savanna Guides",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/09/app-icon-min-white-3.png",
+            "width": 1024,
+            "height": 1024
+        },
+        "url": "https://savannaguides.com/author/sgt/",
+        "sameAs": [
+            "https://savannaguides.com/",
+            "https://www.instagram.com/savannaguides"
+        ]
+    },
+    "headline": "Le Kilimambogo, panneau après panneau",
+    "url": "https://savannaguides.com/fr/kilimambogo-signpost-by-signpost/",
+    "datePublished": "2026-12-20T06:51:13.000Z",
+    "dateModified": "2026-12-20T06:51:13.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://savannaguides.com/content/images/2026/12/kilimambogo-story/hero.jpg",
+        "width": 1200,
+        "height": 900
+    },
+    "keywords": "Trails, Ol Donyo Sabuk",
+    "description": "Une première randonnée d’entraînement en vue du Mount Kenya : 14 km aller-retour sur l’Ol Donyo Sabuk, par sentiers et piste du parc, avec un panneau rouge à chaque étape et une pluie battante à la descente.",
+    "mainEntityOfPage": "https://savannaguides.com/kilimambogo-signpost-by-signpost/",
+    "inLanguage": "fr"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.0">
+    <link rel="alternate" type="application/rss+xml" title="Savanna Guides" href="https://savannaguides.com/rss/">
+    
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/sodo-search.min.js" data-key="8d28d3b35d87a2006f6822161a" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/main.css" data-sodo-search="https://savannaguides.com/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://savannaguides.com/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=0a6bfcfdd1"></script><style>:root {--ghost-accent-color: #10540d;}</style>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=0a6bfcfdd1">
+    <style>
+@font-face {
+  font-family: 'Forta';
+  src: url('/assets/fonts/Forta.woff') format('woff');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: normal;
+}
+</style>
+
+<style>
+  h1, h2, h3, h4, h5, h6 { font-family: 'Forta'; }
+</style> 
+
+
+<style>
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.95rem;
+    color: #1d1f1d; /* charcoal */
+  }
+
+  thead {
+    background: #f3f7f0; /* pale savanna green */
+  }
+
+  th, td {
+    padding: 8px 12px;
+    border: 1px solid #d6e2d1; /* desaturated green-gray */
+    text-align: center;
+  }
+
+  th {
+    color: #10540d; /* savanna green */
+    font-weight: 600;
+  }
+
+  tbody tr:hover {
+    background: #f8faf7; /* subtle hover hint */
+  }
+</style>
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-42V9F2RPQ5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-42V9F2RPQ5');
+</script>
+
+    <style>
+      :root {
+        --primary-subtle-color: var(--ghost-accent-color) !important;
+      }
+    </style>
+
+    <script>
+      // @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+      const ghostHost = "https://savannaguides.com"
+      // @license-end
+    </script>
+
+
+
+
+    <script>
+      if (typeof Storage !== 'undefined') {
+        const currentSavedTheme = localStorage.getItem('theme')
+
+        if (currentSavedTheme && currentSavedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark')
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light')
+        }
+      }
+    </script>
+      <link rel="alternate" hreflang="en" href="https://savannaguides.com/kilimambogo-signpost-by-signpost/" />
+    <link rel="alternate" hreflang="de" href="https://savannaguides.com/de/kilimambogo-signpost-by-signpost/" />
+    <link rel="alternate" hreflang="fr" href="https://savannaguides.com/fr/kilimambogo-signpost-by-signpost/" />
+    <link rel="alternate" hreflang="es" href="https://savannaguides.com/es/kilimambogo-signpost-by-signpost/" />
+    <link rel="alternate" hreflang="it" href="https://savannaguides.com/it/kilimambogo-signpost-by-signpost/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://savannaguides.com/zh/kilimambogo-signpost-by-signpost/" />
+    <link rel="alternate" hreflang="x-default" href="https://savannaguides.com/kilimambogo-signpost-by-signpost/" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+  </head>
+  <body class="post-template tag-trails tag-en tag-ol-donyo-sabuk">
+    
+
+
+
+  
+<header class="m-header with-picture js-header"  data-animate="fade-down">
+  <div class="m-mobile-topbar">
+    <button class="m-icon-button in-mobile-topbar js-open-menu" aria-label="Ouvrir le menu" data-i18n="Open menu" data-i18n-attr="aria-label">
+      <span class="icon-menu" aria-hidden="true"></span>
+    </button>
+      <a href="https://savannaguides.com/fr/" class="m-logo sg-brand in-mobile-topbar">
+        <span class="sg-brand__mark">
+          <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+        </span>
+        <span class="sg-brand__wordmark">Savanna Guides</span>
+      </a>
+    <button class="m-icon-button in-mobile-topbar js-open-search"  aria-label="Ouvrir la recherche" data-i18n="Open search" data-i18n-attr="aria-label">
+      <span class="icon-search" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <div class="m-menu js-menu">
+    <button class="m-icon-button outlined as-close-menu js-close-menu" aria-label="Fermer le menu" data-i18n="Close menu" data-i18n-attr="aria-label">
+      <span class="icon-close"></span>
+    </button>
+    <div class="m-menu__main">
+      <div class="l-wrapper">
+        <div class="m-nav js-main-nav">
+          <nav class="m-nav__left js-main-nav-left" role="navigation" aria-label="Menu principal" data-i18n="Main menu" data-i18n-attr="aria-label">
+            <ul>
+                <li class="only-desktop">
+                  <a href="https://savannaguides.com/fr/" class="m-logo sg-brand">
+                    <span class="sg-brand__mark">
+                      <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+                    </span>
+                    <span class="sg-brand__wordmark">Savanna Guides</span>
+                  </a>
+                </li>
+                
+    <li class="nav-home">
+      <a href="https://savannaguides.com/fr/">Accueil</a>
+    </li>
+    <li class="nav-app">
+      <a href="https://savannaguides.com/fr/app/">Application</a>
+    </li>
+    <li class="nav-about">
+      <a href="https://savannaguides.com/fr/about/">À propos</a>
+    </li>
+
+              <li class="submenu-option js-submenu-option">
+                <button class="m-icon-button in-menu-main more js-toggle-submenu" aria-label="Ouvrir le sous-menu" data-i18n="Open submenu" data-i18n-attr="aria-label">
+                  <span class="icon-more" aria-hidden="true"></span>
+                </button>
+                <div class="m-submenu js-submenu">
+                  <div class="l-wrapper in-submenu">
+                    <section class="m-recent-articles" data-i18n-fallback>
+                      <h3 class="m-submenu-title in-recent-articles" data-i18n="Recent articles">Articles récents</h3>
+                          <div class="swiper js-recent-slider">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                  <a href="/fr/kilimambogo-signpost-by-signpost/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/kilimambogo-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/kilimambogo-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/kilimambogo-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/kilimambogo-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/kilimambogo-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Le Kilimambogo, panneau après panneau">
+                                      Le Kilimambogo, panneau après panneau
+                                    </h3>
+                                    <span class="m-recent-article__date">il y a 14 minutes</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/fr/likii-north-mount-kenya-day-hike/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/likii-north-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/likii-north-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/likii-north-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/likii-north-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/likii-north-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/likii-north-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/likii-north-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/likii-north-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/likii-north-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Likii North : le Mount Kenya en une journée">
+                                      Likii North : le Mount Kenya en une journée
+                                    </h3>
+                                    <span class="m-recent-article__date">il y a 14 jours</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/fr/hiking-mount-satima-via-dragons-teeth/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/10/satima-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/10/satima-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/10/satima-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/10/satima-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/10/satima-story/hero.jpg 300w,
+      /content/images/size/w600/2026/10/satima-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/10/satima-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/10/satima-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/10/satima-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Satima sous la pluie">
+                                      Satima sous la pluie
+                                    </h3>
+                                    <span class="m-recent-article__date">il y a 2 mois</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/fr/gatamaiyu-trail-hike/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/07/IMG_4382.JPG.webp 300w,
+      /content/images/size/w600/format/webp/2026/07/IMG_4382.JPG.webp 600w,
+      /content/images/size/w1000/format/webp/2026/07/IMG_4382.JPG.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/07/IMG_4382.JPG.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/07/IMG_4382.JPG 300w,
+      /content/images/size/w600/2026/07/IMG_4382.JPG 600w,
+      /content/images/size/w1000/2026/07/IMG_4382.JPG 1000w,
+      /content/images/size/w2000/2026/07/IMG_4382.JPG 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/07/IMG_4382.JPG"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Randonnée sur le sentier de Gatamaiyu">
+                                      Randonnée sur le sentier de Gatamaiyu
+                                    </h3>
+                                    <span class="m-recent-article__date">il y a 5 mois</span>
+                                  </a>
+                                </div>
+                            </div>
+                          </div>
+                    </section>
+                    <section class="m-tags" data-i18n-fallback>
+                      <h3 class="m-submenu-title" data-i18n="Tags">Tags</h3>
+                        <ul>
+                            <li>
+                              <a href="/fr/tag/aberdare/">Aberdare</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/campsites/">Campings</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/hikes/">Randonnées</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/kiambu/">Kiambu</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/laikipia/">Laikipia</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/mount-kenya/">Mount Kenya</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/ngare-ndare/">Ngare Ndare</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/ol-donyo-sabuk/">Ol Donyo Sabuk</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/trails/">Sentiers</a>
+                            </li>
+                        </ul>
+                    </section>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </nav>
+          <div class="m-nav__right">
+            <button class="m-icon-button in-menu-main js-open-search"  aria-label="Ouvrir la recherche" data-i18n="Open search" data-i18n-attr="aria-label">
+              <span class="icon-search" aria-hidden="true"></span>
+            </button>
+            <div class="m-toggle-darkmode js-tooltip" data-tippy-content="Toggle light/dark mode" data-i18n="Toggle dark mode" data-i18n-attr="data-tippy-content" tabindex="0">
+              <label for="toggle-darkmode" class="sr-only" data-i18n-text>
+                Basculer en mode clair/sombre
+              </label>
+              <input id="toggle-darkmode" type="checkbox" class="js-toggle-darkmode">
+              <div>
+                <span class="icon-moon moon" aria-hidden="true"></span>
+                <span class="icon-sunny sun" aria-hidden="true"></span>
+              </div>
+            </div>
+            <details class="m-lang-menu js-lang-menu">
+              <summary class="m-lang-switch" aria-label="Choisir la langue">
+                <span class="icon-globe" aria-hidden="true"></span>
+                <span class="m-lang-switch__text" translate="no" data-lang-current>FR</span>
+              </summary>
+              <ul class="m-lang-menu__list" translate="no">
+                <li><a data-lang-link="en" lang="en" hreflang="en" href="/kilimambogo-signpost-by-signpost/">English</a></li>
+                <li><a data-lang-link="de" lang="de" hreflang="de" href="/de/kilimambogo-signpost-by-signpost/">Deutsch</a></li>
+                <li><a data-lang-link="fr" lang="fr" hreflang="fr" href="/fr/kilimambogo-signpost-by-signpost/" aria-current="true">Français</a></li>
+                <li><a data-lang-link="es" lang="es" hreflang="es" href="/es/kilimambogo-signpost-by-signpost/">Español</a></li>
+                <li><a data-lang-link="it" lang="it" hreflang="it" href="/it/kilimambogo-signpost-by-signpost/">Italiano</a></li>
+                <li><a data-lang-link="zh" lang="zh-Hans" hreflang="zh-Hans" href="/zh/kilimambogo-signpost-by-signpost/">简体中文</a></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</header>
+  <main class="sg-kili">
+  <header class="sg-kili__hero">
+    <p class="sg-kili__kicker">Parc national d’Ol Donyo Sabuk · Field Story</p>
+    <div class="sg-kili__board sg-kili__board--title">
+      <h1 class="sg-kili__title">Le Kilimambogo, panneau après panneau</h1>
+    </div>
+    <svg class="sg-kili__ground" data-sketch="ground" viewBox="0 0 1000 170" aria-hidden="true" translate="no"></svg>
+      <p class="sg-kili__subtitle">Une première randonnée d’entraînement en vue du Mount Kenya : 14 km aller-retour sur l’Ol Donyo Sabuk, par sentiers et piste du parc, avec un panneau rouge à chaque étape et une pluie battante à la descente.</p>
+    <p class="sg-kili__byline">
+      <span>Par <strong>Savanna Guides</strong></span>
+      <span>Visité le 19 décembre 2026</span>
+      <span>Publié le 20 décembre 2026</span>
+      <span>7 min de lecture</span>
+    </p>
+  </header>
+
+  <div class="sg-kili__body">
+    <h2 id="road-to-mount-kenya">En route vers le Mount Kenya</h2><p>Un ami prévoit de gravir le Mount Kenya en 2027 et souhaitait une première randonnée d’entraînement. Un samedi de libre, nous sommes donc montés à trois sur l’Ol Donyo Sabuk, la montagne que la plupart des gens appellent Kilimambogo.</p><p>J’y étais déjà monté. Ce n’est pas une montagne difficile. Une piste du parc mène jusqu’au sommet, des sentiers coupent les lacets, et des panneaux rouges vous indiquent la distance restante.</p><p>Il nous a fallu un peu plus de six heures, aller et retour. Ce dont je me souviendrai, c’est la pluie.</p><figure class="kg-card kg-image-card kg-width-wide kg-card-hascaption"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/summit-group.jpg.webp 1200w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/summit-group.jpg" class="kg-image" alt="Deux randonneurs accroupis dans l’herbe sous un panneau rouge en bois portant l’inscription « The Ultimate Hiking Experience, Congratulations, Hongera, Oldonyo Sabuk Peak, 2145 ASL », avec des antennes de télécommunication à l’arrière-plan" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/summit-group.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/summit-group.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/summit-group.jpg 1200w" sizes="(min-width: 1200px) 1200px"></picture><figcaption>Devant le panneau du sommet.</figcaption></figure><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/summit-selfie.jpg.webp 1200w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/summit-selfie.jpg" class="kg-image" alt="Trois randonneurs souriants dans un selfie à côté du panneau rouge du sommet" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/summit-selfie.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/summit-selfie.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/summit-selfie.jpg 1200w" sizes="(min-width: 1200px) 1200px"></picture></figure><h2 id="the-gate">L’entrée</h2><p><em>Entrée du parc · 1 440 m · 8 km jusqu’au sommet par la piste</em></p><figure class="kg-card kg-image-card"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/signpost-3.jpg.webp 1200w" sizes="(min-width: 720px) 720px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/signpost-3.jpg" class="kg-image" alt="Un panneau rouge surmonté du chiffre 3, fixé sur deux poteaux de pierre, indiquant tout droit la tombe de Lord Macmillan et à gauche les toilettes, altitude 1435" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/signpost-3.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/signpost-3.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/signpost-3.jpg 1200w" sizes="(min-width: 720px) 720px"></picture></figure><p>Le parc se trouve à environ deux heures de Nairobi. Le dernier tronçon de route était un peu boueux, avec des travaux en cours, mais notre voiture basse est passée sans difficulté.</p><p>Les droits d’entrée du Kenya Wildlife Service se règlent sur eCitizen, par M-Pesa ou par carte, et le personnel vous demande une pièce d’identité. Nous n’avons pas eu à attendre. Aucun ranger ne vous accompagne, et ce n’est pas nécessaire : l’itinéraire est balisé, d’autres randonneurs sont présents, et nous avons croisé des rangers en chemin.</p><p>Nous nous sommes garés au camping Turaco, juste après l’entrée. Des babouins rôdaient, et le personnel nous a recommandé de ne pas laisser la voiture ouverte.</p>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/kilimambogo-story/baboon.mp4" poster="https://savannaguides.com/content/images/2026/12/kilimambogo-story/clip-baboon.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="Un babouin passant sur un sol nu en lisière de brousse, de la nourriture dans la gueule"></video></figure>
+<!--kg-card-end: html-->
+<figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/gate.jpg.webp 1200w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/gate.jpg" class="kg-image" alt="L’entrée du parc : un portail couvert avec un panneau « Oldonyo Sabuk N. Park, Welcome », à côté d’un bureau en pierre et d’un panneau rouge signalant le parking" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/gate.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/gate.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/gate.jpg 1200w" sizes="(min-width: 1200px) 1200px"></picture></figure><p>Nous sommes partis peu après neuf heures. Les panneaux 2 et 3 indiquent le chemin au-delà des bureaux du parc.</p><h2 id="mavia-maiyu">Mavia Maiyu</h2><p><em>Sentier de randonnée · 1 450 → 1 737 m · moins de 2 km</em></p><figure class="kg-card kg-image-card"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/mavia-maiyu.jpg.webp 1600w" sizes="(min-width: 720px) 720px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/mavia-maiyu.jpg" class="kg-image" alt="Une roche plate peinte en rouge avec des lettres blanches « Mavia Maiyu Hiking Trail », sur une terre sombre au bord de la piste" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/mavia-maiyu.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/mavia-maiyu.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/mavia-maiyu.jpg 1600w" sizes="(min-width: 720px) 720px"></picture></figure><p>À quelques minutes de l’entrée, une roche peinte signale le sentier de randonnée Mavia Maiyu. Le nom est kamba. C’est par ce sentier que passent la plupart des marcheurs, et je le connaissais de mes précédentes visites. Il quitte la piste et grimpe à travers la brousse.</p><p>Au bout d’un kilomètre, le sentier croise la piste à l’aire de pique-nique Rock Hyrax. Au-dessus commence le passage le plus raide de la journée : rochers, terre rouge et près de 200 mètres de dénivelé en moins d’un kilomètre. Nul besoin de mettre les mains, et le sol était sec à la montée. Nous avons avancé lentement en nous attendant les uns les autres, et il nous a fallu environ trois quarts d’heure.</p><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/rock-hyrax.jpg.webp 1600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/rock-hyrax.jpg" class="kg-image" alt="Une borne de pierre avec un panneau rouge indiquant à gauche l’aire de pique-nique Rock Hyrax, là où un sentier rejoint une piste de terre" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/rock-hyrax.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/rock-hyrax.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/rock-hyrax.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture></figure><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/boulders.jpg.webp 1600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/boulders.jpg" class="kg-image" alt="Rochers et dalles grises parmi la brousse verte sur une pente raide" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/boulders.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/boulders.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/boulders.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture></figure><p>À chaque pause, les plaines se dévoilaient un peu plus derrière nous.</p>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/kilimambogo-story/plains-clouds.mp4" poster="https://savannaguides.com/content/images/2026/12/kilimambogo-story/clip-plains-clouds.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="Des nuages glissant au-dessus de vastes plaines, vus depuis une trouée entre les arbres de la pente"></video></figure>
+<!--kg-card-end: html-->
+<figure class="kg-card kg-image-card kg-width-full kg-card-hascaption"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/plains-view.jpg.webp 2000w"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/plains-view.jpg" class="kg-image" alt="De vastes plaines vertes sous d’épais nuages blancs et des coins de ciel bleu, encadrées par les arbres de la pente" loading="lazy" width="2000" height="1500" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/plains-view.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/plains-view.jpg 1000w, https://savannaguides.com/content/images/size/w1600/2026/12/kilimambogo-story/plains-view.jpg 1600w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/plains-view.jpg 2000w"></picture><figcaption>Vue en arrière depuis la montée au-dessus de Rock Hyrax.</figcaption></figure><h2 id="the-observation-point">Le point de vue</h2><p><em>Point de vue du parking · 1 737 m</em></p><p>Le sentier débouche sur la piste, à un parking avec vue. Les plaines s’étendaient sous nos pieds, sous un ciel bas, avec au loin des fermes et des mares, et la pluie tombait déjà à l’horizon. Quelque part en contrebas, l’Athi dévale les Fourteen Falls.</p><figure class="kg-card kg-image-card"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/observation-point.jpg.webp 1200w" sizes="(min-width: 720px) 720px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/observation-point.jpg" class="kg-image" alt="Une borne de pierre avec des panneaux rouges indiquant « 1737 M ASL » et « Car Park Observation Point »" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/observation-point.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/observation-point.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/observation-point.jpg 1200w" sizes="(min-width: 720px) 720px"></picture></figure><figure class="kg-card kg-image-card kg-width-full"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/kilimambogo-story/plains-cloud.jpg.webp 600w, /content/images/format/webp/2026/12/kilimambogo-story/plains-cloud.jpg.webp 2000w"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/plains-cloud.jpg" class="kg-image" alt="Une étendue d’herbe dégagée au bord de la pente, avec des terres cultivées, des mares et de basses collines loin en contrebas sous des nuages sombres, et de la pluie au loin" loading="lazy" width="2000" height="1500" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/plains-cloud.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/plains-cloud.jpg 1000w, https://savannaguides.com/content/images/size/w1600/2026/12/kilimambogo-story/plains-cloud.jpg 1600w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/plains-cloud.jpg 2000w"></picture></figure><h2 id="the-road">La piste</h2><p><em>Sommet 4,5 km → 2,6 km · 1 750 → 1 930 m</em></p><figure class="kg-card kg-image-card"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/sign-4-5.jpg.webp 1600w" sizes="(min-width: 720px) 720px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/sign-4-5.jpg" class="kg-image" alt="Un panneau rouge sur deux poteaux de pierre indiquant « Summit 4.5 km » et rappelant que jeter ses déchets nuit à l’environnement" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/sign-4-5.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/sign-4-5.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/sign-4-5.jpg 1600w" sizes="(min-width: 720px) 720px"></picture></figure><p>De là jusqu’au sommet, nous avons suivi la piste du parc, environ quatre kilomètres et demi de murram rouge. La marche est facile. Le temps était nuageux, il n’a donc jamais fait chaud, et plus nous montions, plus l’air fraîchissait et la forêt s’épaississait. J’ai trouvé le paysage beau et apaisant.</p><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/road-red.jpg.webp 1600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/road-red.jpg" class="kg-image" alt="Une large piste de terre rouge qui s’élève en courbe entre des talus de brousse sous un ciel gris" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/road-red.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/road-red.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/road-red.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture></figure><p>Quelques véhicules nous ont dépassés, mais la plupart des gens étaient à pied. Dans la journée, nous avons vu plus de vingt autres randonneurs. Le sentier est fréquenté, sans pour autant paraître bondé.</p><p>Les panneaux égrènent les distances à mesure que vous montez : 4,5 km, 3,5 km, 2,6 km. Un abri couvert avec des bancs de pierre se dresse au bord de la piste, juste en dessous du panneau des 3,5 km. Celui des 2,6 km ajoute une promesse : le sommet est plus proche que vous ne le pensez.</p><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/shelter.jpg.webp 1200w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/shelter.jpg" class="kg-image" alt="Un petit abri ouvert au toit vert, aux murs et bancs de pierre, sur une butte au bord de la piste" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/shelter.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/shelter.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/shelter.jpg 1200w" sizes="(min-width: 1200px) 1200px"></picture></figure><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/sign-3-5.jpg.webp 1200w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/sign-3-5.jpg" class="kg-image" alt="Un panneau rouge au bord de la piste rouge indiquant « Summit 3.5 km », altitude 1815 ASL, avec une invitation à préserver l’environnement et à laisser propres l’aire de pique-nique et le camping" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/sign-3-5.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/sign-3-5.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/sign-3-5.jpg 1200w" sizes="(min-width: 1200px) 1200px"></picture></figure><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/sign-2-6.jpg.webp 1600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/sign-2-6.jpg" class="kg-image" alt="Un panneau rouge au bord de la piste indiquant « Summit 2.6 km », altitude 1905 m ASL, « summit is closer than you think »" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/sign-2-6.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/sign-2-6.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/sign-2-6.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture></figure><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/road-forest.jpg.webp 1600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/road-forest.jpg" class="kg-image" alt="La piste passant sous des arbres qui forment une voûte, avec des collines vertes au-delà" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/road-forest.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/road-forest.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/road-forest.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture></figure><h2 id="macmillan%E2%80%99s-grave">La tombe de Macmillan</h2><p><em>Tombe de Lord Macmillan · 1 950 m · 2 km jusqu’au sommet</em></p><figure class="kg-card kg-image-card"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/macmillan-sign.jpg.webp 1600w" sizes="(min-width: 720px) 720px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/macmillan-sign.jpg" class="kg-image" alt="Une borne de pierre dans les hautes herbes avec un panneau rouge indiquant « Lord Macmillan Grave Site » et une flèche" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/macmillan-sign.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/macmillan-sign.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/macmillan-sign.jpg 1600w" sizes="(min-width: 720px) 720px"></picture></figure><p>Après l’embranchement vers le camping Look Out, un panneau indique, hors de la piste, la tombe de Lord Macmillan. La sépulture est une dalle de roche dans l’herbe.</p><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/macmillan-slab.jpg.webp 1600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/macmillan-slab.jpg" class="kg-image" alt="Une longue dalle de roche stratifiée dans l’herbe, avec un renfoncement carré où se trouvait autrefois une plaque" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/macmillan-slab.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/macmillan-slab.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/macmillan-slab.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture></figure><p>Nous nous sommes demandé pourquoi un homme était enterré dans un parc national, et s’il avait contribué à sa création. J’ai fait des recherches par la suite. Sir William Northrup McMillan était un colon né aux États-Unis qui exploitait les terres autour de la montagne depuis le début des années 1900. Il est mort en 1925 et a été inhumé ici, à un endroit qu’il avait lui-même choisi. Le parc national n’a vu le jour que bien plus tard, en 1967.</p><h2 id="the-peak">Le sommet</h2><p><em>Panneaux 9 et 10 · sommet de l’Ol Donyo Sabuk · 2 145 m</em></p><figure class="kg-card kg-image-card"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/sign-9.jpg.webp 1600w" sizes="(min-width: 720px) 720px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/sign-9.jpg" class="kg-image" alt="Un panneau rouge surmonté du numéro 9, indiquant « Summit 1.6 km, altitude 1985 m ASL, protection of environment is your responsibility », à l’endroit où la route pénètre dans la haute forêt" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/sign-9.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/sign-9.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/sign-9.jpg 1600w" sizes="(min-width: 720px) 720px"></picture></figure><p>Le panneau 9 annonce encore 1,6 km, le panneau 10 plus que 0,6 km. Puis les antennes de télécommunication apparaissent au-dessus des arbres.</p><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/kilimambogo-story/masts.jpg.webp 600w, /content/images/size/w1000/format/webp/2026/12/kilimambogo-story/masts.jpg.webp 1000w, /content/images/format/webp/2026/12/kilimambogo-story/masts.jpg.webp 1600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/masts.jpg" class="kg-image" alt="Des antennes de télécommunication dressées au-dessus de la forêt, au sommet, sous des nuages gris" loading="lazy" width="1600" height="1008" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/masts.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/masts.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/masts.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture></figure><p>Le sommet est une pelouse au pied des antennes, avec un panneau rouge qui vous félicite en anglais et en swahili. Pas de vue : je le savais depuis mes randonnées précédentes. Mon ami, lui, se demandait seulement à quoi pouvaient bien servir toutes ces antennes.</p><figure class="kg-card kg-image-card"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/summit-board.jpg.webp 1200w" sizes="(min-width: 720px) 720px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/summit-board.jpg" class="kg-image" alt="Le panneau rouge du sommet, sur ses deux poteaux plantés dans la pelouse : « The Ultimate Hiking Experience, Congratulations, Hongera, Oldonyo Sabuk Peak, 2145 ASL »" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/summit-board.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/summit-board.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/summit-board.jpg 1200w" sizes="(min-width: 720px) 720px"></picture></figure><p>Nous y sommes arrivés vers midi vingt, trois heures après notre départ. D’autres randonneurs nous avaient précédés. Nous avons mangé quelques fruits, nous sommes reposés et avons pris des photos devant le panneau. Le sommet dispose de toilettes. Il y avait aussi de la bouse de buffle dans l’herbe près du panneau, la seule trace que nous ayons vue de l’animal qui donne son nom swahili à la montagne : Kilimambogo signifie « la montagne du buffle ».</p><h2 id="rain">La pluie</h2><p><em>À la descente · début d’après-midi</em></p><figure class="kg-card kg-image-card kg-card-hascaption"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/sign-9-mist.jpg.webp 1600w" sizes="(min-width: 720px) 720px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/sign-9-mist.jpg" class="kg-image" alt="De nouveau le panneau 9, désormais trempé, avec la brume dans les arbres derrière lui et de la boue rouge sur la route" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/sign-9-mist.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/sign-9-mist.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/sign-9-mist.jpg 1600w" sizes="(min-width: 720px) 720px"></picture><figcaption>Le panneau 9, à la descente.</figcaption></figure><p>Nous avons entamé la descente vers une heure. À peine avions-nous quitté le sommet que la pluie est arrivée, drue. Nous avons été trempés jusqu’aux os.</p><p>Quand elle a cessé, la brume flottait dans la forêt et l’eau ruisselait sur la route. Dans un an, c’est ce moment de la journée dont je me souviendrai.</p>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/kilimambogo-story/mist-road.mp4" poster="https://savannaguides.com/content/images/2026/12/kilimambogo-story/clip-mist-road.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="Une piste de terre détrempée, parsemée de flaques, qui descend à travers la forêt, la brume entre les arbres"></video></figure>
+<!--kg-card-end: html-->
+<h2 id="kitambasye">Kitambasye</h2><p><em>Sentier de randonnée · pente douce · 1 720 → 1 560 m</em></p><figure class="kg-card kg-image-card"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/kitambasye.jpg.webp 1600w" sizes="(min-width: 720px) 720px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/kitambasye.jpg" class="kg-image" alt="Un rocher peint en rouge portant l’inscription « Kitambasye Hiking Trail », posé contre un talus de terre rouge au bord de la route" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/kitambasye.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/kitambasye.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/kitambasye.jpg 1600w" sizes="(min-width: 720px) 720px"></picture></figure><p>Nous ne voulions pas redescendre par le même chemin. Un peu plus bas sur la route après le point d’observation, un second rocher peint signale le sentier de randonnée de Kitambasye : nous l’avons pris.</p><p>Le panneau 5, à son extrémité inférieure, le qualifie de pente douce. Il est en effet moins raide que le chemin au-dessus de Rock Hyrax, et il offre des vues sur les terres agricoles tout au long de la descente.</p><figure class="kg-card kg-image-card kg-width-full"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2026/12/kilimambogo-story/view-down.jpg.webp 600w, /content/images/size/w1000/format/webp/2026/12/kilimambogo-story/view-down.jpg.webp 1000w, /content/images/size/w1600/format/webp/2026/12/kilimambogo-story/view-down.jpg.webp 1600w, /content/images/format/webp/2026/12/kilimambogo-story/view-down.jpg.webp 2000w"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/view-down.jpg" class="kg-image" alt="Des terres agricoles, une ville et de basses collines baignées de soleil loin en contrebas, sous des bandes de nuages gris et blancs, vues par-dessus un versant sombre" loading="lazy" width="2000" height="1500" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/view-down.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/view-down.jpg 1000w, https://savannaguides.com/content/images/size/w1600/2026/12/kilimambogo-story/view-down.jpg 1600w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/view-down.jpg 2000w"></picture></figure><figure class="kg-card kg-image-card"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/signpost-5.jpg.webp 1200w" sizes="(min-width: 720px) 720px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/signpost-5.jpg" class="kg-image" alt="Un panneau rouge surmonté du numéro 5, indiquant « altitude 1556 m ASL, Kitambasye hiking trail, gentle slope, speed limit 40 kph, do not litter »" loading="lazy" width="1200" height="1600" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/signpost-5.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/signpost-5.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/signpost-5.jpg 1200w" sizes="(min-width: 720px) 720px"></picture></figure><p>Depuis le panneau 5, la route nous a ramenés jusqu’à l’entrée. Le soleil était revenu.</p>
+<!--kg-card-begin: html-->
+<figure class="kg-card sg-clip kg-width-wide"><video src="https://savannaguides.com/content/files/2026/12/kilimambogo-story/mountain-below.mp4" poster="https://savannaguides.com/content/images/2026/12/kilimambogo-story/clip-mountain-below.jpg" width="1280" height="720" data-loop-video="" controls="" muted="" loop="" playsinline="" preload="none" aria-label="La montagne boisée sous un ciel bleu et des nuages blancs, vue depuis la route à son pied"></video></figure>
+<!--kg-card-end: html-->
+<p>Nous avons retrouvé la voiture vers trois heures et demie et sommes rentrés directement. Mes jambes allaient bien. Ce n’est pas une randonnée difficile, et elle a son charme bien à elle : une journée décontractée en montagne entre amis.</p><figure class="kg-card kg-image-card kg-width-wide"><picture><source type="image/webp" srcset="/content/images/format/webp/2026/12/kilimambogo-story/come-again.jpg.webp 1600w" sizes="(min-width: 1200px) 1200px"><img src="https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/come-again.jpg" class="kg-image" alt="Un panneau rouge surmonté du numéro 3, près des bâtiments du parc, indiquant « Hope you have enjoyed your visit to the park, come again »" loading="lazy" width="1600" height="1200" srcset="https://savannaguides.com/content/images/size/w600/2026/12/kilimambogo-story/come-again.jpg 600w, https://savannaguides.com/content/images/size/w1000/2026/12/kilimambogo-story/come-again.jpg 1000w, https://savannaguides.com/content/images/2026/12/kilimambogo-story/come-again.jpg 1600w" sizes="(min-width: 1200px) 1200px"></picture></figure><h2 id="before-you-go">Avant de partir</h2><h3 id="who-it-suits">Pour qui ?</h3><p><strong>Une première montagne</strong></p><p>Le Kilimambogo est accessible aux débutants et constitue une belle randonnée à la journée depuis Nairobi ou Thika. C’est un bon premier test avant un sommet plus ambitieux.</p><p><em>Idéal pour débutants · Randonnée à la journée</em></p><h3 id="getting-there">Y aller</h3><p><strong>Environ deux heures depuis Nairobi</strong></p><p>Le trajet nous a pris environ deux heures. En décembre 2026, la route menant à l’entrée était en travaux et un peu boueuse par endroits, mais une voiture basse s’en est sortie. Garez-vous au camping Turaco, près de l’entrée, et ne laissez pas la voiture ouverte : les babouins sont effrontés.</p><h3 id="fees">Tarifs</h3><p><strong>eCitizen, avec votre pièce d’identité</strong></p><p>Réglez le droit d’entrée du parc sur eCitizen, par M-Pesa ou par carte, et munissez-vous de votre pièce d’identité. Vérifiez les tarifs en vigueur auprès du <a href="https://www.kws.go.ke/">KWS</a> avant de partir.</p><h3 id="guide">Guide</h3><p><strong>Non requis</strong></p><p>Aucun ranger n’est exigé. L’itinéraire est balisé de l’entrée jusqu’au sommet, et vous croiserez d’autres randonneurs.</p><h3 id="time">Durée</h3><p><strong>Environ six heures</strong></p><p>Nous sommes partis peu après neuf heures, avons atteint le sommet vers midi vingt et étions de retour vers trois heures et demie. Partez plus tôt que nous : vous éviterez le soleil de midi et, avec un peu de chance, la pluie de l’après-midi.</p><p><em>Environ 6 heures · 14 km</em></p><h3 id="water">Eau</h3><p><strong>Prévoyez plus d’un litre</strong></p><p>Il n’y a pas d’eau potable sur le sentier. J’avais emporté 1,2 litre, et ce n’était pas suffisant. Nos en-cas, en revanche, étaient largement suffisants.</p><h3 id="on-the-trail">Sur le sentier</h3><p><strong>Réseau et toilettes</strong></p><p>Le téléphone capte sur la montagne, et il y a des toilettes au sommet.</p><h3 id="camping">Camping</h3><p><strong>Camping Turaco</strong></p><p>Le camping public Turaco se trouve à côté de l’entrée. Il dispose d’eau, de sanitaires et d’espaces pour s’asseoir. Les visiteurs à la journée s’y garent, il peut donc y avoir du monde le week-end.</p><h3 id="from-the-track">D’après la trace</h3><p><strong>Les chiffres</strong></p><p>Environ 14 km aller-retour, pour un peu plus de 700 m de dénivelé positif et négatif. Nous sommes montés par le sentier de Mavia Maiyu puis la route, et redescendus par la route puis le sentier de Kitambasye.</p><h3 id="in-the-app">Dans l’application</h3><p><strong>Kilimambogo</strong></p><p>L’application Savanna Guides propose le sentier du Kilimambogo, avec la trace GPS, la carte hors ligne et chaque panneau indiqué comme point de passage.</p><p><a href="https://savannaguides.com/links/trails/ke-kilimambogo">Ouvrir le sentier du Kilimambogo dans l’application Savanna Guides</a></p><hr><p>Texte, photographies et vidéos de Matt Gathu. Visite sur le terrain : 19 décembre 2026.</p>
+  </div>
+
+  <section class="sg-kili__route" aria-labelledby="sg-kili-route-heading">
+    <h2 class="sg-kili__route-heading" id="sg-kili-route-heading">Quatorze panneaux en 14 km</h2>
+    <div class="sg-kili__route-layout">
+      <figure class="sg-kili__route-figure">
+        <svg class="sg-kili__route-svg" viewBox="0 0 520 640" aria-hidden="true" translate="no">
+  <path class="sg-kili__route-up" d="M270.46 44.35Q274.84 50.68 277.11 53.65Q279.39 56.62 280.38 59.82Q281.38 63.03 282.95 66.71Q284.53 70.4 282.98 72.25Q281.43 74.1 279.42 75.85Q277.41 77.59 275.15 79.56Q272.89 81.53 269.68 83.2Q266.47 84.87 264.76 86.31Q263.05 87.75 261.98 87.62Q260.9 87.49 258.74 87.85Q256.59 88.21 255.47 89.36Q254.36 90.5 252.39 92.25Q250.43 94 248.57 95.87Q246.71 97.74 244.51 96.93Q242.32 96.12 242.41 95.57Q242.5 95.02 241.38 95.48Q240.25 95.94 238.87 96.24Q237.49 96.53 237.52 96.95Q237.54 97.37 235.55 99.28Q233.55 101.18 232.2 102.47Q230.84 103.76 229.97 107.04Q229.1 110.31 227.38 111.55Q225.65 112.79 224.97 115.14Q224.29 117.49 222.64 118.43Q221 119.38 217.91 117.37Q214.81 115.37 212.52 116.31Q210.23 117.26 209.9 116.21Q209.58 115.15 207.55 116.35Q205.53 117.54 203.81 119.26Q202.08 120.97 202.04 122.33Q201.99 123.69 201.74 124.17Q201.49 124.65 200.99 124.46Q200.5 124.28 199.26 122.58Q198.02 120.88 197.86 120.58Q197.71 120.29 197.77 119.95Q197.84 119.61 196.87 120.25Q195.89 120.88 196.01 120.59Q196.12 120.29 195.31 120.33Q194.51 120.37 193.48 120.96Q192.45 121.56 191.59 122.14Q190.74 122.73 190.23 123.47Q189.73 124.2 188.88 124.45Q188.03 124.69 187.13 124.94Q186.23 125.19 186.6 125.68Q186.97 126.17 186.17 125.9Q185.38 125.62 185 125.46Q184.61 125.31 185.2 126.96Q185.78 128.61 184.83 128.41Q183.89 128.2 182.94 128.91Q181.99 129.62 182.26 130.19Q182.53 130.76 181.35 131.26Q180.17 131.75 179.57 131.46Q178.98 131.17 178.31 131.2Q177.64 131.23 176.51 131.75Q175.39 132.28 175.85 132.75Q176.32 133.23 175.82 133.3Q175.32 133.37 175.31 133.82Q175.29 134.28 176.08 134.29Q176.86 134.3 176.73 135.13Q176.6 135.95 176.36 136.06Q176.12 136.17 175.69 136.68Q175.25 137.19 173.91 138.2Q172.57 139.2 172.96 139.46Q173.36 139.72 171.72 139.63Q170.08 139.54 169.99 139.83Q169.89 140.12 169.19 139.97Q168.49 139.82 168.32 140.56Q168.14 141.29 167.85 140.77Q167.55 140.25 167.34 140.77Q167.12 141.29 166.38 142.74Q165.64 144.2 166.56 144.98Q167.49 145.76 165.95 147.87Q164.41 149.99 164.09 151.28Q163.77 152.56 164.79 154.24Q165.81 155.92 167.36 159Q168.91 162.08 170.67 163.76Q172.44 165.44 173.49 166.41Q174.55 167.38 176.73 169.8Q178.92 172.23 180.05 175.16Q181.18 178.09 181.92 179.55Q182.67 181 184.09 182.9Q185.52 184.81 186.68 186.8Q187.83 188.8 188.53 192.51Q189.23 196.23 190.09 197.23Q190.95 198.23 191.67 200.05Q192.39 201.87 192.91 203.56Q193.43 205.25 195.1 207.59Q196.77 209.94 197.63 213.41Q198.49 216.89 200.1 221.1Q201.71 225.31 204.14 227.84Q206.57 230.37 209.46 232.26Q212.35 234.15 213.83 236.62Q215.32 239.09 217.97 241.34Q220.62 243.6 221.66 245.48Q222.69 247.36 223.89 250.12Q225.1 252.88 225.83 255.5Q226.56 258.12 226.97 260.34Q227.38 262.55 227.75 265.43Q228.13 268.31 229.94 271.5Q231.74 274.68 232.13 276.09Q232.52 277.5 233.31 280.43Q234.11 283.35 235.9 284.99Q237.69 286.63 239.38 288.32Q241.07 290 242.51 291.31Q243.95 292.61 245.56 293.06Q247.17 293.51 248.99 294.96Q250.82 296.42 252.05 298.48Q253.28 300.54 253.56 302.22Q253.83 303.9 253.9 305.14Q253.98 306.38 254.28 307.95Q254.58 309.52 253.82 311.4Q253.05 313.28 253.38 314.53Q253.72 315.78 253.81 317.39Q253.91 319 254.41 319.11Q254.91 319.22 253.95 320.72Q252.99 322.22 253.44 322.33Q253.88 322.45 254.28 323.57Q254.67 324.69 254.29 325.52Q253.91 326.36 254.22 327.68Q254.52 329.01 256.25 330.98Q257.98 332.96 258.86 333.81Q259.74 334.67 260.73 337.22Q261.73 339.77 262.54 340.72Q263.36 341.67 264.28 343.42Q265.2 345.17 265.82 347.19Q266.45 349.22 267.82 350.41Q269.2 351.61 269.28 352.69Q269.36 353.78 269.83 355.16Q270.31 356.53 269.92 357.64Q269.53 358.74 271.73 359.21Q273.93 359.69 274.31 359.86Q274.69 360.04 276.68 361.14Q278.66 362.25 278.58 363.58Q278.49 364.91 278.85 366.97Q279.22 369.02 280.98 371.5Q282.73 373.97 283.85 377.19Q284.97 380.41 286.32 384.27Q287.67 388.13 288.78 389.92Q289.89 391.71 290.51 393.66Q291.13 395.62 293.31 395.7Q295.49 395.78 296.37 395.79Q297.25 395.81 300.94 394.07Q304.63 392.34 306.68 393.07Q308.72 393.8 309.15 395.44Q309.59 397.07 309.13 398.56Q308.68 400.05 308.51 402.44Q308.33 404.83 308.42 406.48Q308.5 408.14 308.39 410.18Q308.28 412.22 308.43 414.85Q308.57 417.48 310.9 418.79Q313.23 420.1 313.98 422.52Q314.74 424.95 317.54 425.6Q320.35 426.26 322.53 427.1Q324.72 427.95 325.74 429.18Q326.75 430.41 327.75 432.11Q328.76 433.82 330.85 435.31Q332.95 436.79 332.98 437.69Q333.02 438.59 333.64 439.72Q334.26 440.85 335.25 442.84Q336.23 444.83 336.11 446.36Q335.98 447.88 337.2 449.75Q338.42 451.61 340.1 453.35Q341.78 455.08 342.24 456.92Q342.7 458.77 343.24 460.95Q343.79 463.13 343.95 463.82Q344.11 464.5 344.64 466.04Q345.18 467.58 346.23 468.92Q347.28 470.27 347.3 472.42Q347.32 474.57 347.6 476.92Q347.89 479.28 347.18 480.79Q346.47 482.3 345.25 484.22Q344.03 486.13 343.8 486.88Q343.57 487.64 343.14 489.31Q342.72 490.99 342.38 492.48Q342.03 493.98 342.64 495.89Q343.24 497.79 343.29 498.62Q343.34 499.46 343.57 502.74Q343.8 506.03 344.86 507.2Q345.92 508.37 346.54 509.7Q347.16 511.03 347.94 512.32Q348.73 513.61 348.6 515.26Q348.48 516.91 347.93 518.54Q347.38 520.18 348.1 523.06Q348.82 525.94 349.77 528.96Q350.72 531.98 349.84 534.49Q348.96 537 348.16 538.21Q347.35 539.43 346.46 542.01Q345.57 544.6 346.58 545.12Q347.6 545.65 347.45 546.76Q347.31 547.87 348.35 548.13Q349.39 548.38 349.4 549.19Q349.4 549.99 349.38 549.96Q349.35 549.93 350.52 550.39Q351.7 550.85 351.62 552.38Q351.54 553.91 351.71 554.67Q351.87 555.42 351.94 557.24Q352 559.07 351.65 560.5Q351.31 561.93 349.33 563.65Q347.34 565.37 345.06 568.19Q342.78 571 342.63 573.39Q342.49 575.78 341.63 577.67Q340.76 579.56 338.6 581.03Q336.44 582.5 336.55 585.05Q336.66 587.59 338.84 589.21Q341.01 590.83 342.5 591.31Q343.98 591.8 348.02 593.2Q352.06 594.6 355.52 593.08Q358.98 591.56 359.34 591.6Q359.7 591.64 361.58 590.1Q363.46 588.57 363.62 589.3L363.77 590.03"/>
+  <path class="sg-kili__route-down" d="M365.9 590.66Q362.09 593.57 358.91 595.49Q355.73 597.42 353.49 596.34Q351.25 595.27 347.54 594.05Q343.83 592.83 342.1 591.23Q340.37 589.62 339.58 587.01Q338.78 584.39 340.35 582.97Q341.92 581.54 343.83 579.14Q345.74 576.75 345.33 574.77Q344.92 572.8 346.46 570.15Q347.99 567.51 350.69 565.29Q353.39 563.08 354.51 561.41Q355.63 559.74 355.18 557.03Q354.72 554.32 353.71 552.54Q352.7 550.76 351.15 548.5Q349.6 546.23 349.99 543.02Q350.37 539.81 351.57 538.29Q352.76 536.77 352.97 533.45Q353.18 530.14 352.81 526.68Q352.44 523.21 351.92 521.46Q351.4 519.72 351.56 517.03Q351.72 514.35 351.08 513Q350.45 511.65 349.09 509.03Q347.73 506.42 346.73 504.21Q345.72 502.01 346.12 499.26Q346.52 496.52 346.32 493.42Q346.12 490.32 347.6 487.39Q349.08 484.47 350.02 482.66Q350.97 480.85 351.08 478.57Q351.19 476.29 351.23 473.8Q351.26 471.32 349.33 468.66Q347.4 466.01 346.04 463.12Q344.67 460.24 344.29 457.57Q343.91 454.9 342.33 452.76Q340.74 450.61 339.5 448.24Q338.26 445.87 337.95 444.18Q337.64 442.49 337.44 440.54Q337.23 438.59 335.01 436.97Q332.78 435.34 330.88 432.96Q328.99 430.59 326.07 429.14Q323.15 427.7 319.9 425.91Q316.65 424.13 314.07 419.62Q311.48 415.11 311.21 411.63Q310.94 408.15 310.67 406.68Q310.39 405.22 310.71 404.71Q311.02 404.2 311.03 402.02Q311.04 399.84 311.65 397.81Q312.25 395.78 308.93 394.99Q305.61 394.2 302.66 395.76Q299.71 397.33 297.4 397.33Q295.09 397.33 293.69 394.44Q292.3 391.55 291.43 388.4Q290.57 385.24 288.78 382.03Q287 378.82 286.36 377.04Q285.71 375.26 284.49 372.07Q283.28 368.88 282.26 367.05Q281.24 365.22 280.58 363.3Q279.93 361.39 278.04 361.66Q276.16 361.93 274.89 360.26Q273.62 358.59 272.28 356.23Q270.95 353.87 270.62 351.61Q270.3 349.35 268.59 346.84Q266.88 344.33 265.27 341.49Q263.66 338.65 262.93 338.31Q262.2 337.97 262 336.64Q261.81 335.3 261.18 334.58Q260.56 333.85 259.3 329.87Q258.03 325.89 257.56 323.36Q257.09 320.83 257.16 318.19Q257.22 315.54 257.3 312.18Q257.37 308.83 256.96 306.38Q256.54 303.93 255.65 301.71Q254.75 299.49 252.49 296.7Q250.23 293.91 249 293.11Q247.78 292.31 244.94 290.88Q242.1 289.44 240.17 286.3Q238.25 283.16 236.02 278.72Q233.79 274.27 232.91 270.51Q232.04 266.74 231.4 265.14Q230.75 263.54 230.28 263.06Q229.81 262.58 230.05 261.55Q230.3 260.51 229.41 258.62Q228.52 256.74 227.5 253.9Q226.48 251.07 224.76 247.87Q223.05 244.68 220.95 241.53Q218.86 238.37 216.24 236.25Q213.61 234.12 210.97 231.36Q208.32 228.6 205.81 224.85Q203.29 221.1 201.77 217.45Q200.25 213.79 199.17 212.25Q198.09 210.7 197.02 208.47Q195.95 206.23 194.76 203.39Q193.57 200.55 193.09 198.03Q192.6 195.5 191.14 191.21Q189.68 186.91 187.06 184.05Q184.43 181.19 182.75 177.3Q181.07 173.41 179.2 171.05Q177.33 168.7 176.33 167.99Q175.33 167.29 173.28 164.28Q171.22 161.28 170.03 159.06Q168.84 156.84 167.65 155.29Q166.46 153.74 166.13 152.99Q165.81 152.24 165.03 151.42Q164.25 150.6 163.33 149.15Q162.41 147.69 162.85 146.45Q163.28 145.21 161.76 141.83Q160.24 138.44 159.15 136.11Q158.06 133.79 158.1 130.74Q158.14 127.7 159.11 125.01Q160.08 122.32 160.39 121Q160.69 119.67 160.77 118.7Q160.85 117.73 160.63 115.87Q160.41 114.02 160.82 113.01Q161.24 112 161.51 110.75Q161.78 109.51 162.08 109.45Q162.39 109.4 163.08 108.73Q163.76 108.07 163.4 108.26Q163.03 108.45 163.2 108.23Q163.37 108.01 164.17 106.53Q164.97 105.05 165.63 104.5Q166.29 103.95 166.72 103.27Q167.16 102.59 167.3 103.02Q167.44 103.45 168.6 102.65Q169.76 101.84 171 100.98Q172.24 100.12 172.69 100.17Q173.14 100.22 173.49 99.85Q173.83 99.48 175.31 98.88Q176.79 98.27 176.81 97.46Q176.82 96.65 177.06 95.59Q177.29 94.52 178.87 93.4Q180.45 92.27 180.87 92.45Q181.3 92.63 182.64 91.74Q183.98 90.84 185.62 91.28Q187.25 91.71 188.63 92.21Q190.01 92.7 191.58 92.97Q193.15 93.25 194.83 93.88Q196.52 94.52 197.3 94.15Q198.07 93.78 199.81 93.38Q201.54 92.97 204.21 94.52Q206.87 96.06 208.13 100.07Q209.4 104.07 212.24 106.11Q215.09 108.15 217.45 112.21Q219.81 116.28 221.47 118.02Q223.12 119.76 225.18 121.89Q227.24 124.03 228.93 125.67Q230.61 127.32 232.56 131.02Q234.51 134.72 238.01 138.32Q241.52 141.92 244.77 145.91Q248.03 149.9 249.67 151.75Q251.31 153.6 254.5 154.22Q257.69 154.85 261.32 152.72Q264.94 150.6 267.04 150.46Q269.14 150.33 271.84 151.98Q274.54 153.64 277.28 154.43Q280.02 155.23 282.56 154.52Q285.09 153.82 286.27 152.84Q287.45 151.85 287.37 151.65Q287.29 151.44 287.67 147.37Q288.05 143.31 288.37 141.01Q288.69 138.72 289.02 136.28Q289.36 133.84 291.82 130.54Q294.28 127.25 297.84 127.34Q301.41 127.43 302.9 125.97Q304.38 124.51 305.56 123.19Q306.74 121.87 307.03 118.69Q307.32 115.5 307.82 112.35Q308.32 109.19 306.27 105.93Q304.21 102.67 305.44 98.51Q306.66 94.34 306.34 92Q306.01 89.66 305.1 88.65Q304.19 87.64 301.7 86.2Q299.21 84.76 295.93 83.13Q292.64 81.49 291.14 78.8Q289.64 76.11 288.75 75.03Q287.86 73.95 287.29 71.03Q286.72 68.11 285.15 64.62Q283.59 61.12 282.74 58.99Q281.89 56.86 280.8 54.89Q279.71 52.92 278.55 52.07Q277.39 51.22 274.79 48.23Q272.19 45.23 272.38 47.55L272.57 49.86"/>
+  <path class="sg-kili__route-arrow is-up" d="M264.9 96.4L249.9 96.0L258.3 83.6M260.2 294.7L253.6 308.1L245.8 295.3"/>
+  <path class="sg-kili__route-arrow" d="M166.4 94.6L181.3 92.7L174.9 106.2M307.7 104.0L306.8 89.1L319.9 96.4"/>
+  <g class="sg-kili__route-marks">
+    <g><circle cx="270.5" cy="44.4" r="4.5"/><text x="286.5" y="38.4">1</text></g>
+    <g><circle cx="283.5" cy="68.3" r="4.5"/><text x="303.5" y="84.3">2</text></g>
+    <g><circle cx="218.7" cy="118.2" r="4.5"/><text x="240.7" y="126.2">3</text></g>
+    <g><circle cx="166.2" cy="147.4" r="4.5"/><text x="146.2" y="149.4">4</text></g>
+    <g><circle cx="169.9" cy="163.9" r="4.5"/><text x="189.9" y="181.9">5</text></g>
+    <g><circle cx="227.6" cy="263.0" r="4.5"/><text x="245.6" y="261.0">6</text></g>
+    <g><circle cx="270.1" cy="356.9" r="4.5"/><text x="288.1" y="354.9">7</text></g>
+    <g><circle cx="304.6" cy="393.3" r="4.5"/><text x="324.6" y="399.3">8</text></g>
+    <g><circle cx="334.3" cy="439.6" r="4.5"/><text x="352.3" y="437.6">9</text></g>
+    <g><circle cx="348.9" cy="548.9" r="4.5"/><text x="366.9" y="546.9">10</text></g>
+    <g><circle cx="363.8" cy="590.0" r="4.5"/><text x="385.8" y="600.0">11</text></g>
+    <g><circle cx="156.3" cy="118.6" r="4.5"/><text x="136.3" y="116.6">12</text></g>
+    <g><circle cx="204.3" cy="97.0" r="4.5"/><text x="198.3" y="83.0">13</text></g>
+    <g><circle cx="285.5" cy="134.7" r="4.5"/><text x="267.5" y="138.7">14</text></g>
+  </g>
+  <path class="sg-kili__route-ink" d="M44 614Q65.48 613.26 75.84 613.29Q86.2 613.32 97.01 613.64Q107.82 613.97 118.16 613.71Q128.51 613.46 138.9 613.77Q149.28 614.08 160.04 614.04L170.8 614M44 609v10M170.8 609v10"/>
+  <text class="sg-kili__route-note" x="44" y="604">1 km</text>
+  <path class="sg-kili__route-ink" d="M480 62L480 26M473 36L480 24L487 36"/>
+  <text class="sg-kili__route-note" x="475" y="80">N</text>
+</svg>
+        <figcaption>Ma trace enregistrée, 19 décembre 2026.</figcaption>
+      </figure>
+      <ol class="sg-kili__signs">
+        <li><b>Entrée du parc</b> <small>Panneaux 2 et 3 · le départ</small></li>
+        <li><b>Sentier de randonnée de Mavia Maiyu</b> <small>Après 200 m</small></li>
+        <li><b>Aire de pique-nique de Rock Hyrax</b> <small>Après 1 km</small></li>
+        <li><b>Point de vue du parking · 1 737 m</b> <small>Après 1,8 km</small></li>
+        <li><b>Sommet à 4,5 km</b> <small>Après 2 km</small></li>
+        <li><b>Sommet à 3,5 km · 1 815 m</b> <small>Après 2,9 km</small></li>
+        <li><b>Sommet à 2,6 km · 1 905 m</b> <small>Après 3,8 km</small></li>
+        <li><b>Tombe de Lord Macmillan</b> <small>Après 4,3 km</small></li>
+        <li><b>Panneau 9 · Sommet à 1,6 km · 1 985 m</b> <small>Après 4,9 km</small></li>
+        <li><b>Panneau 10 · Sommet à 0,6 km · 2 100 m</b> <small>Après 5,8 km</small></li>
+        <li><b>Sommet de l'Ol Donyo Sabuk · 2 145 m</b> <small>Après 6,5 km</small></li>
+        <li><b>Sentier de randonnée Kitambasye</b> <small>Après 11,4 km, à la descente</small></li>
+        <li><b>Panneau 5 · pente douce · 1 556 m</b> <small>Après 12 km</small></li>
+        <li><b>Sommet à 8 km · 1 523 m</b> <small>Après 13 km, sur la route menant à l'entrée</small></li>
+      </ol>
+    </div>
+  </section>
+
+  <template class="sg-kili__ticket-template">
+    <a class="sg-kili__ticket" href="/links/trails/ke-kilimambogo" aria-label="Open the Kilimambogo trail in the Savanna Guides app">
+      <div class="sg-kili__ticket-main">
+        <div class="sg-kili__ticket-head">
+          <span class="sg-kili__ticket-kicker">Savanna Guides app · Trail</span>
+          <span class="sg-kili__ticket-serial">KE · Ol Donyo Sabuk</span>
+        </div>
+        <h3 class="sg-kili__ticket-title">Kilimambogo</h3>
+        <dl class="sg-kili__ticket-fields">
+          <div><dt>Park</dt><dd>Ol Donyo Sabuk</dd></div>
+          <div><dt>Start</dt><dd>Park gate</dd></div>
+          <div><dt>Waypoints</dt><dd>19</dd></div>
+          <div><dt>My track</dt><dd>14 km</dd></div>
+        </dl>
+        <p class="sg-kili__ticket-note">Opens the trail in the Savanna Guides app, with the GPS track, every signpost as a waypoint and the offline map. If the app isn't installed you'll land on the website instead.</p>
+      </div>
+      <div class="sg-kili__ticket-stub">
+        <span class="sg-kili__ticket-stub-label">Open trail</span>
+        <div class="sg-kili__ticket-barcode" aria-hidden="true"></div>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+      </div>
+    </a>
+  </template>
+
+  <aside class="sg-kili__strip" aria-hidden="true" translate="no"></aside>
+</main>
+
+
+
+      
+<div class="m-search js-search" role="dialog" aria-modal="true" aria-label="Rechercher" data-i18n="Search" data-i18n-attr="aria-label">
+  <button class="m-icon-button outlined as-close-search js-close-search" aria-label="Fermer la recherche" data-i18n="Close search" data-i18n-attr="aria-label">
+    <span class="icon-close" aria-hidden="true"></span>
+  </button>
+  <div class="m-search__content">
+    <form class="m-search__form">
+      <div class="pos-relative">
+        <span class="icon-search m-search-icon" aria-hidden="true"></span>
+        <label for="search-input" class="sr-only" data-i18n="Type to search">
+          Tapez pour rechercher
+        </label>
+        <input id="search-input" type="text" class="m-input in-search js-input-search" placeholder="Tapez pour rechercher" data-i18n="Type to search" data-i18n-attr="placeholder">
+      </div>
+    </form>
+    <div class="js-search-results hide"></div>
+    <p class="m-not-found align-center hide js-no-results" data-i18n="No results for your search, try something different.">
+      Aucun résultat pour votre recherche. Essayez autre chose.
+    </p>
+  </div>
+</div>
+
+    
+<footer class="m-footer">
+  <div class="m-footer__content">
+    <nav class="m-footer-social">
+      <a href="https://savannaguides.com/rss" aria-label="RSS">
+        <span class="icon-rss" aria-hidden="true"></span>
+      </a>
+    </nav>
+    <p class="m-footer-copyright">
+      <span>Savanna Guides © 2026</span>
+    </p>
+
+  </div>
+</footer>
+    <script defer src="/assets/js/manifest.js?v=0a6bfcfdd1"></script>
+    <script defer src="/assets/js/vendor.js?v=0a6bfcfdd1"></script>
+    <script defer src="/assets/js/app.js?v=0a6bfcfdd1"></script>
+
+      <script type="module" src="/assets/stories/kilimambogo/story.js?v=0a6bfcfdd1"></script>
+
+
+    
+  </body>
+</html>

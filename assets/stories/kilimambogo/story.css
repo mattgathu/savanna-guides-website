@@ -1,0 +1,877 @@
+/* Field Story: Kilimambogo. All rules are scoped under .sg-kili.
+   The page is a sketchbook of the day. The park's signs are drawn by hand: ink outlines, red marker
+   and hand lettering. A line sketch of the trail stays at the left of the screen, with a number for each
+   sign, and a walker moves down it as the reader scrolls. The photographs are the only things on the page that are not drawn. */
+
+/* Hand lettering: Patrick Hand, SIL Open Font License 1.1 (see PatrickHand-OFL.txt). */
+@font-face {
+  font-family: "Patrick Hand";
+  src: url("/assets/stories/kilimambogo/PatrickHand-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.sg-kili {
+  --paper: #fbfaf5;
+  --ink: #23221f;
+  --pencil: #6d6a63;
+  --faint: #d9d5c8;
+  --marker: #bf361d;
+  --marker-light: #c94630;
+  --marker-ink: #fffdf6;
+  --link: #a52c14;
+  --mist: #e7ecec;
+  --font-hand: "Patrick Hand", "Comic Sans MS", "Chalkboard SE", cursive;
+  --font-body: "Jost", system-ui, sans-serif;
+  --font-heading: "Forta", "Jost", system-ui, sans-serif;
+  /* An uneven corner radius makes a straight border look drawn by hand. */
+  --hand-a: 255px 18px 225px 16px / 16px 225px 18px 255px;
+  --hand-b: 18px 235px 16px 255px / 245px 16px 225px 18px;
+  --pad: clamp(18px, 4.5vw, 44px);
+  --page: 940px;
+  /* Room at the left for the trail strip, where the screen has no margin for it. */
+  --pad-left: max(var(--pad), 52px);
+}
+
+html[data-theme="dark"] .sg-kili {
+  --paper: #1b1a18;
+  --ink: #ebe7dc;
+  --pencil: #aba698;
+  --faint: #3b3934;
+  --marker: #b93a23;
+  --marker-light: #c9513a;
+  --link: #f5a48d;
+  --mist: #262b2c;
+}
+
+.sg-kili {
+  position: relative;
+  overflow-x: clip;
+  padding-bottom: 96px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.sg-kili *,
+.sg-kili *::before,
+.sg-kili *::after {
+  box-sizing: border-box;
+}
+
+.sg-kili a {
+  color: var(--link);
+  text-underline-offset: 3px;
+}
+
+.sg-kili__body a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.sg-kili a:focus-visible,
+.sg-kili video:focus-visible {
+  outline: 2px solid var(--marker);
+  outline-offset: 3px;
+}
+
+.sg-kili h1,
+.sg-kili h2,
+.sg-kili h3 {
+  margin: 0;
+  color: inherit;
+  font-family: var(--font-hand);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.sg-kili img,
+.sg-kili video {
+  max-width: 100%;
+}
+
+.sg-kili svg path,
+.sg-kili svg circle {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------------------------------------------------------------------------
+   The sketched sign: an ink outline, red marker, hand lettering, and two posts. */
+.sg-kili__board {
+  position: relative;
+  padding: 16px 22px 15px;
+  border: 2.5px solid var(--ink);
+  border-radius: var(--hand-a);
+  background:
+    repeating-linear-gradient(-58deg, transparent 0 7px, var(--marker-light) 7px 9px),
+    var(--marker);
+  color: var(--marker-ink);
+  font-family: var(--font-hand);
+  text-align: center;
+}
+
+.sg-kili__posts {
+  display: flex;
+  justify-content: center;
+  gap: 22%;
+  margin-top: -2px;
+}
+
+.sg-kili__posts span {
+  width: 22px;
+  height: 40px;
+  border: 2.5px solid var(--ink);
+  border-top: 0;
+  border-radius: 0 0 9px 6px / 0 0 5px 8px;
+  background: repeating-linear-gradient(74deg, transparent 0 5px, var(--faint) 5px 6.5px);
+}
+
+.sg-kili__posts span:last-child {
+  height: 43px;
+  border-radius: 0 0 6px 10px / 0 0 8px 4px;
+}
+
+/* ---------------------------------------------------------------------------
+   Opening: the title sign stands on a drawn ground, with three walkers on their way to it. */
+.sg-kili__hero {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: clamp(96px, 13vw, 140px) var(--pad) 0;
+  text-align: center;
+}
+
+.sg-kili__kicker {
+  margin: 0 0 26px;
+  color: var(--pencil);
+  font-family: var(--font-hand);
+  font-size: clamp(17px, 2vw, 21px);
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+}
+
+.sg-kili__board--title {
+  width: min(100%, 780px);
+  margin: 0 auto;
+  padding: clamp(22px, 4.4vw, 46px) clamp(16px, 4vw, 48px);
+  border-width: 3px;
+}
+
+.sg-kili .sg-kili__title {
+  font-family: var(--font-heading);
+  letter-spacing: 0.01em;
+  font-size: clamp(34px, 7.6vw, 84px);
+  line-height: 1.02;
+  overflow-wrap: normal;
+  word-break: normal;
+  text-wrap: balance;
+}
+
+.sg-kili__ground {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: -3px;
+  overflow: visible;
+}
+
+.sg-kili__ground .is-post {
+  stroke-width: 2.6;
+}
+
+.sg-kili__ground .is-light {
+  stroke: var(--pencil);
+  stroke-width: 1.5;
+}
+
+.sg-kili__subtitle {
+  max-width: 30em;
+  margin: 18px auto 0;
+  font-family: var(--font-hand);
+  font-size: clamp(21px, 2.6vw, 28px);
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+.sg-kili__byline {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px 18px;
+  margin: 18px 0 0;
+  color: var(--pencil);
+  font-size: 13.5px;
+}
+
+.sg-kili__byline strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ---------------------------------------------------------------------------
+   Body. Before story.js runs, and where it does not run, the body reads as plain chapters. */
+.sg-kili__body {
+  padding-top: clamp(24px, 4vw, 48px);
+}
+
+.sg-kili__body > * {
+  max-width: 660px;
+  margin-inline: auto;
+  padding-inline: var(--pad);
+}
+
+.sg-kili.is-ready .sg-kili__body > * {
+  max-width: none;
+  padding-inline: 0;
+}
+
+.sg-kili__body > h2,
+.sg-kili__body > hr {
+  margin-top: 2em;
+}
+
+.sg-kili__body h2 {
+  font-size: clamp(30px, 4vw, 42px);
+  text-wrap: balance;
+}
+
+.sg-kili__body p,
+.sg-kili__body ul,
+.sg-kili__body ol {
+  margin: 0 0 1.05em;
+}
+
+.sg-kili__body h2 + p:has(> em:only-child),
+.sg-kili__body .sg-kili__board p.sg-kili__meta {
+  font-family: var(--font-hand);
+  font-size: 18px;
+  letter-spacing: 0.03em;
+  line-height: 1.3;
+}
+
+.sg-kili__body h2 + p:has(> em:only-child) {
+  color: var(--marker);
+}
+
+.sg-kili__body h2 + p:has(> em:only-child) em,
+.sg-kili__meta em {
+  font-style: normal;
+}
+
+.sg-kili__body figure {
+  margin: 1.6em auto;
+}
+
+/* Photographs are fixed to the page: a thin ink line and a pencil shadow. */
+.sg-kili__body figure img,
+.sg-kili__body figure video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid var(--ink);
+  border-radius: 2px;
+  background: var(--faint);
+}
+
+/* A caption is a note in the margin, written by hand. */
+.sg-kili__body figcaption {
+  margin-top: 7px;
+  color: var(--pencil);
+  font-family: var(--font-hand);
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+/* ---------------------------------------------------------------------------
+   Scenes. Each scene is one chapter. The page of a scene starts where the mountain ends. */
+.sg-kili__scene {
+  position: relative;
+}
+
+.sg-kili__page {
+  position: relative;
+  max-width: calc(var(--page) + var(--pad-left) + var(--pad));
+  margin: 0 auto;
+  padding: clamp(36px, 6vw, 72px) var(--pad) clamp(36px, 6vw, 72px) var(--pad-left);
+}
+
+/* One centred axis: the text column, the pictures and the signs share it. */
+.sg-kili__page > p,
+.sg-kili__page > ul,
+.sg-kili__page > ol {
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+.sg-kili__page > figure,
+.sg-kili__grid {
+  max-width: 900px;
+  margin: 1.6em auto;
+}
+
+/* The opening has no sign. Its heading is a line of hand lettering. */
+.sg-kili__scene--lede h2 {
+  max-width: 640px;
+  margin: 0 auto 18px;
+  color: var(--marker);
+  font-size: clamp(24px, 3vw, 30px);
+}
+
+.sg-kili__scene--lede .sg-kili__page > p:first-of-type {
+  font-size: clamp(21px, 2.3vw, 26px);
+  line-height: 1.45;
+}
+
+.sg-kili__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.sg-kili__body .sg-kili__grid figure {
+  margin: 0;
+}
+
+.sg-kili__grid figure img,
+.sg-kili__grid figure video {
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Photographs sit a little out of true, as in a book of pasted prints. */
+.sg-kili__grid figure:nth-child(odd),
+.sg-kili__page > figure:nth-of-type(odd) {
+  rotate: -0.5deg;
+}
+
+.sg-kili__grid figure:nth-child(even),
+.sg-kili__page > figure:nth-of-type(even) {
+  rotate: 0.4deg;
+}
+
+/* A view is as wide as the page. */
+.sg-kili__page > figure.kg-width-full {
+  max-width: none;
+  rotate: none;
+}
+
+/* The head of a scene: the sketched sign, and the photograph of the real sign beside it. */
+.sg-kili__sign {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 18px 30px;
+  margin-bottom: 26px;
+}
+
+.sg-kili__sign-sketch {
+  flex: 0 1 330px;
+  min-width: min(100%, 250px);
+  rotate: -1deg;
+}
+
+.sg-kili__sign:nth-child(1) .sg-kili__board {
+  border-radius: var(--hand-a);
+}
+
+.sg-kili__scene:nth-child(even) .sg-kili__sign-sketch {
+  rotate: 0.8deg;
+}
+
+.sg-kili__scene:nth-child(even) .sg-kili__board {
+  border-radius: var(--hand-b);
+}
+
+.sg-kili__body .sg-kili__board p.sg-kili__meta {
+  margin: 6px 0 0;
+  color: inherit;
+}
+
+.sg-kili__body .sg-kili__sign-photo {
+  flex: 0 1 300px;
+  margin: 0;
+  rotate: 1.2deg;
+}
+
+/* ---------------------------------------------------------------------------
+   The trail strip: a line down the left of the screen, with a number for each sign. */
+.sg-kili__strip {
+  position: fixed;
+  z-index: 20;
+  top: 104px;
+  bottom: 30px;
+  left: max(4px, calc((100vw - var(--page)) / 2 - 96px));
+  width: 44px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.sg-kili.is-walking .sg-kili__strip {
+  opacity: 1;
+}
+
+.sg-kili__strip-line {
+  position: absolute;
+  top: 0;
+  left: 9px;
+  width: 10px;
+  height: 100%;
+  overflow: visible;
+}
+
+.sg-kili__strip-line path {
+  stroke-width: 2.2;
+}
+
+.sg-kili__strip-sign {
+  position: absolute;
+  left: 27px;
+  color: var(--pencil);
+  font-family: var(--font-hand);
+  font-size: 16px;
+  line-height: 1;
+  translate: 0 -50%;
+}
+
+.sg-kili__strip-sign::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -17px;
+  width: 12px;
+  border-top: 1.8px solid currentColor;
+}
+
+.sg-kili__strip-sign.is-passed {
+  color: var(--marker);
+}
+
+/* The walker stands on the line, clear of the numbers. */
+.sg-kili__strip-walker {
+  position: absolute;
+  left: 14px;
+  width: 20px;
+  height: 37px;
+  overflow: visible;
+  translate: -50% -96%;
+}
+
+.sg-kili svg.sg-kili__strip-walker path {
+  stroke-width: 2;
+}
+
+.sg-kili svg.sg-kili__strip-walker circle {
+  fill: var(--paper);
+  stroke-width: 2;
+}
+
+@media (min-width: 1140px) {
+  .sg-kili {
+    --pad-left: var(--pad);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Rain: the page turns grey, with short pencil strokes across it. */
+.sg-kili__scene--rain {
+  background: var(--mist);
+}
+
+.sg-kili__rain {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.sg-kili__rain path {
+  stroke: var(--pencil);
+  stroke-width: 1.3;
+  opacity: 0.4;
+}
+
+.sg-kili__scene--rain .sg-kili__page > p {
+  background: var(--mist);
+  box-shadow: 0 0 0 10px var(--mist);
+}
+
+.sg-kili__scene--rain .sg-kili__page > p:first-of-type {
+  font-size: clamp(22px, 2.6vw, 30px);
+  line-height: 1.4;
+}
+
+/* ---------------------------------------------------------------------------
+   The route sketch and the list of signs. */
+.sg-kili__route,
+.sg-kili.is-ready .sg-kili__body > .sg-kili__route {
+  max-width: calc(var(--page) + var(--pad-left) + var(--pad));
+  margin: 0 auto;
+  padding: clamp(40px, 6vw, 80px) var(--pad) 0 var(--pad-left);
+}
+
+.sg-kili__route-heading {
+  font-size: clamp(30px, 4.4vw, 46px);
+  text-align: center;
+}
+
+.sg-kili__route-layout {
+  display: grid;
+  gap: 18px 44px;
+  margin-top: 16px;
+}
+
+.sg-kili .sg-kili__route-figure {
+  width: 100%;
+  max-width: 520px;
+  margin: 0;
+}
+
+.sg-kili__route-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sg-kili svg .sg-kili__route-up {
+  stroke: var(--marker);
+  stroke-width: 3.4;
+}
+
+.sg-kili svg .sg-kili__route-down {
+  stroke-width: 2;
+  stroke-dasharray: 7 7;
+}
+
+.sg-kili svg .sg-kili__route-arrow {
+  stroke-width: 2.4;
+}
+
+.sg-kili svg .sg-kili__route-arrow.is-up {
+  stroke: var(--marker);
+}
+
+.sg-kili svg .sg-kili__route-marks circle {
+  fill: var(--paper);
+  stroke-width: 2.2;
+}
+
+.sg-kili__route-svg text {
+  fill: var(--ink);
+  font-family: var(--font-hand);
+  font-size: 21px;
+  text-anchor: middle;
+}
+
+.sg-kili__route-svg text.sg-kili__route-note {
+  fill: var(--pencil);
+  font-size: 17px;
+  text-anchor: start;
+}
+
+.sg-kili__route-figure figcaption {
+  margin-top: 6px;
+  color: var(--pencil);
+  font-family: var(--font-hand);
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.sg-kili__signs {
+  align-self: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: sign;
+  font-size: 15.5px;
+  line-height: 1.35;
+}
+
+.sg-kili__signs li {
+  position: relative;
+  padding: 5px 0 5px 40px;
+  counter-increment: sign;
+}
+
+.sg-kili__signs li::before {
+  content: counter(sign);
+  position: absolute;
+  top: 3px;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 24px;
+  border: 2px solid var(--ink);
+  border-radius: var(--hand-a);
+  background: var(--marker);
+  color: var(--marker-ink);
+  font-family: var(--font-hand);
+  font-size: 16px;
+  line-height: 1;
+}
+
+.sg-kili__signs li:nth-child(even)::before {
+  border-radius: var(--hand-b);
+}
+
+.sg-kili__signs b {
+  font-weight: 600;
+}
+
+.sg-kili__signs small {
+  display: block;
+  color: var(--pencil);
+  font-size: 13px;
+}
+
+@media (min-width: 860px) {
+  .sg-kili__route-layout {
+    grid-template-columns: minmax(0, 480px) minmax(0, 1fr);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Before you go: one small sign for each notice. */
+.sg-kili__notices {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.sg-kili__notice {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px 28px;
+  padding: 20px 0;
+  border-top: 2px dashed var(--faint);
+}
+
+.sg-kili__notice > h3 {
+  justify-self: start;
+  align-self: start;
+  padding: 6px 14px 5px;
+  border: 2px solid var(--ink);
+  border-radius: var(--hand-a);
+  background: var(--paper);
+  font-size: 19px;
+  line-height: 1.15;
+  rotate: -1.2deg;
+}
+
+.sg-kili__notice:nth-child(even) > h3 {
+  border-radius: var(--hand-b);
+  rotate: 1deg;
+}
+
+.sg-kili__notice-text > p {
+  max-width: 640px;
+  margin: 0 0 0.5em;
+}
+
+.sg-kili__notice-text > :last-child {
+  margin-bottom: 0;
+}
+
+.sg-kili__body .sg-kili__notice-title {
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.sg-kili__notice-title strong {
+  font-weight: 600;
+}
+
+.sg-kili__body .sg-kili__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 0.7em;
+}
+
+.sg-kili__tag {
+  padding: 1px 10px;
+  border: 1.5px solid var(--pencil);
+  border-radius: var(--hand-b);
+  color: var(--pencil);
+  font-family: var(--font-hand);
+  font-size: 16px;
+}
+
+@media (min-width: 720px) {
+  .sg-kili__notice {
+    grid-template-columns: 180px minmax(0, 1fr);
+  }
+
+  .sg-kili__notice > h3 {
+    justify-self: stretch;
+    text-align: center;
+  }
+}
+
+.sg-kili__scene--colophon .sg-kili__page {
+  padding-top: 8px;
+  text-align: center;
+}
+
+.sg-kili__scene--colophon hr {
+  display: none;
+}
+
+.sg-kili__body .sg-kili__scene--colophon p {
+  color: var(--pencil);
+  font-family: var(--font-hand);
+  font-size: 18px;
+}
+
+/* ---------------------------------------------------------------------------
+   The trail ticket, drawn by hand: an ink outline, hand lettering, and a stub in red marker. */
+.sg-kili__tickets {
+  max-width: 640px;
+  margin: 34px auto 0;
+}
+
+.sg-kili__body a.sg-kili__ticket,
+.sg-kili__body a.sg-kili__ticket:hover {
+  display: flex;
+  border: 2.5px solid var(--ink);
+  border-radius: var(--hand-b);
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  overflow: hidden;
+  rotate: -0.7deg;
+  transition: translate 0.15s ease, box-shadow 0.15s ease;
+}
+
+.sg-kili__body a.sg-kili__ticket:hover {
+  box-shadow: 5px 6px 0 var(--ink);
+  translate: -2px -3px;
+}
+
+.sg-kili__ticket-main {
+  flex: 1;
+  min-width: 0;
+  padding: 20px 22px 18px 26px;
+}
+
+.sg-kili__ticket-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 14px;
+  font-family: var(--font-hand);
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.sg-kili__ticket-kicker {
+  color: var(--marker);
+}
+
+.sg-kili__ticket-serial {
+  color: var(--pencil);
+}
+
+.sg-kili__body .sg-kili__ticket-title {
+  margin: 8px 0 12px;
+  font-family: var(--font-heading);
+  font-size: clamp(22px, 6.4vw, 44px);
+  letter-spacing: 0.01em;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.sg-kili__ticket-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(104px, 1fr));
+  gap: 10px 16px;
+  margin: 0;
+  padding: 12px 0 0;
+  border-top: 2px dashed var(--pencil);
+}
+
+.sg-kili__ticket-fields > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.sg-kili__ticket-fields dt {
+  color: var(--pencil);
+  font-family: var(--font-hand);
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.sg-kili__ticket-fields dd {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.sg-kili__body .sg-kili__ticket-note {
+  margin: 14px 0 0;
+  color: var(--pencil);
+  font-family: var(--font-hand);
+  font-size: 17px;
+  line-height: 1.3;
+}
+
+.sg-kili__ticket-stub {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 84px;
+  border-left: 2.5px dashed var(--ink);
+  background:
+    repeating-linear-gradient(-58deg, transparent 0 7px, var(--marker-light) 7px 9px),
+    var(--marker);
+  color: var(--marker-ink);
+}
+
+.sg-kili__ticket-stub-label {
+  font-family: var(--font-hand);
+  font-size: 24px;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  text-transform: uppercase;
+  writing-mode: vertical-rl;
+  rotate: 180deg;
+}
+
+.sg-kili__ticket-barcode {
+  display: none;
+}
+
+.sg-kili .sg-kili__ticket-stub svg path {
+  stroke: currentColor;
+  stroke-width: 2.6;
+}
+
+@media (max-width: 400px) {
+  .sg-kili__ticket-stub {
+    width: 62px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sg-kili,
+  .sg-kili * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
