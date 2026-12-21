@@ -1,0 +1,866 @@
+/* Field Story: the 2026 hiking season. A pencil notebook of one year: paper, graphite, black-and-white
+   photographs. No colour. */
+
+.sg-season {
+  --paper: #fbfaf6;
+  --graphite: #26262b;
+  --lead: #55555c;
+  --faint: #b9b8b4;
+  --rule: #dddbd4;
+  --pad: clamp(20px, 5vw, 48px);
+  --column: 680px;
+  --wide: 1080px;
+  --font-body: 'Jost', 'Source Sans Pro', system-ui, sans-serif;
+  --font-heading: 'Forta', 'Jost', system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--graphite);
+  font-family: var(--font-body);
+  font-size: clamp(18px, 1.25vw + 13px, 20px);
+  line-height: 1.6;
+  padding-bottom: clamp(64px, 10vw, 140px);
+  overflow-x: clip;
+}
+
+.sg-season a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.sg-season a:focus-visible,
+.sg-season iframe:focus-visible {
+  outline: 2px solid var(--graphite);
+  outline-offset: 3px;
+}
+
+.sg-season h1,
+.sg-season h2,
+.sg-season h3 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  line-height: 1.08;
+  margin-block: 0;
+  color: var(--graphite);
+}
+
+/* Title page */
+
+.sg-season__hero {
+  max-width: var(--wide);
+  margin-inline: auto;
+  padding: clamp(40px, 8vw, 110px) var(--pad) 0;
+}
+
+.sg-season__kicker {
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--lead);
+  margin: 0 0 18px;
+}
+
+.sg-season__title {
+  font-size: clamp(34px, 5.2vw, 68px);
+  max-width: 17ch;
+  text-wrap: balance;
+}
+
+.sg-season__byline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  margin: 26px 0 0;
+  font-size: 14px;
+  color: var(--lead);
+}
+
+.sg-season__byline strong {
+  font-weight: 500;
+  color: var(--graphite);
+}
+
+/* The year */
+
+.sg-season__year {
+  max-width: var(--wide);
+  margin: clamp(28px, 5vw, 64px) auto 0;
+  padding-inline: var(--pad);
+}
+
+.sg-season__year-drawing {
+  position: relative;
+  padding-top: 18px;
+}
+
+.sg-season__skyline {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.sg-season__skyline path {
+  fill: none;
+  stroke: var(--graphite);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.sg-season__level {
+  stroke: var(--rule) !important;
+  stroke-width: 1;
+  stroke-dasharray: 2 7;
+}
+
+.sg-season__level-label {
+  font-family: var(--font-body);
+  font-size: 13px;
+  fill: var(--faint);
+}
+
+.sg-season__ticks {
+  stroke: var(--faint) !important;
+  stroke-width: 0.8;
+}
+
+.sg-season__months-ticks {
+  stroke: var(--lead) !important;
+  stroke-width: 1.1;
+}
+
+.sg-season__ground {
+  stroke-width: 1.3;
+  opacity: 0.85;
+}
+
+.sg-season__day {
+  stroke-width: 1.25;
+  opacity: 0.82;
+}
+
+.sg-season__peak {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  transform: translate(-50%, -100%);
+  margin: 0;
+  font-size: clamp(11px, 1.1vw, 14px);
+  line-height: 1.1;
+  white-space: nowrap;
+  color: var(--graphite);
+}
+
+.sg-season__months {
+  display: grid;
+  grid-template-columns: 31fr 28fr 31fr 30fr 31fr 30fr 31fr 31fr 30fr 31fr 30fr 31fr;
+  list-style: none;
+  margin: 2px 0 0;
+  padding: 0;
+  font-size: clamp(10px, 1.2vw, 13px);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--lead);
+}
+
+.sg-season__months li {
+  margin: 0;
+  padding: 0 0 0 4px;
+  overflow: hidden;
+}
+
+.sg-season__year figcaption {
+  margin-top: 14px;
+  font-size: 14px;
+  color: var(--lead);
+}
+
+/* The notebook */
+
+.sg-season__body {
+  padding-top: clamp(32px, 6vw, 72px);
+}
+
+.sg-season__body > *,
+.sg-season__trip > * {
+  max-width: var(--column);
+  margin-inline: auto;
+  padding-inline: var(--pad);
+  box-sizing: content-box;
+}
+
+.sg-season__body p,
+.sg-season__body ul,
+.sg-season__body ol {
+  margin-top: 0;
+  margin-bottom: 1.05em;
+}
+
+.sg-season__body > .sg-season__trip {
+  max-width: none;
+  padding-inline: 0;
+}
+
+/* A month: one word, with room above it. */
+.sg-season__body h2 {
+  margin-top: clamp(64px, 11vw, 150px);
+  margin-bottom: 0;
+  padding-bottom: 10px;
+  font-size: clamp(34px, 6vw, 72px);
+  color: var(--faint);
+  border-bottom: 1px solid var(--rule);
+}
+
+.sg-season__body h3 {
+  margin-top: clamp(36px, 5vw, 60px);
+  margin-bottom: 8px;
+  font-size: clamp(27px, 3.2vw, 38px);
+  text-wrap: balance;
+}
+
+.sg-season__body h3 + p:has(> em:only-child),
+.sg-season__facts {
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  color: var(--lead);
+}
+
+.sg-season__body h3 + p em,
+.sg-season__facts em {
+  font-style: normal;
+}
+
+.sg-season__trip-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(120px, 26%, 190px);
+  column-gap: 24px;
+  align-items: end;
+  margin-top: clamp(36px, 5vw, 60px);
+  margin-bottom: 1.3em;
+}
+
+.sg-season__trip-head h3 {
+  grid-column: 1;
+  margin-top: 0;
+}
+
+.sg-season__trip-head .sg-season__facts {
+  grid-column: 1;
+  margin: 0;
+}
+
+.sg-season__mini {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.sg-season__mini path {
+  fill: none;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.sg-season__mini-ground {
+  stroke: var(--lead);
+  stroke-width: 1;
+}
+
+.sg-season__mini-rest {
+  stroke: var(--faint);
+  stroke-width: 1;
+}
+
+.sg-season__mini-own {
+  stroke: var(--graphite);
+  stroke-width: 1.5;
+}
+
+/* Drawings and photographs */
+
+.sg-season__body figure {
+  margin-top: 1.8em;
+  margin-bottom: 1.8em;
+}
+
+.sg-season__body figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sg-season__body figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #10540d;
+  text-align: left;
+}
+
+/* A full-width card is the first photograph of a trip. It is larger than the others, and it has a thick black border. */
+.sg-season__body .kg-image-card.kg-width-full,
+.sg-season__body .sg-clip.kg-width-full {
+  max-width: var(--wide);
+}
+
+.sg-season__body .kg-image-card.kg-width-full img,
+.sg-season__body .sg-clip.kg-width-full video {
+  border: clamp(6px, 1vw, 12px) solid #000;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Each photograph is black and white. story.js draws a frame round it by hand. Without the script it has a plain line. */
+.sg-season__body .kg-image-card.kg-width-wide,
+.sg-season__body .sg-clip.kg-width-wide,
+.sg-season__row {
+  max-width: 860px;
+}
+
+.sg-season__body .kg-image-card.kg-width-wide img,
+.sg-season__body .sg-clip.kg-width-wide video,
+.sg-film img,
+.sg-film iframe {
+  border: 2px solid var(--graphite);
+  padding: clamp(5px, 0.9vw, 9px);
+  box-sizing: border-box;
+}
+
+.sg-season__frame {
+  position: relative;
+  display: block;
+  padding: 4.5%;
+}
+
+.sg-season__body .sg-clip video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sg-season__body .kg-image-card .sg-season__frame img,
+.sg-season__body .sg-clip .sg-season__frame video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 0;
+  padding: 0;
+}
+
+.sg-season__frame svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.sg-season__frame path {
+  fill: none;
+  stroke: var(--graphite);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+/* A line drawing in the left margin. It takes no room in the column, and narrow screens do not show it. */
+.sg-season__doodle {
+  display: none;
+}
+
+@media (min-width: 1180px) {
+  .sg-season__doodle {
+    display: block;
+    position: relative;
+    height: 0;
+  }
+
+  .sg-season__doodle svg {
+    position: absolute;
+    top: 0;
+    right: calc(100% + 12px);
+    width: clamp(180px, 17vw, 250px);
+    overflow: visible;
+  }
+
+  .sg-season__doodle svg * {
+    fill: none;
+    stroke: var(--graphite);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}
+
+.sg-season__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(12px, 2.4vw, 28px);
+  align-items: start;
+  margin-top: 1.8em;
+  margin-bottom: 1.8em;
+}
+
+.sg-season__row figure {
+  margin: 0;
+  padding: 0;
+  max-width: none;
+}
+
+.sg-season__row figure:first-child {
+  transform: rotate(-0.5deg);
+}
+
+.sg-season__row figure:last-child {
+  transform: rotate(0.6deg);
+  margin-top: clamp(10px, 3vw, 34px);
+}
+
+/* An upright picture takes less of the width, so that it fits on one screen. */
+.sg-season__body .kg-image-card.kg-width-full.is-upright,
+.sg-season__body .sg-clip.kg-width-full.is-upright {
+  max-width: 640px;
+}
+
+.sg-season__body .kg-image-card.kg-width-wide.is-upright {
+  max-width: 460px;
+}
+
+.sg-season__row .kg-image-card.kg-width-wide.is-upright {
+  max-width: none;
+}
+
+/* The trail ticket, drawn by hand: an uneven graphite outline and a stub in Savanna green. */
+.sg-season__trip > .sg-season__tickets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  max-width: 760px;
+  margin-top: 1.8em;
+  margin-bottom: 1.6em;
+}
+
+.sg-season__body a.sg-season__ticket,
+.sg-season__body a.sg-season__ticket:hover {
+  display: flex;
+  flex: 1 1 300px;
+  max-width: 460px;
+  min-height: 132px;
+  border: 2.4px solid var(--graphite);
+  border-radius: 18px 235px 16px 255px / 245px 16px 225px 18px;
+  background: var(--paper);
+  color: var(--graphite);
+  text-decoration: none;
+  overflow: hidden;
+  rotate: -0.6deg;
+}
+
+.sg-season__body a.sg-season__ticket:nth-child(even) {
+  rotate: 0.5deg;
+}
+
+.sg-season__body a.sg-season__ticket:hover {
+  box-shadow: 4px 5px 0 var(--graphite);
+  translate: -2px -2px;
+}
+
+.sg-season__ticket-main {
+  display: block;
+  flex: 1;
+  min-width: 0;
+  padding: 14px 16px 14px 20px;
+}
+
+.sg-season__ticket-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 12px;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+}
+
+.sg-season__ticket-kicker {
+  color: #10540d;
+  font-weight: 600;
+}
+
+.sg-season__ticket-serial {
+  color: var(--lead);
+}
+
+.sg-season__ticket-title {
+  display: block;
+  margin: 6px 0 10px;
+  font-family: var(--font-heading, inherit);
+  font-size: clamp(19px, 2.2vw, 25px);
+  font-weight: 700;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.sg-season__ticket-fields {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: start;
+  gap: 4px 22px;
+  padding-top: 9px;
+  border-top: 2px dashed var(--lead);
+}
+
+.sg-season__ticket-fields > span {
+  display: flex;
+  flex-direction: column;
+}
+
+.sg-season__ticket-label {
+  color: var(--lead);
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+.sg-season__ticket-value {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.sg-season__ticket-stub {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 52px;
+  padding-block: 10px;
+  border-left: 2.4px dashed var(--graphite);
+  background: repeating-linear-gradient(-58deg, transparent 0 7px, rgba(255, 255, 255, 0.14) 7px 9px), #10540d;
+  color: #fff;
+}
+
+.sg-season__ticket-stub-label {
+  font-size: 13px;
+  white-space: nowrap;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+  writing-mode: vertical-rl;
+  rotate: 180deg;
+}
+
+/* The figures of the season, as the app shows the figures of a hike: one panel with round corners, thin
+   rules between the cells, and a small title above each figure. */
+.sg-season__body > .sg-season__stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 760px;
+  margin: 1.8em auto 2.4em;
+  padding: 0;
+  box-sizing: border-box;
+  border: 2.5px solid var(--graphite);
+  border-radius: 26px;
+  overflow: hidden;
+}
+
+.sg-season__stats > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 18px 10px 16px;
+  border-left: 1px solid var(--lead);
+  border-top: 1px solid var(--lead);
+  text-align: center;
+}
+
+.sg-season__stats > div:nth-child(4n + 1) {
+  border-left: 0;
+}
+
+.sg-season__stats > div:nth-child(-n + 4) {
+  border-top: 0;
+}
+
+.sg-season__stats dt {
+  color: var(--lead);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.sg-season__stats dd {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.1;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .sg-season__body > .sg-season__stats {
+    grid-template-columns: repeat(2, 1fr);
+    margin-inline: var(--pad);
+  }
+
+  .sg-season__stats > div:nth-child(4n + 1) {
+    border-left: 1px solid var(--lead);
+  }
+
+  .sg-season__stats > div:nth-child(2n + 1) {
+    border-left: 0;
+  }
+
+  .sg-season__stats > div:nth-child(-n + 4) {
+    border-top: 1px solid var(--lead);
+  }
+
+  .sg-season__stats > div:nth-child(-n + 2) {
+    border-top: 0;
+  }
+}
+
+.sg-season__stats-total {
+  position: relative;
+  display: inline-block;
+}
+
+.sg-season__stats-ring {
+  position: absolute;
+  inset: -9px -16px;
+  width: calc(100% + 32px);
+  height: calc(100% + 18px);
+  overflow: visible;
+  pointer-events: none;
+}
+
+.sg-season__stats-ring path {
+  fill: none;
+  stroke: #10540d;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+.sg-season__stats-total.is-landed .sg-season__stats-ring path {
+  stroke-dashoffset: 0;
+}
+
+/* The distance counter, in the corner of the screen. */
+.sg-season__counter {
+  position: fixed;
+  right: clamp(12px, 2.4vw, 34px);
+  bottom: clamp(12px, 2.4vw, 34px);
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 104px;
+  padding: 12px 16px 11px;
+  background: var(--paper);
+  color: var(--graphite);
+  rotate: -2deg;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.sg-season__counter.is-shown {
+  opacity: 1;
+  visibility: visible;
+}
+
+.sg-season__counter.is-docked {
+  translate: var(--dx, 0) var(--dy, 0);
+  scale: 0.5;
+}
+
+.sg-season__counter svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.sg-season__counter path {
+  fill: none;
+  stroke: var(--graphite);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.sg-season__counter-number {
+  position: relative;
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 3.4vw, 44px);
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  display: flex;
+  height: 1em;
+  overflow: hidden;
+}
+
+/* One digit of the counter: a strip of numbers behind a window that is one line high. */
+.sg-season__counter-wheel {
+  display: block;
+  height: 1em;
+}
+
+.sg-season__counter-wheel.is-blank {
+  display: none;
+}
+
+.sg-season__counter-strip {
+  display: block;
+  white-space: pre;
+  text-align: center;
+  will-change: transform;
+}
+
+.sg-season__counter-label {
+  position: relative;
+  margin-top: 4px;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--lead);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sg-season__counter {
+    transition: opacity 0.25s, visibility 0.25s, translate 0.55s cubic-bezier(0.5, 0, 0.3, 1), scale 0.55s;
+  }
+
+  .sg-season__counter.is-docked {
+    transition: opacity 0.3s 0.3s, visibility 0s 0.6s, translate 0.55s cubic-bezier(0.5, 0, 0.3, 1), scale 0.55s;
+  }
+
+  .sg-season__stats-ring path {
+    transition: stroke-dashoffset 0.7s 0.35s ease-out;
+  }
+}
+
+@media print {
+  .sg-season__counter {
+    display: none;
+  }
+}
+
+/* Films */
+
+.sg-film {
+  max-width: 860px;
+}
+
+.sg-film a {
+  position: relative;
+  display: block;
+  text-decoration: none;
+}
+
+.sg-film img,
+.sg-film iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+  object-fit: cover;
+}
+
+.sg-film__play {
+  position: absolute;
+  left: clamp(16px, 3vw, 30px);
+  bottom: clamp(16px, 3vw, 30px);
+  padding: 9px 16px 9px 14px;
+  background: var(--paper);
+  color: var(--graphite);
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  border: 1px solid var(--graphite);
+}
+
+.sg-film__play::before {
+  content: '';
+  display: inline-block;
+  margin-right: 9px;
+  border-left: 9px solid var(--graphite);
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+  vertical-align: -1px;
+}
+
+/* A link to a trail in the app: a pencilled box. */
+.sg-season__body p a[href*="/links/trails/"] {
+  text-decoration: none;
+  border: 1px solid var(--lead);
+  border-radius: 2px 5px 3px 4px;
+  padding: 1px 8px 2px;
+  white-space: nowrap;
+}
+
+.sg-season__body p a[href*="/links/trails/"]:hover {
+  background: var(--graphite);
+  color: var(--paper);
+}
+
+.sg-season__body ul {
+  padding-left: 1.2em;
+}
+
+.sg-season__body li {
+  margin-bottom: 0.5em;
+}
+
+@media (max-width: 640px) {
+  .sg-season__trip-head {
+    grid-template-columns: 1fr;
+  }
+
+  .sg-season__mini {
+    grid-column: 1;
+    grid-row: auto;
+    max-width: 220px;
+    margin-top: 14px;
+  }
+
+  .sg-season__level-label {
+    font-size: 26px;
+  }
+
+  .sg-season__row {
+    grid-template-columns: 1fr;
+  }
+
+  .sg-season__row figure:last-child {
+    margin-top: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sg-season__body p a[href*="/links/trails/"] {
+    transition: background 0.15s, color 0.15s;
+  }
+}
+
+@media print {
+  .sg-season {
+    background: #fff;
+  }
+}
