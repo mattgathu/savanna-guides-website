@@ -1,7 +1,7 @@
 // Field Story: the 2026 hiking season. Progressive enhancement: the article reads in full without this file.
-import {TRIPS, MAX_ALTITUDE, DAYS_IN_YEAR, FRAME_STYLES, dayOfYear, pencilLine, rng, runningTotals, sketchFrame} from './story-core.js';
-import {DOODLES} from './doodles.js';
-import {season} from './season-data.js';
+import {TRIPS, MAX_ALTITUDE, DAYS_IN_YEAR, FRAME_STYLES, dayOfYear, pencilLine, rng, runningTotals, sketchFrame} from '/assets/stories/hiking-season-2026/story-core.js';
+import {DOODLES} from '/assets/stories/hiking-season-2026/doodles.js';
+import {season} from '/assets/stories/hiking-season-2026/season-data.js';
 
 const SVG = 'http://www.w3.org/2000/svg';
 const root = document.querySelector('.sg-season');
