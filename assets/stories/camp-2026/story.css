@@ -1,0 +1,19 @@
+/* Field Story: Camping Moments, 2026. One grid of 3:4 tiles on black. */
+.sg-camp { background: #000; color: #eee; font-family: Georgia, "Times New Roman", serif; }
+.sg-camp__hero, .sg-camp__body { max-width: 1320px; margin: 0 auto; padding-left: 28px; padding-right: 28px; }
+.sg-camp__hero { padding-top: 14vh; padding-bottom: 8vh; }
+.sg-camp__title { margin: 0; font-size: clamp(44px, 9vw, 120px); line-height: .95; font-weight: 400; letter-spacing: -.02em; color: #fff; }
+.sg-camp__byline { margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 6px 22px; font: 12px/1.4 -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #9a9a9a; }
+.sg-camp__byline strong { color: #eee; font-weight: 600; }
+.sg-camp__body { padding-bottom: 14vh; }
+.sg-camp__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+.sg-camp__tile { margin: 0; aspect-ratio: 3 / 4; overflow: hidden; background: #0c0c0c; }
+.sg-camp__tile img, .sg-camp__tile video { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; }
+.sg-camp__label { aspect-ratio: 3 / 4; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 8%; border: 1px solid #10540D; }
+.sg-camp__label h2 { margin: 0; font-family: Forta, sans-serif; font-size: clamp(18px, 2.6vw, 38px); line-height: 1.05; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; color: #10540D; }
+.sg-camp__label p { margin: 12px 0 0; font: 12px/1 -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #9a9a9a; }
+@media (max-width: 900px) { .sg-camp__grid { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
+@media (max-width: 560px) {
+  .sg-camp__hero, .sg-camp__body { padding-left: 12px; padding-right: 12px; }
+  .sg-camp__grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+}

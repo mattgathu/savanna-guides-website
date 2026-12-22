@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>Momentos de acampada, 2026</title>
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preload" href="/assets/css/app.css?v=ab771239da" as="style" />
+    <link rel="preload" href="/assets/js/manifest.js?v=ab771239da" as="script" />
+    <link rel="preload" href="/assets/js/vendor.js?v=ab771239da" as="script" />
+    <link rel="preload" href="/assets/js/app.js?v=ab771239da" as="script" />
+
+      <link rel="preload" href="/assets/stories/camp-2026/story.css?v=ab771239da" as="style" />
+
+
+    <style>
+      /* These font-faces are here to make fonts work if the Ghost instance is installed in a subdirectory */
+
+      /* source-sans-pro-regular */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local('SourceSansPro-Regular'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff2?v=ab771239da") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff?v=ab771239da") format('woff');
+      }
+
+      /* source-sans-pro-600 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: local('SourceSansPro-SemiBold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff2?v=ab771239da") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff?v=ab771239da") format('woff');
+      }
+
+      /* source-sans-pro-700 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: local('SourceSansPro-Bold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff2?v=ab771239da") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff?v=ab771239da") format('woff');
+      }
+
+      /* jost-300-light */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-Light.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-300-lightitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-LightItalic.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-400-book */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-Book.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-400-bookitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-BookItalic.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-500-medium */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-Medium.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-500-mediumitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-MediumItalic.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-600-semi */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-Semi.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-600-semiitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-SemiItalic.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-700-bold */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-Bold.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-700-bolditalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-BoldItalic.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* iconmoon */
+      @font-face {
+        font-family: 'icomoon';
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=ab771239da");
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=ab771239da#iefix") format('embedded-opentype'),
+        url("/assets/fonts/icomoon/icomoon.ttf?101fc3?v=ab771239da") format('truetype'),
+        url("/assets/fonts/icomoon/icomoon.woff?101fc3?v=ab771239da") format('woff'),
+        url("/assets/fonts/icomoon/icomoon.svg?101fc3?v=ab771239da#icomoon") format('svg');
+      }
+    </style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/css/app.css?v=ab771239da" media="screen" />
+
+      <link rel="stylesheet" type="text/css" href="/assets/stories/camp-2026/story.css?v=ab771239da" media="screen" />
+
+
+    
+
+    <meta name="description" content="Fotografías en blanco y negro y bucles silenciosos de un año de acampadas en Kenia.">
+    <link rel="icon" href="https://savannaguides.com/content/images/size/w256h256/2025/09/app-icon-min-white.png" type="image/png">
+    <link rel="canonical" href="https://savannaguides.com/es/camp-2026/">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Savanna Guides">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Momentos de acampada, 2026">
+    <meta property="og:description" content="Fotografías en blanco y negro y bucles silenciosos de un año de acampadas en Kenia.">
+    <meta property="og:url" content="https://savannaguides.com/es/camp-2026/">
+    <meta property="og:image" content="https://savannaguides.com/content/images/2026/12/camp-2026/cover.jpg">
+    <meta property="article:published_time" content="2026-12-22T07:12:22.000Z">
+    <meta property="article:modified_time" content="2026-12-22T07:19:56.000Z">
+    <meta property="article:tag" content="Campsites">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Momentos de acampada, 2026">
+    <meta name="twitter:description" content="Fotografías en blanco y negro y bucles silenciosos de un año de acampadas en Kenia.">
+    <meta name="twitter:url" content="https://savannaguides.com/es/camp-2026/">
+    <meta name="twitter:image" content="https://savannaguides.com/content/images/2026/12/camp-2026/cover.jpg">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Savanna Guides">
+    <meta name="twitter:label2" content="Filed under">
+    <meta name="twitter:data2" content="Campsites">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="800">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Savanna Guides",
+        "url": "https://savannaguides.com/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Savanna Guides",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/09/app-icon-min-white-3.png",
+            "width": 1024,
+            "height": 1024
+        },
+        "url": "https://savannaguides.com/author/sgt/",
+        "sameAs": [
+            "https://savannaguides.com/",
+            "https://www.instagram.com/savannaguides"
+        ]
+    },
+    "headline": "Momentos de acampada, 2026",
+    "url": "https://savannaguides.com/es/camp-2026/",
+    "datePublished": "2026-12-22T07:12:22.000Z",
+    "dateModified": "2026-12-22T07:19:56.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://savannaguides.com/content/images/2026/12/camp-2026/cover.jpg",
+        "width": 1200,
+        "height": 800
+    },
+    "keywords": "Campsites",
+    "description": "Fotografías en blanco y negro y bucles silenciosos de un año de acampadas en Kenia.",
+    "mainEntityOfPage": "https://savannaguides.com/camp-2026/",
+    "inLanguage": "es"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.0">
+    <link rel="alternate" type="application/rss+xml" title="Savanna Guides" href="https://savannaguides.com/rss/">
+    
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/sodo-search.min.js" data-key="8d28d3b35d87a2006f6822161a" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/main.css" data-sodo-search="https://savannaguides.com/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://savannaguides.com/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=ab771239da"></script><style>:root {--ghost-accent-color: #10540d;}</style>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=ab771239da">
+    <style>
+@font-face {
+  font-family: 'Forta';
+  src: url('/assets/fonts/Forta.woff') format('woff');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: normal;
+}
+</style>
+
+<style>
+  h1, h2, h3, h4, h5, h6 { font-family: 'Forta'; }
+</style> 
+
+
+<style>
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.95rem;
+    color: #1d1f1d; /* charcoal */
+  }
+
+  thead {
+    background: #f3f7f0; /* pale savanna green */
+  }
+
+  th, td {
+    padding: 8px 12px;
+    border: 1px solid #d6e2d1; /* desaturated green-gray */
+    text-align: center;
+  }
+
+  th {
+    color: #10540d; /* savanna green */
+    font-weight: 600;
+  }
+
+  tbody tr:hover {
+    background: #f8faf7; /* subtle hover hint */
+  }
+</style>
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-42V9F2RPQ5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-42V9F2RPQ5');
+</script>
+
+    <style>
+      :root {
+        --primary-subtle-color: var(--ghost-accent-color) !important;
+      }
+    </style>
+
+    <script>
+      // @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+      const ghostHost = "https://savannaguides.com"
+      // @license-end
+    </script>
+
+
+
+
+    <script>
+      if (typeof Storage !== 'undefined') {
+        const currentSavedTheme = localStorage.getItem('theme')
+
+        if (currentSavedTheme && currentSavedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark')
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light')
+        }
+      }
+    </script>
+      <link rel="alternate" hreflang="en" href="https://savannaguides.com/camp-2026/" />
+    <link rel="alternate" hreflang="de" href="https://savannaguides.com/de/camp-2026/" />
+    <link rel="alternate" hreflang="fr" href="https://savannaguides.com/fr/camp-2026/" />
+    <link rel="alternate" hreflang="es" href="https://savannaguides.com/es/camp-2026/" />
+    <link rel="alternate" hreflang="it" href="https://savannaguides.com/it/camp-2026/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://savannaguides.com/zh/camp-2026/" />
+    <link rel="alternate" hreflang="x-default" href="https://savannaguides.com/camp-2026/" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+  </head>
+  <body class="post-template tag-campsites tag-en">
+    
+
+
+
+  
+<header class="m-header with-picture js-header"  data-animate="fade-down">
+  <div class="m-mobile-topbar">
+    <button class="m-icon-button in-mobile-topbar js-open-menu" aria-label="Abrir menú" data-i18n="Open menu" data-i18n-attr="aria-label">
+      <span class="icon-menu" aria-hidden="true"></span>
+    </button>
+      <a href="https://savannaguides.com/es/" class="m-logo sg-brand in-mobile-topbar">
+        <span class="sg-brand__mark">
+          <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+        </span>
+        <span class="sg-brand__wordmark">Savanna Guides</span>
+      </a>
+    <button class="m-icon-button in-mobile-topbar js-open-search"  aria-label="Abrir búsqueda" data-i18n="Open search" data-i18n-attr="aria-label">
+      <span class="icon-search" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <div class="m-menu js-menu">
+    <button class="m-icon-button outlined as-close-menu js-close-menu" aria-label="Cerrar menú" data-i18n="Close menu" data-i18n-attr="aria-label">
+      <span class="icon-close"></span>
+    </button>
+    <div class="m-menu__main">
+      <div class="l-wrapper">
+        <div class="m-nav js-main-nav">
+          <nav class="m-nav__left js-main-nav-left" role="navigation" aria-label="Menú principal" data-i18n="Main menu" data-i18n-attr="aria-label">
+            <ul>
+                <li class="only-desktop">
+                  <a href="https://savannaguides.com/es/" class="m-logo sg-brand">
+                    <span class="sg-brand__mark">
+                      <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+                    </span>
+                    <span class="sg-brand__wordmark">Savanna Guides</span>
+                  </a>
+                </li>
+                
+    <li class="nav-home">
+      <a href="https://savannaguides.com/es/">Inicio</a>
+    </li>
+    <li class="nav-app">
+      <a href="https://savannaguides.com/es/app/">App</a>
+    </li>
+    <li class="nav-about">
+      <a href="https://savannaguides.com/es/about/">Acerca de</a>
+    </li>
+
+              <li class="submenu-option js-submenu-option">
+                <button class="m-icon-button in-menu-main more js-toggle-submenu" aria-label="Abrir submenú" data-i18n="Open submenu" data-i18n-attr="aria-label">
+                  <span class="icon-more" aria-hidden="true"></span>
+                </button>
+                <div class="m-submenu js-submenu">
+                  <div class="l-wrapper in-submenu">
+                    <section class="m-recent-articles" data-i18n-fallback>
+                      <h3 class="m-submenu-title in-recent-articles" data-i18n="Recent articles">Artículos recientes</h3>
+                          <div class="swiper js-recent-slider">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                  <a href="/es/camp-2026/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/camp-2026/cover.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/camp-2026/cover.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/camp-2026/cover.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/camp-2026/cover.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/camp-2026/cover.jpg 300w,
+      /content/images/size/w600/2026/12/camp-2026/cover.jpg 600w,
+      /content/images/size/w1000/2026/12/camp-2026/cover.jpg 1000w,
+      /content/images/size/w2000/2026/12/camp-2026/cover.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/camp-2026/cover.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Momentos de acampada, 2026">
+                                      Momentos de acampada, 2026
+                                    </h3>
+                                    <span class="m-recent-article__date">hace 18 minutos</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/es/2026-hiking-season/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/hiking-season-2026/michaelson-stream.jpg 300w,
+      /content/images/size/w600/2026/12/hiking-season-2026/michaelson-stream.jpg 600w,
+      /content/images/size/w1000/2026/12/hiking-season-2026/michaelson-stream.jpg 1000w,
+      /content/images/size/w2000/2026/12/hiking-season-2026/michaelson-stream.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/hiking-season-2026/michaelson-stream.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="La temporada de senderismo de 2026: 14 salidas, de Karura Forest a Point Lenana">
+                                      La temporada de senderismo de 2026: 14 salidas, de Karura Forest a Point Lenana
+                                    </h3>
+                                    <span class="m-recent-article__date">hace 13 horas</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/es/kilimambogo-signpost-by-signpost/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/kilimambogo-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/kilimambogo-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/kilimambogo-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/kilimambogo-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/kilimambogo-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Kilimambogo, poste a poste">
+                                      Kilimambogo, poste a poste
+                                    </h3>
+                                    <span class="m-recent-article__date">anteayer</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/es/likii-north-mount-kenya-day-hike/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/likii-north-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/likii-north-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/likii-north-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/likii-north-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/likii-north-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/likii-north-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/likii-north-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/likii-north-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/likii-north-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Likii North: el Mount Kenya en un día">
+                                      Likii North: el Mount Kenya en un día
+                                    </h3>
+                                    <span class="m-recent-article__date">hace 16 días</span>
+                                  </a>
+                                </div>
+                            </div>
+                          </div>
+                    </section>
+                    <section class="m-tags" data-i18n-fallback>
+                      <h3 class="m-submenu-title" data-i18n="Tags">Etiquetas</h3>
+                        <ul>
+                            <li>
+                              <a href="/es/tag/aberdare/">Aberdare</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/campsites/">Campings</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/hikes/">Caminatas</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/kiambu/">Kiambu</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/laikipia/">Laikipia</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/mount-kenya/">Mount Kenya</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/ngare-ndare/">Ngare Ndare</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/ol-donyo-sabuk/">Ol Donyo Sabuk</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/trails/">Senderos</a>
+                            </li>
+                        </ul>
+                    </section>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </nav>
+          <div class="m-nav__right">
+            <button class="m-icon-button in-menu-main js-open-search"  aria-label="Abrir búsqueda" data-i18n="Open search" data-i18n-attr="aria-label">
+              <span class="icon-search" aria-hidden="true"></span>
+            </button>
+            <div class="m-toggle-darkmode js-tooltip" data-tippy-content="Toggle light/dark mode" data-i18n="Toggle dark mode" data-i18n-attr="data-tippy-content" tabindex="0">
+              <label for="toggle-darkmode" class="sr-only" data-i18n-text>
+                Cambiar modo claro/oscuro
+              </label>
+              <input id="toggle-darkmode" type="checkbox" class="js-toggle-darkmode">
+              <div>
+                <span class="icon-moon moon" aria-hidden="true"></span>
+                <span class="icon-sunny sun" aria-hidden="true"></span>
+              </div>
+            </div>
+            <details class="m-lang-menu js-lang-menu">
+              <summary class="m-lang-switch" aria-label="Elegir idioma">
+                <span class="icon-globe" aria-hidden="true"></span>
+                <span class="m-lang-switch__text" translate="no" data-lang-current>ES</span>
+              </summary>
+              <ul class="m-lang-menu__list" translate="no">
+                <li><a data-lang-link="en" lang="en" hreflang="en" href="/camp-2026/">English</a></li>
+                <li><a data-lang-link="de" lang="de" hreflang="de" href="/de/camp-2026/">Deutsch</a></li>
+                <li><a data-lang-link="fr" lang="fr" hreflang="fr" href="/fr/camp-2026/">Français</a></li>
+                <li><a data-lang-link="es" lang="es" hreflang="es" href="/es/camp-2026/" aria-current="true">Español</a></li>
+                <li><a data-lang-link="it" lang="it" hreflang="it" href="/it/camp-2026/">Italiano</a></li>
+                <li><a data-lang-link="zh" lang="zh-Hans" hreflang="zh-Hans" href="/zh/camp-2026/">简体中文</a></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</header>
+  <main class="sg-camp">
+  <header class="sg-camp__hero">
+    <h1 class="sg-camp__title">Momentos de acampada, 2026</h1>
+    <p class="sg-camp__byline">
+      <span>Por <strong>Savanna Guides</strong></span>
+      <span>Acampadas de enero a septiembre de 2026</span>
+      <span>Publicado el 22 de diciembre de 2026</span>
+    </p>
+  </header>
+  <div class="sg-camp__body">
+    
+<!--kg-card-begin: html-->
+<div class="sg-camp__grid">
+<div class="sg-camp__label"><h2>Mount Kenya</h2><p>Enero</p></div>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/001.mp4" poster="/assets/stories/camp-2026/media/loop-001.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="El manillar y la sombra del ciclista sobre un camino de grava"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/002.mp4" poster="/assets/stories/camp-2026/media/loop-002.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un campista clavando las piquetas de una tienda sobre la hierba bajo árboles altos"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/003.mp4" poster="/assets/stories/camp-2026/media/loop-003.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un hombre con chaqueta de plumas comiendo en una mesa de pícnic, con una bicicleta detrás"></video></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/004.jpg" width="900" height="1200" loading="lazy" alt="Una bicicleta de montaña cargada apoyada en una mesa de pícnic"></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/005.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/005.jpg" width="900" height="1200" loading="lazy" alt="Un árbol alto y delgado con una copa de hojas colgantes sobre el bosque"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/006.jpg" width="900" height="1200" loading="lazy" alt="Carteles de madera de Naro Moru River Lodge y Met Station Lodge, el punto de partida para subir al Mount Kenya"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/007.jpg" width="900" height="1200" loading="lazy" alt="Un mono sentado en una barrera de la carretera delante de unos bambúes"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/008.jpg" width="900" height="1200" loading="lazy" alt="Una pequeña cabaña con paneles impresos en las paredes"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/009.mp4" poster="/assets/stories/camp-2026/media/loop-009.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="El campamento desde arriba: una tienda, leña y una bicicleta sobre la hierba"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/010.mp4" poster="/assets/stories/camp-2026/media/loop-010.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un ciclista con alforjas cargadas en una pista forestal, visto desde arriba"></video></figure>
+<div class="sg-camp__label"><h2>Mukogodo</h2><p>Enero</p></div>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/011.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/011.jpg" width="900" height="1200" loading="lazy" alt="Una bicicleta cargada sobre su pata de cabra junto a un camino de tierra, con una montaña en el horizonte"></picture></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/012.mp4" poster="/assets/stories/camp-2026/media/loop-012.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Ganado caminando por un camino de tierra"></video></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/013.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/013.jpg" width="900" height="1200" loading="lazy" alt="Una hoguera de noche junto a una tienda"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/014.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/014.jpg" width="900" height="1200" loading="lazy" alt="La pantalla de un móvil que dice: Ahora estás en Borana. Descubre el parque"></picture></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/015.mp4" poster="/assets/stories/camp-2026/media/loop-015.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un ciclista avanzando hacia la cámara por un camino de tierra"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/016.mp4" poster="/assets/stories/camp-2026/media/loop-016.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un ciclista alejándose por una llanura abierta"></video></figure>
+<div class="sg-camp__label"><h2>Laikipia North</h2><p>Marzo</p></div>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/017.jpg" width="900" height="1200" loading="lazy" alt="Un sofá de dos plazas sobre la hierba bajo un árbol"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/018.jpg" width="900" height="1200" loading="lazy" alt="Una vieja puerta de madera con candado en un muro tosco"></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/019.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/019.jpg" width="900" height="1200" loading="lazy" alt="Verjas metálicas abiertas, cada una con la silueta de un animal recortada en acero"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/020.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/020.jpg" width="900" height="1200" loading="lazy" alt="Un elefante vadeando una presa bajo nubes densas"></picture></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/021.mp4" poster="/assets/stories/camp-2026/media/loop-021.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Suelo desnudo y matorral, vistos desde justo encima"></video></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/022.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/022.jpg" width="900" height="1200" loading="lazy" alt="La pantalla de un móvil que dice: Ahora estás en Mugie. Descubre el parque"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/023.jpg" width="900" height="1200" loading="lazy" alt="Dos tiendas y un coche bajo una acacia en una amplia pradera"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/024.jpg" width="900" height="1200" loading="lazy" alt="Tiendas y un coche bajo una acacia junto a una presa"></figure>
+<div class="sg-camp__label"><h2>Gura River</h2><p>Marzo</p></div>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/025.mp4" poster="/assets/stories/camp-2026/media/loop-025.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Una hoguera de noche"></video></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/026.jpg" width="900" height="1200" loading="lazy" alt="Un niño con un palo de pie a la orilla de un río caudaloso"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/027.jpg" width="900" height="1200" loading="lazy" alt="Un niño bajando por un sendero del bosque hacia el río"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/028.mp4" poster="/assets/stories/camp-2026/media/loop-028.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Una pasarela de madera sobre el río"></video></figure>
+<div class="sg-camp__label"><h2>Lake Michaelson</h2><p>Abril</p></div>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/029.mp4" poster="/assets/stories/camp-2026/media/loop-029.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un montón de leña partida"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/030.mp4" poster="/assets/stories/camp-2026/media/loop-030.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Pájaros posados en fila sobre la cumbrera de un tejado"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/031.mp4" poster="/assets/stories/camp-2026/media/loop-031.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un hornillo de camping sobre una bombona de gas en una mesa de madera"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/032.mp4" poster="/assets/stories/camp-2026/media/loop-032.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un reloj deportivo en unas manos con guantes, con una lista que dice Bike, Run, Hike, Walk"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/033.mp4" poster="/assets/stories/camp-2026/media/loop-033.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Una lobelia gigante en flor sobre el páramo, con nubes detrás"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/034.mp4" poster="/assets/stories/camp-2026/media/loop-034.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Unas manos sosteniendo una olla sobre un hornillo de gas"></video></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/035.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/035.jpg" width="900" height="1200" loading="lazy" alt="Una tienda en el fondo del valle, con el lago entre acantilados detrás"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/036.jpg" width="900" height="1200" loading="lazy" alt="Una tienda bajo altos acantilados, con un campista sentado a la entrada"></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/037.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/037.jpg" width="900" height="1200" loading="lazy" alt="Un excursionista con mochila mirando el móvil sobre un lago de montaña, bajo una nube alta"></picture></figure>
+<div class="sg-camp__label"><h2>Sangare</h2><p>Abril</p></div>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/038.jpg" width="900" height="1200" loading="lazy" alt="Un letrero en un poste junto a la carretera, con el retrovisor de un coche en la esquina"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/039.mp4" poster="/assets/stories/camp-2026/media/loop-039.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un lago entre la niebla"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/040.mp4" poster="/assets/stories/camp-2026/media/loop-040.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Una tetera sobre un hornillo envuelto en papel de aluminio"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/041.mp4" poster="/assets/stories/camp-2026/media/loop-041.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Huevos friéndose en una sartén junto a la rueda de un coche"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/042.mp4" poster="/assets/stories/camp-2026/media/loop-042.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un pájaro posado en un bidón sobre un poste"></video></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/043.jpg" width="900" height="1200" loading="lazy" alt="Un coche aparcado en la hierba junto a un lago"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/044.mp4" poster="/assets/stories/camp-2026/media/loop-044.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un hombre con sombrero y jersey de punto de pie bajo un saliente rocoso"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/045.mp4" poster="/assets/stories/camp-2026/media/loop-045.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Unas manos trabajando en la suspensión de un coche bajo el paso de rueda"></video></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/046.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/046.jpg" width="900" height="1200" loading="lazy" alt="Un lago en calma con una colina baja detrás"></picture></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/047.mp4" poster="/assets/stories/camp-2026/media/loop-047.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un rinoceronte caminando por una pista bajo altas acacias"></video></figure>
+<div class="sg-camp__label"><h2>Ruta de Naro Moru</h2><p>may</p></div>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/048.mp4" poster="/assets/stories/camp-2026/media/loop-048.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Damanes roqueros sobre hierba corta"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/049.mp4" poster="/assets/stories/camp-2026/media/loop-049.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Una placa en la pared de un refugio metálico que dice: Mountain Club of Kenya, Top Hut"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/050.mp4" poster="/assets/stories/camp-2026/media/loop-050.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un letrero de madera que dice: Congratulations, you are now at third highest peak, Mt Kenya"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/051.mp4" poster="/assets/stories/camp-2026/media/loop-051.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Una tienda de campaña y una persona tumbada en la hierba, en un valle bajo una cresta"></video></figure>
+<div class="sg-camp__label"><h2>Mayers Estate</h2><p>Julio</p></div>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/052.mp4" poster="/assets/stories/camp-2026/media/loop-052.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un campista sentado en una silla junto al fuego, con un coche detrás"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/053.mp4" poster="/assets/stories/camp-2026/media/loop-053.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un campista clavando una piqueta de la tienda"></video></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/054.jpg" width="900" height="1200" loading="lazy" alt="Una persona sentada sobre el enorme tronco de un árbol caído"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/055.mp4" poster="/assets/stories/camp-2026/media/loop-055.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="El campamento desde arriba: un coche con toldo, una mesa y una manta de pícnic"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/056.mp4" poster="/assets/stories/camp-2026/media/loop-056.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Una hoguera de noche"></video></figure>
+<div class="sg-camp__label"><h2>Travesía de Njabini</h2><p>Julio</p></div>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/057.mp4" poster="/assets/stories/camp-2026/media/loop-057.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un poste indicador de cumbre recortado contra el cielo"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/058.mp4" poster="/assets/stories/camp-2026/media/loop-058.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Copas de árboles en silueta contra el cielo"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/059.mp4" poster="/assets/stories/camp-2026/media/loop-059.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="La silueta de un excursionista con bastones de trekking junto a un poste indicador"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/060.mp4" poster="/assets/stories/camp-2026/media/loop-060.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un mar de nubes bajo la cresta"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/061.mp4" poster="/assets/stories/camp-2026/media/loop-061.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un excursionista con mochila y bastones de trekking caminando entre matas de hierba"></video></figure>
+<div class="sg-camp__label"><h2>Kipipiri</h2><p>Julio</p></div>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/062.jpg" width="900" height="1200" loading="lazy" alt="Una vaca blanca y negra entre los árboles"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/063.jpg" width="900" height="1200" loading="lazy" alt="Un poste metálico de señalización entre los matorrales"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/064.jpg" width="900" height="1200" loading="lazy" alt="Dos ovejas en un camino de hierba"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/065.mp4" poster="/assets/stories/camp-2026/media/loop-065.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Dos excursionistas alejándose por un sendero"></video></figure>
+<div class="sg-camp__label"><h2>Viaje a Kisumu</h2><p>Agosto</p></div>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/066.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/066.jpg" width="900" height="1200" loading="lazy" alt="El letrero de Bakuli Blu Pottery sobre una mesa con cuencos esmaltados"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/067.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/067.jpg" width="900" height="1200" loading="lazy" alt="Una vasija pintada colgada de una viga en un soporte de cuerda"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/068.jpg" width="900" height="1200" loading="lazy" alt="Un letrero redondo en un muro de piedra que dice: Kembu Cottages and Campsite, Pioneers Restaurant"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/069.jpg" width="900" height="1200" loading="lazy" alt="Dos personas leyendo sobre esterillas junto a un coche"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/070.jpg" width="900" height="1200" loading="lazy" alt="Un perro de pie sobre la hierba junto a una manta de cuadros"></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/071.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/071.jpg" width="900" height="1200" loading="lazy" alt="Una placa de madera en una puerta que dice: Toilet"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/072.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/072.jpg" width="900" height="1200" loading="lazy" alt="Ramas desnudas y palmeras contra el cielo"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/073.jpg" width="900" height="1200" loading="lazy" alt="Una tienda de campaña y un coche bajo altas palmeras"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/074.mp4" poster="/assets/stories/camp-2026/media/loop-074.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un estanque entre los árboles, visto desde arriba"></video></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/075.jpg" width="900" height="1200" loading="lazy" alt="Una casa de madera sobre pilotes junto a un estanque, reflejada en el agua"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/076.jpg" width="900" height="1200" loading="lazy" alt="Un coche con las puertas abiertas entre palmeras"></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/077.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/077.jpg" width="900" height="1200" loading="lazy" alt="Una baca cargada de cajas y leña"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/078.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/078.jpg" width="900" height="1200" loading="lazy" alt="Anochecer sobre un lago, con islas en el horizonte"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/079.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/079.jpg" width="900" height="1200" loading="lazy" alt="El lago al anochecer"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/080.jpg" width="900" height="1200" loading="lazy" alt="Un coche y una tienda de campaña en un amplio césped"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/081.mp4" poster="/assets/stories/camp-2026/media/loop-081.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Gente sentada a una mesa bajo un gran árbol al anochecer"></video></figure>
+<div class="sg-camp__label"><h2>Suswa</h2><p>Agosto</p></div>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/082.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/082.jpg" width="900" height="1200" loading="lazy" alt="Los acantilados de un cráter con las primeras luces, y las llanuras al fondo"></picture></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/083.mp4" poster="/assets/stories/camp-2026/media/loop-083.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Una hoguera ardiendo junto a una roca por la noche"></video></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/084.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/084.jpg" width="900" height="1200" loading="lazy" alt="Un coche con la baca cargada junto a una tienda de campaña"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/085.jpg" width="900" height="1200" loading="lazy" alt="Un letrero sobre el cráter que dice: Congratulations! You are now at Mt. Suswa highest peak"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/086.jpg" width="900" height="1200" loading="lazy" alt="Un árbol retorcido en el borde del cráter"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/087.jpg" width="900" height="1200" loading="lazy" alt="Una tenue senda entre los matorrales"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/088.mp4" poster="/assets/stories/camp-2026/media/loop-088.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un perro de pie al sol sobre la hierba seca"></video></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/089.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/089.jpg" width="900" height="1200" loading="lazy" alt="La luz del día entrando por el techo derrumbado de una cueva"></picture></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/090.mp4" poster="/assets/stories/camp-2026/media/loop-090.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Una persona envuelta en una tela de cuadros entrando en una cueva"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/091.mp4" poster="/assets/stories/camp-2026/media/loop-091.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un excursionista con mochila alejándose por un terreno de matorral seco"></video></figure>
+<div class="sg-camp__label"><h2>Aberdares</h2><p>Septiembre</p></div>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/094.jpg" width="900" height="1200" loading="lazy" alt="Cuatro rinocerontes en un prado abierto bajo densas nubes"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/095.jpg" width="900" height="1200" loading="lazy" alt="La puerta de un parque con un rinoceronte de acero, bajo un letrero de Aberdare National Park"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/096.jpg" width="900" height="1200" loading="lazy" alt="Un coche aparcado junto a un poste indicador de madera"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/097.jpg" width="900" height="1200" loading="lazy" alt="Una hilera de torres de roca sobre el páramo"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/098.mp4" poster="/assets/stories/camp-2026/media/loop-098.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un excursionista con poncho de lluvia bajo un pico rocoso"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/099.mp4" poster="/assets/stories/camp-2026/media/loop-099.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Gotas de lluvia sobre el doble techo de una tienda"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/100.mp4" poster="/assets/stories/camp-2026/media/loop-100.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Unas manos encendiendo un hornillo de gas en la entrada de una tienda"></video></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/101.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/101.jpg" width="900" height="1200" loading="lazy" alt="La silueta de un senecio gigante sobre el páramo"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/102.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/102.jpg" width="900" height="1200" loading="lazy" alt="Un letrero de cumbre que dice: Congratulations, Ol Donyo Lesatima Peak, 4001 m ASL"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/103.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/103.jpg" width="900" height="1200" loading="lazy" alt="Una tienda en el páramo junto a un senecio gigante, con un pico lejano en el horizonte"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/104.jpg" width="900" height="1200" loading="lazy" alt="Un coche en una pista forestal bajo árboles que forman un arco"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/105.jpg" width="900" height="1200" loading="lazy" alt="Una puerta de acero con el nombre Shamata Gate"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/106.jpg" width="900" height="1200" loading="lazy" alt="Una cascada alta y estrecha que cae entre la niebla en un desfiladero boscoso"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/107.mp4" poster="/assets/stories/camp-2026/media/loop-107.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Faros encendidos entre la niebla durante un trayecto nocturno"></video></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/108.jpg" width="900" height="1200" loading="lazy" alt="Una tienda de campaña junto a mesas de pícnic y un refugio, envueltos en la bruma"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/109.mp4" poster="/assets/stories/camp-2026/media/loop-109.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Manos cortando comida sobre una tabla junto a una bombona de gas"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/110.mp4" poster="/assets/stories/camp-2026/media/loop-110.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Una tetera humeante sobre un hornillo de gas"></video></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/111.jpg" width="900" height="1200" loading="lazy" alt="Un mojón de piedra con una placa en el páramo"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/112.jpg" width="900" height="1200" loading="lazy" alt="Un poste indicador del parque en el páramo"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/113.jpg" width="900" height="1200" loading="lazy" alt="Una cascada que cae en una poza"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/114.mp4" poster="/assets/stories/camp-2026/media/loop-114.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="Un cartel desgastado que dice: Por favor, procede con precaución"></video></figure>
+</div>
+<!--kg-card-end: html-->
+
+  </div>
+</main>
+
+
+
+      
+<div class="m-search js-search" role="dialog" aria-modal="true" aria-label="Buscar" data-i18n="Search" data-i18n-attr="aria-label">
+  <button class="m-icon-button outlined as-close-search js-close-search" aria-label="Cerrar búsqueda" data-i18n="Close search" data-i18n-attr="aria-label">
+    <span class="icon-close" aria-hidden="true"></span>
+  </button>
+  <div class="m-search__content">
+    <form class="m-search__form">
+      <div class="pos-relative">
+        <span class="icon-search m-search-icon" aria-hidden="true"></span>
+        <label for="search-input" class="sr-only" data-i18n="Type to search">
+          Escribe para buscar
+        </label>
+        <input id="search-input" type="text" class="m-input in-search js-input-search" placeholder="Escribe para buscar" data-i18n="Type to search" data-i18n-attr="placeholder">
+      </div>
+    </form>
+    <div class="js-search-results hide"></div>
+    <p class="m-not-found align-center hide js-no-results" data-i18n="No results for your search, try something different.">
+      No hay resultados para tu búsqueda; prueba con otra cosa.
+    </p>
+  </div>
+</div>
+
+    
+<footer class="m-footer">
+  <div class="m-footer__content">
+    <nav class="m-footer-social">
+      <a href="https://savannaguides.com/rss" aria-label="RSS">
+        <span class="icon-rss" aria-hidden="true"></span>
+      </a>
+    </nav>
+    <p class="m-footer-copyright">
+      <span>Savanna Guides © 2026</span>
+    </p>
+
+  </div>
+</footer>
+    <script defer src="/assets/js/manifest.js?v=ab771239da"></script>
+    <script defer src="/assets/js/vendor.js?v=ab771239da"></script>
+    <script defer src="/assets/js/app.js?v=ab771239da"></script>
+
+      <script type="module" src="/assets/stories/camp-2026/story.js?v=ab771239da"></script>
+
+
+    
+  </body>
+</html>

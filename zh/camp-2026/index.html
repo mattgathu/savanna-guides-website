@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>露营时光，2026</title>
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preload" href="/assets/css/app.css?v=ab771239da" as="style" />
+    <link rel="preload" href="/assets/js/manifest.js?v=ab771239da" as="script" />
+    <link rel="preload" href="/assets/js/vendor.js?v=ab771239da" as="script" />
+    <link rel="preload" href="/assets/js/app.js?v=ab771239da" as="script" />
+
+      <link rel="preload" href="/assets/stories/camp-2026/story.css?v=ab771239da" as="style" />
+
+
+    <style>
+      /* These font-faces are here to make fonts work if the Ghost instance is installed in a subdirectory */
+
+      /* source-sans-pro-regular */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local('SourceSansPro-Regular'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff2?v=ab771239da") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff?v=ab771239da") format('woff');
+      }
+
+      /* source-sans-pro-600 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: local('SourceSansPro-SemiBold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff2?v=ab771239da") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff?v=ab771239da") format('woff');
+      }
+
+      /* source-sans-pro-700 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: local('SourceSansPro-Bold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff2?v=ab771239da") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff?v=ab771239da") format('woff');
+      }
+
+      /* jost-300-light */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-Light.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-300-lightitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-LightItalic.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-400-book */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-Book.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-400-bookitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-BookItalic.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-500-medium */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-Medium.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-500-mediumitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-MediumItalic.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-600-semi */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-Semi.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-600-semiitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-SemiItalic.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-700-bold */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-Bold.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* jost-700-bolditalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-BoldItalic.ttf?v=ab771239da") format('truetype');
+      }
+
+      /* iconmoon */
+      @font-face {
+        font-family: 'icomoon';
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=ab771239da");
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=ab771239da#iefix") format('embedded-opentype'),
+        url("/assets/fonts/icomoon/icomoon.ttf?101fc3?v=ab771239da") format('truetype'),
+        url("/assets/fonts/icomoon/icomoon.woff?101fc3?v=ab771239da") format('woff'),
+        url("/assets/fonts/icomoon/icomoon.svg?101fc3?v=ab771239da#icomoon") format('svg');
+      }
+    </style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/css/app.css?v=ab771239da" media="screen" />
+
+      <link rel="stylesheet" type="text/css" href="/assets/stories/camp-2026/story.css?v=ab771239da" media="screen" />
+
+
+    
+
+    <meta name="description" content="肯尼亚一年露营之旅中的黑白照片与无声循环影像。">
+    <link rel="icon" href="https://savannaguides.com/content/images/size/w256h256/2025/09/app-icon-min-white.png" type="image/png">
+    <link rel="canonical" href="https://savannaguides.com/zh/camp-2026/">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Savanna Guides">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="露营时光，2026">
+    <meta property="og:description" content="肯尼亚一年露营之旅中的黑白照片与无声循环影像。">
+    <meta property="og:url" content="https://savannaguides.com/zh/camp-2026/">
+    <meta property="og:image" content="https://savannaguides.com/content/images/2026/12/camp-2026/cover.jpg">
+    <meta property="article:published_time" content="2026-12-22T07:12:22.000Z">
+    <meta property="article:modified_time" content="2026-12-22T07:19:56.000Z">
+    <meta property="article:tag" content="Campsites">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="露营时光，2026">
+    <meta name="twitter:description" content="肯尼亚一年露营之旅中的黑白照片与无声循环影像。">
+    <meta name="twitter:url" content="https://savannaguides.com/zh/camp-2026/">
+    <meta name="twitter:image" content="https://savannaguides.com/content/images/2026/12/camp-2026/cover.jpg">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Savanna Guides">
+    <meta name="twitter:label2" content="Filed under">
+    <meta name="twitter:data2" content="Campsites">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="800">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Savanna Guides",
+        "url": "https://savannaguides.com/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Savanna Guides",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/09/app-icon-min-white-3.png",
+            "width": 1024,
+            "height": 1024
+        },
+        "url": "https://savannaguides.com/author/sgt/",
+        "sameAs": [
+            "https://savannaguides.com/",
+            "https://www.instagram.com/savannaguides"
+        ]
+    },
+    "headline": "露营时光，2026",
+    "url": "https://savannaguides.com/zh/camp-2026/",
+    "datePublished": "2026-12-22T07:12:22.000Z",
+    "dateModified": "2026-12-22T07:19:56.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://savannaguides.com/content/images/2026/12/camp-2026/cover.jpg",
+        "width": 1200,
+        "height": 800
+    },
+    "keywords": "Campsites",
+    "description": "肯尼亚一年露营之旅中的黑白照片与无声循环影像。",
+    "mainEntityOfPage": "https://savannaguides.com/camp-2026/",
+    "inLanguage": "zh-Hans"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.0">
+    <link rel="alternate" type="application/rss+xml" title="Savanna Guides" href="https://savannaguides.com/rss/">
+    
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/sodo-search.min.js" data-key="8d28d3b35d87a2006f6822161a" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/main.css" data-sodo-search="https://savannaguides.com/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://savannaguides.com/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=ab771239da"></script><style>:root {--ghost-accent-color: #10540d;}</style>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=ab771239da">
+    <style>
+@font-face {
+  font-family: 'Forta';
+  src: url('/assets/fonts/Forta.woff') format('woff');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: normal;
+}
+</style>
+
+<style>
+  h1, h2, h3, h4, h5, h6 { font-family: 'Forta'; }
+</style> 
+
+
+<style>
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.95rem;
+    color: #1d1f1d; /* charcoal */
+  }
+
+  thead {
+    background: #f3f7f0; /* pale savanna green */
+  }
+
+  th, td {
+    padding: 8px 12px;
+    border: 1px solid #d6e2d1; /* desaturated green-gray */
+    text-align: center;
+  }
+
+  th {
+    color: #10540d; /* savanna green */
+    font-weight: 600;
+  }
+
+  tbody tr:hover {
+    background: #f8faf7; /* subtle hover hint */
+  }
+</style>
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-42V9F2RPQ5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-42V9F2RPQ5');
+</script>
+
+    <style>
+      :root {
+        --primary-subtle-color: var(--ghost-accent-color) !important;
+      }
+    </style>
+
+    <script>
+      // @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+      const ghostHost = "https://savannaguides.com"
+      // @license-end
+    </script>
+
+
+
+
+    <script>
+      if (typeof Storage !== 'undefined') {
+        const currentSavedTheme = localStorage.getItem('theme')
+
+        if (currentSavedTheme && currentSavedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark')
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light')
+        }
+      }
+    </script>
+      <link rel="alternate" hreflang="en" href="https://savannaguides.com/camp-2026/" />
+    <link rel="alternate" hreflang="de" href="https://savannaguides.com/de/camp-2026/" />
+    <link rel="alternate" hreflang="fr" href="https://savannaguides.com/fr/camp-2026/" />
+    <link rel="alternate" hreflang="es" href="https://savannaguides.com/es/camp-2026/" />
+    <link rel="alternate" hreflang="it" href="https://savannaguides.com/it/camp-2026/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://savannaguides.com/zh/camp-2026/" />
+    <link rel="alternate" hreflang="x-default" href="https://savannaguides.com/camp-2026/" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="it_IT" />
+  </head>
+  <body class="post-template tag-campsites tag-en">
+    
+
+
+
+  
+<header class="m-header with-picture js-header"  data-animate="fade-down">
+  <div class="m-mobile-topbar">
+    <button class="m-icon-button in-mobile-topbar js-open-menu" aria-label="打开菜单" data-i18n="Open menu" data-i18n-attr="aria-label">
+      <span class="icon-menu" aria-hidden="true"></span>
+    </button>
+      <a href="https://savannaguides.com/zh/" class="m-logo sg-brand in-mobile-topbar">
+        <span class="sg-brand__mark">
+          <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+        </span>
+        <span class="sg-brand__wordmark">Savanna Guides</span>
+      </a>
+    <button class="m-icon-button in-mobile-topbar js-open-search"  aria-label="打开搜索" data-i18n="Open search" data-i18n-attr="aria-label">
+      <span class="icon-search" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <div class="m-menu js-menu">
+    <button class="m-icon-button outlined as-close-menu js-close-menu" aria-label="关闭菜单" data-i18n="Close menu" data-i18n-attr="aria-label">
+      <span class="icon-close"></span>
+    </button>
+    <div class="m-menu__main">
+      <div class="l-wrapper">
+        <div class="m-nav js-main-nav">
+          <nav class="m-nav__left js-main-nav-left" role="navigation" aria-label="主菜单" data-i18n="Main menu" data-i18n-attr="aria-label">
+            <ul>
+                <li class="only-desktop">
+                  <a href="https://savannaguides.com/zh/" class="m-logo sg-brand">
+                    <span class="sg-brand__mark">
+                      <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+                    </span>
+                    <span class="sg-brand__wordmark">Savanna Guides</span>
+                  </a>
+                </li>
+                
+    <li class="nav-home">
+      <a href="https://savannaguides.com/zh/">首页</a>
+    </li>
+    <li class="nav-app">
+      <a href="https://savannaguides.com/zh/app/">应用</a>
+    </li>
+    <li class="nav-about">
+      <a href="https://savannaguides.com/zh/about/">关于</a>
+    </li>
+
+              <li class="submenu-option js-submenu-option">
+                <button class="m-icon-button in-menu-main more js-toggle-submenu" aria-label="打开子菜单" data-i18n="Open submenu" data-i18n-attr="aria-label">
+                  <span class="icon-more" aria-hidden="true"></span>
+                </button>
+                <div class="m-submenu js-submenu">
+                  <div class="l-wrapper in-submenu">
+                    <section class="m-recent-articles" data-i18n-fallback>
+                      <h3 class="m-submenu-title in-recent-articles" data-i18n="Recent articles">近期文章</h3>
+                          <div class="swiper js-recent-slider">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                  <a href="/zh/camp-2026/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/camp-2026/cover.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/camp-2026/cover.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/camp-2026/cover.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/camp-2026/cover.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/camp-2026/cover.jpg 300w,
+      /content/images/size/w600/2026/12/camp-2026/cover.jpg 600w,
+      /content/images/size/w1000/2026/12/camp-2026/cover.jpg 1000w,
+      /content/images/size/w2000/2026/12/camp-2026/cover.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/camp-2026/cover.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="露营时光，2026">
+                                      露营时光，2026
+                                    </h3>
+                                    <span class="m-recent-article__date">18分钟前</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/zh/2026-hiking-season/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/hiking-season-2026/michaelson-stream.jpg 300w,
+      /content/images/size/w600/2026/12/hiking-season-2026/michaelson-stream.jpg 600w,
+      /content/images/size/w1000/2026/12/hiking-season-2026/michaelson-stream.jpg 1000w,
+      /content/images/size/w2000/2026/12/hiking-season-2026/michaelson-stream.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/hiking-season-2026/michaelson-stream.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="2026 徒步季：从 Karura Forest 到 Point Lenana 的 14 次旅程">
+                                      2026 徒步季：从 Karura Forest 到 Point Lenana 的 14 次旅程
+                                    </h3>
+                                    <span class="m-recent-article__date">13小时前</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/zh/kilimambogo-signpost-by-signpost/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/kilimambogo-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/kilimambogo-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/kilimambogo-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/kilimambogo-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/kilimambogo-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Kilimambogo：一块路标接一块路标">
+                                      Kilimambogo：一块路标接一块路标
+                                    </h3>
+                                    <span class="m-recent-article__date">前天</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/zh/likii-north-mount-kenya-day-hike/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/likii-north-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/likii-north-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/likii-north-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/likii-north-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/likii-north-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/likii-north-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/likii-north-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/likii-north-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/likii-north-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Likii North：Mount Kenya 一日行">
+                                      Likii North：Mount Kenya 一日行
+                                    </h3>
+                                    <span class="m-recent-article__date">16天前</span>
+                                  </a>
+                                </div>
+                            </div>
+                          </div>
+                    </section>
+                    <section class="m-tags" data-i18n-fallback>
+                      <h3 class="m-submenu-title" data-i18n="Tags">标签</h3>
+                        <ul>
+                            <li>
+                              <a href="/zh/tag/aberdare/">Aberdare</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/campsites/">露营地</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/hikes/">徒步</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/kiambu/">Kiambu</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/laikipia/">Laikipia</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/mount-kenya/">Mount Kenya</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/ngare-ndare/">Ngare Ndare</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/ol-donyo-sabuk/">Ol Donyo Sabuk</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/trails/">徒步路线</a>
+                            </li>
+                        </ul>
+                    </section>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </nav>
+          <div class="m-nav__right">
+            <button class="m-icon-button in-menu-main js-open-search"  aria-label="打开搜索" data-i18n="Open search" data-i18n-attr="aria-label">
+              <span class="icon-search" aria-hidden="true"></span>
+            </button>
+            <div class="m-toggle-darkmode js-tooltip" data-tippy-content="Toggle light/dark mode" data-i18n="Toggle dark mode" data-i18n-attr="data-tippy-content" tabindex="0">
+              <label for="toggle-darkmode" class="sr-only" data-i18n-text>
+                切换浅色/深色模式
+              </label>
+              <input id="toggle-darkmode" type="checkbox" class="js-toggle-darkmode">
+              <div>
+                <span class="icon-moon moon" aria-hidden="true"></span>
+                <span class="icon-sunny sun" aria-hidden="true"></span>
+              </div>
+            </div>
+            <details class="m-lang-menu js-lang-menu">
+              <summary class="m-lang-switch" aria-label="选择语言">
+                <span class="icon-globe" aria-hidden="true"></span>
+                <span class="m-lang-switch__text" translate="no" data-lang-current>ZH</span>
+              </summary>
+              <ul class="m-lang-menu__list" translate="no">
+                <li><a data-lang-link="en" lang="en" hreflang="en" href="/camp-2026/">English</a></li>
+                <li><a data-lang-link="de" lang="de" hreflang="de" href="/de/camp-2026/">Deutsch</a></li>
+                <li><a data-lang-link="fr" lang="fr" hreflang="fr" href="/fr/camp-2026/">Français</a></li>
+                <li><a data-lang-link="es" lang="es" hreflang="es" href="/es/camp-2026/">Español</a></li>
+                <li><a data-lang-link="it" lang="it" hreflang="it" href="/it/camp-2026/">Italiano</a></li>
+                <li><a data-lang-link="zh" lang="zh-Hans" hreflang="zh-Hans" href="/zh/camp-2026/" aria-current="true">简体中文</a></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</header>
+  <main class="sg-camp">
+  <header class="sg-camp__hero">
+    <h1 class="sg-camp__title">露营时光，2026</h1>
+    <p class="sg-camp__byline">
+      <span>作者：<strong>Savanna Guides</strong></span>
+      <span>2026年一月至九月露营</span>
+      <span>发布于 2026 年十二月 22 日</span>
+    </p>
+  </header>
+  <div class="sg-camp__body">
+    
+<!--kg-card-begin: html-->
+<div class="sg-camp__grid">
+<div class="sg-camp__label"><h2>Mount Kenya</h2><p>一月</p></div>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/001.mp4" poster="/assets/stories/camp-2026/media/loop-001.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="砾石路上的车把与骑行者的影子"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/002.mp4" poster="/assets/stories/camp-2026/media/loop-002.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="高大树木下，一名露营者正在草地上钉帐篷地钉"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/003.mp4" poster="/assets/stories/camp-2026/media/loop-003.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一名身穿羽绒服的男子在野餐桌旁用餐，身后是一辆自行车"></video></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/004.jpg" width="900" height="1200" loading="lazy" alt="一辆满载装备的山地自行车斜靠在野餐桌上"></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/005.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/005.jpg" width="900" height="1200" loading="lazy" alt="一棵高而纤细的树，垂叶树冠高出整片森林"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/006.jpg" width="900" height="1200" loading="lazy" alt="Naro Moru River Lodge 与 Met Station Lodge 的木制指示牌，这里是攀登 Mount Kenya（肯尼亚山）的大本营"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/007.jpg" width="900" height="1200" loading="lazy" alt="一只猴子坐在竹林前的道路护栏上"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/008.jpg" width="900" height="1200" loading="lazy" alt="一间墙上贴着印刷展板的小屋"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/009.mp4" poster="/assets/stories/camp-2026/media/loop-009.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="俯瞰营地：草地上的帐篷、柴火和自行车"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/010.mp4" poster="/assets/stories/camp-2026/media/loop-010.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="俯拍林间道路上一位驮着行囊的骑行者"></video></figure>
+<div class="sg-camp__label"><h2>Mukogodo</h2><p>一月</p></div>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/011.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/011.jpg" width="900" height="1200" loading="lazy" alt="一辆满载的自行车停在土路旁，地平线上耸立着一座山"></picture></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/012.mp4" poster="/assets/stories/camp-2026/media/loop-012.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="沿土路行走的牛群"></video></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/013.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/013.jpg" width="900" height="1200" loading="lazy" alt="夜色中帐篷旁的篝火"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/014.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/014.jpg" width="900" height="1200" loading="lazy" alt="手机屏幕上显示：You are now in Borana. Discover the park"></picture></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/015.mp4" poster="/assets/stories/camp-2026/media/loop-015.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="土路上一位骑行者迎着镜头骑来"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/016.mp4" poster="/assets/stories/camp-2026/media/loop-016.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一位骑行者穿越开阔平原渐行渐远"></video></figure>
+<div class="sg-camp__label"><h2>Laikipia North</h2><p>三月</p></div>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/017.jpg" width="900" height="1200" loading="lazy" alt="树下草地上的一张双人沙发"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/018.jpg" width="900" height="1200" loading="lazy" alt="粗糙墙面上一扇挂着挂锁的旧木门"></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/019.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/019.jpg" width="900" height="1200" loading="lazy" alt="敞开的金属大门，每扇门上都有钢板切割出的动物轮廓"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/020.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/020.jpg" width="900" height="1200" loading="lazy" alt="浓云之下，一头大象在水坝中涉水"></picture></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/021.mp4" poster="/assets/stories/camp-2026/media/loop-021.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="正上方俯瞰的裸露土地与灌丛"></video></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/022.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/022.jpg" width="900" height="1200" loading="lazy" alt="手机屏幕上显示：You are now in Mugie. Discover the park"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/023.jpg" width="900" height="1200" loading="lazy" alt="宽阔草坪上，一棵金合欢树下的两顶帐篷和一辆车"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/024.jpg" width="900" height="1200" loading="lazy" alt="水坝边金合欢树下的帐篷和汽车"></figure>
+<div class="sg-camp__label"><h2>Gura River</h2><p>三月</p></div>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/025.mp4" poster="/assets/stories/camp-2026/media/loop-025.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="夜晚的篝火"></video></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/026.jpg" width="900" height="1200" loading="lazy" alt="一个拿着木棍的孩子站在湍急的河边"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/027.jpg" width="900" height="1200" loading="lazy" alt="一个孩子沿林间小路走向河边"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/028.mp4" poster="/assets/stories/camp-2026/media/loop-028.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="横跨河面的木制人行桥"></video></figure>
+<div class="sg-camp__label"><h2>Lake Michaelson</h2><p>四月</p></div>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/029.mp4" poster="/assets/stories/camp-2026/media/loop-029.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一堆劈好的柴火"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/030.mp4" poster="/assets/stories/camp-2026/media/loop-030.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一排鸟儿栖息在屋脊上"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/031.mp4" poster="/assets/stories/camp-2026/media/loop-031.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="木桌上装在燃气罐上的露营炉"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/032.mp4" poster="/assets/stories/camp-2026/media/loop-032.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="戴手套的双手握着一块运动手表，屏幕列表显示 Bike、Run、Hike、Walk"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/033.mp4" poster="/assets/stories/camp-2026/media/loop-033.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="高沼地上一株盛开的巨型半边莲，背后是云层"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/034.mp4" poster="/assets/stories/camp-2026/media/loop-034.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="双手端着锅置于燃气炉上方"></video></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/035.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/035.jpg" width="900" height="1200" loading="lazy" alt="谷底的一顶帐篷，身后是夹在峭壁间的湖泊"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/036.jpg" width="900" height="1200" loading="lazy" alt="高耸峭壁下的一顶帐篷，一名露营者坐在帐篷门口"></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/037.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/037.jpg" width="900" height="1200" loading="lazy" alt="高山小湖上方，一位背着背包的徒步者在高耸的云团下看手机"></picture></figure>
+<div class="sg-camp__label"><h2>Sangare</h2><p>四月</p></div>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/038.jpg" width="900" height="1200" loading="lazy" alt="路边柱子上的一块指示牌，画面一角露出汽车后视镜"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/039.mp4" poster="/assets/stories/camp-2026/media/loop-039.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="雾中的湖泊"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/040.mp4" poster="/assets/stories/camp-2026/media/loop-040.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="放在锡纸包裹的炉子上的水壶"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/041.mp4" poster="/assets/stories/camp-2026/media/loop-041.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="车轮旁平底锅里正在煎的鸡蛋"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/042.mp4" poster="/assets/stories/camp-2026/media/loop-042.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一只鸟停在柱子上的塑料水桶上"></video></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/043.jpg" width="900" height="1200" loading="lazy" alt="停在湖边草地上的一辆车"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/044.mp4" poster="/assets/stories/camp-2026/media/loop-044.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一名戴帽子、穿针织毛衣的男子站在岩檐下"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/045.mp4" poster="/assets/stories/camp-2026/media/loop-045.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="双手在轮拱下检修汽车悬挂"></video></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/046.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/046.jpg" width="900" height="1200" loading="lazy" alt="平静的湖面，后方是一座低矮的小山"></picture></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/047.mp4" poster="/assets/stories/camp-2026/media/loop-047.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一头犀牛走在高大金合欢树下的小径上"></video></figure>
+<div class="sg-camp__label"><h2>Naro Moru 路线</h2><p>五月</p></div>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/048.mp4" poster="/assets/stories/camp-2026/media/loop-048.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="短草地上的岩蹄兔"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/049.mp4" poster="/assets/stories/camp-2026/media/loop-049.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="铁皮小屋墙上的一块铭牌，上面写着：Mountain Club of Kenya, Top Hut"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/050.mp4" poster="/assets/stories/camp-2026/media/loop-050.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一块木牌，上面写着：恭喜，你已登上 Mt Kenya 第三高峰"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/051.mp4" poster="/assets/stories/camp-2026/media/loop-051.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="山脊下的山谷里，一顶帐篷，一人躺在草地上"></video></figure>
+<div class="sg-camp__label"><h2>Mayers Estate</h2><p>七月</p></div>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/052.mp4" poster="/assets/stories/camp-2026/media/loop-052.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一位露营者坐在篝火旁的椅子上，身后停着一辆车"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/053.mp4" poster="/assets/stories/camp-2026/media/loop-053.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一位露营者正在敲打帐篷地钉"></video></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/054.jpg" width="900" height="1200" loading="lazy" alt="一个人坐在一根巨大的倒伏树干上"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/055.mp4" poster="/assets/stories/camp-2026/media/loop-055.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="俯瞰营地：一辆撑着遮阳篷的车、一张桌子和一块野餐毯"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/056.mp4" poster="/assets/stories/camp-2026/media/loop-056.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="夜晚的篝火"></video></figure>
+<div class="sg-camp__label"><h2>Njabini 穿越</h2><p>七月</p></div>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/057.mp4" poster="/assets/stories/camp-2026/media/loop-057.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="映衬着天空的山顶路标"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/058.mp4" poster="/assets/stories/camp-2026/media/loop-058.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="天空映衬下的树冠剪影"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/059.mp4" poster="/assets/stories/camp-2026/media/loop-059.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="路标旁一位手持登山杖的徒步者的剪影"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/060.mp4" poster="/assets/stories/camp-2026/media/loop-060.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="山脊下的云海"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/061.mp4" poster="/assets/stories/camp-2026/media/loop-061.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一位背着背包、手持登山杖的徒步者穿行在丛生草地中"></video></figure>
+<div class="sg-camp__label"><h2>Kipipiri</h2><p>七月</p></div>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/062.jpg" width="900" height="1200" loading="lazy" alt="林间一头黑白相间的奶牛"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/063.jpg" width="900" height="1200" loading="lazy" alt="灌木丛中的一根金属标桩"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/064.jpg" width="900" height="1200" loading="lazy" alt="草径上的两只绵羊"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/065.mp4" poster="/assets/stories/camp-2026/media/loop-065.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="两位徒步者沿小路渐行渐远"></video></figure>
+<div class="sg-camp__label"><h2>Kisumu 之旅</h2><p>八月</p></div>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/066.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/066.jpg" width="900" height="1200" loading="lazy" alt="Bakuli Blu Pottery 的招牌，下方桌上摆满釉面陶碗"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/067.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/067.jpg" width="900" height="1200" loading="lazy" alt="一只彩绘陶罐挂在横梁上的绳编吊篮里"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/068.jpg" width="900" height="1200" loading="lazy" alt="石墙上的一块圆形招牌，上面写着：Kembu Cottages and Campsite, Pioneers Restaurant"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/069.jpg" width="900" height="1200" loading="lazy" alt="两个人在车旁的垫子上看书"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/070.jpg" width="900" height="1200" loading="lazy" alt="一只狗站在格子毯旁的草地上"></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/071.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/071.jpg" width="900" height="1200" loading="lazy" alt="门上的一块木牌，上面写着：Toilet"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/072.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/072.jpg" width="900" height="1200" loading="lazy" alt="天空映衬下的光秃枝桠与棕榈"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/073.jpg" width="900" height="1200" loading="lazy" alt="高大棕榈树下的一顶帐篷和一辆车"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/074.mp4" poster="/assets/stories/camp-2026/media/loop-074.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="俯瞰林间的一方池塘"></video></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/075.jpg" width="900" height="1200" loading="lazy" alt="池塘边的一座高脚木屋，倒映在水中"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/076.jpg" width="900" height="1200" loading="lazy" alt="棕榈树间一辆敞着车门的车"></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/077.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/077.jpg" width="900" height="1200" loading="lazy" alt="车顶行李架上满载箱子和木柴"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/078.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/078.jpg" width="900" height="1200" loading="lazy" alt="湖上暮色，地平线上点缀着岛屿"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/079.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/079.jpg" width="900" height="1200" loading="lazy" alt="黄昏时的湖面"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/080.jpg" width="900" height="1200" loading="lazy" alt="宽阔草坪上的一辆车和一顶帐篷"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/081.mp4" poster="/assets/stories/camp-2026/media/loop-081.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="黄昏时分，人们围坐在一棵大树下的桌旁"></video></figure>
+<div class="sg-camp__label"><h2>Suswa</h2><p>八月</p></div>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/082.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/082.jpg" width="900" height="1200" loading="lazy" alt="晨曦中的火山口崖壁，远处是平原"></picture></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/083.mp4" poster="/assets/stories/camp-2026/media/loop-083.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="夜里，一堆篝火靠着岩石燃烧"></video></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/084.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/084.jpg" width="900" height="1200" loading="lazy" alt="一辆行李架满载的车停在帐篷旁"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/085.jpg" width="900" height="1200" loading="lazy" alt="火山口上方的一块牌子，上面写着：Congratulations! You are now at Mt. Suswa highest peak"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/086.jpg" width="900" height="1200" loading="lazy" alt="火山口边缘一棵扭曲的树"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/087.jpg" width="900" height="1200" loading="lazy" alt="穿过灌木丛的一条依稀可辨的小径"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/088.mp4" poster="/assets/stories/camp-2026/media/loop-088.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一只狗站在阳光下的枯草上"></video></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/089.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/089.jpg" width="900" height="1200" loading="lazy" alt="天光从坍塌的洞顶照进洞穴"></picture></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/090.mp4" poster="/assets/stories/camp-2026/media/loop-090.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一个裹着格子披布的人走进洞穴"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/091.mp4" poster="/assets/stories/camp-2026/media/loop-091.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一位背着背包的徒步者穿越干燥的灌木地渐行渐远"></video></figure>
+<div class="sg-camp__label"><h2>Aberdares</h2><p>九月</p></div>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/094.jpg" width="900" height="1200" loading="lazy" alt="浓云之下，开阔草地上的四头犀牛"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/095.jpg" width="900" height="1200" loading="lazy" alt="Aberdare National Park 标牌下方，一座装饰着钢制犀牛的公园大门"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/096.jpg" width="900" height="1200" loading="lazy" alt="一辆车停在木制路标旁"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/097.jpg" width="900" height="1200" loading="lazy" alt="高沼地上方一排岩塔"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/098.mp4" poster="/assets/stories/camp-2026/media/loop-098.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一位身穿雨披的徒步者站在岩峰之下"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/099.mp4" poster="/assets/stories/camp-2026/media/loop-099.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="帐篷外帐上的雨滴"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/100.mp4" poster="/assets/stories/camp-2026/media/loop-100.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一双手在帐篷门口点燃燃气炉"></video></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/101.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/101.jpg" width="900" height="1200" loading="lazy" alt="高沼地之上一株巨型千里光的剪影"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/102.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/102.jpg" width="900" height="1200" loading="lazy" alt="一块山顶标牌，上面写着：Congratulations, Ol Donyo Lesatima Peak, 4001 m ASL"></picture></figure>
+<figure class="sg-camp__tile"><picture><source type="image/webp" srcset="/assets/stories/camp-2026/media/103.jpg.webp"><img src="https://savannaguides.com/assets/stories/camp-2026/media/103.jpg" width="900" height="1200" loading="lazy" alt="高沼地上，一顶帐篷立在巨型千里光旁，地平线上可见远处的山峰"></picture></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/104.jpg" width="900" height="1200" loading="lazy" alt="拱形树荫下林间小道上的一辆车"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/105.jpg" width="900" height="1200" loading="lazy" alt="一扇写着 Shamata Gate 的钢制大门"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/106.jpg" width="900" height="1200" loading="lazy" alt="雾中一道细长的瀑布坠入林木茂密的峡谷"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/107.mp4" poster="/assets/stories/camp-2026/media/loop-107.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="夜间行车，车灯穿透浓雾"></video></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/108.jpg" width="900" height="1200" loading="lazy" alt="雾气中，一顶帐篷搭在野餐长椅和避雨棚旁"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/109.mp4" poster="/assets/stories/camp-2026/media/loop-109.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="双手在案板上切着食材，旁边放着一只燃气罐"></video></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/110.mp4" poster="/assets/stories/camp-2026/media/loop-110.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="燃气炉上，水壶正冒着热气"></video></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/111.jpg" width="900" height="1200" loading="lazy" alt="高沼地上一座嵌有铭牌的石堆"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/112.jpg" width="900" height="1200" loading="lazy" alt="高沼地上的一块公园路标"></figure>
+<figure class="sg-camp__tile"><img src="https://savannaguides.com/assets/stories/camp-2026/media/113.jpg" width="900" height="1200" loading="lazy" alt="瀑布飞泻入潭"></figure>
+<figure class="sg-camp__tile"><video src="https://savannaguides.com/assets/stories/camp-2026/media/114.mp4" poster="/assets/stories/camp-2026/media/loop-114.jpg" width="540" height="720" data-loop-video muted loop playsinline preload="none" aria-label="一块饱经风雨的标牌，上面写着：Please proceed carefully（请小心通行）"></video></figure>
+</div>
+<!--kg-card-end: html-->
+
+  </div>
+</main>
+
+
+
+      
+<div class="m-search js-search" role="dialog" aria-modal="true" aria-label="搜索" data-i18n="Search" data-i18n-attr="aria-label">
+  <button class="m-icon-button outlined as-close-search js-close-search" aria-label="关闭搜索" data-i18n="Close search" data-i18n-attr="aria-label">
+    <span class="icon-close" aria-hidden="true"></span>
+  </button>
+  <div class="m-search__content">
+    <form class="m-search__form">
+      <div class="pos-relative">
+        <span class="icon-search m-search-icon" aria-hidden="true"></span>
+        <label for="search-input" class="sr-only" data-i18n="Type to search">
+          输入关键词搜索
+        </label>
+        <input id="search-input" type="text" class="m-input in-search js-input-search" placeholder="输入关键词搜索" data-i18n="Type to search" data-i18n-attr="placeholder">
+      </div>
+    </form>
+    <div class="js-search-results hide"></div>
+    <p class="m-not-found align-center hide js-no-results" data-i18n="No results for your search, try something different.">
+      没有找到相关结果，请换个关键词试试。
+    </p>
+  </div>
+</div>
+
+    
+<footer class="m-footer">
+  <div class="m-footer__content">
+    <nav class="m-footer-social">
+      <a href="https://savannaguides.com/rss" aria-label="RSS">
+        <span class="icon-rss" aria-hidden="true"></span>
+      </a>
+    </nav>
+    <p class="m-footer-copyright">
+      <span>Savanna Guides © 2026</span>
+    </p>
+
+  </div>
+</footer>
+    <script defer src="/assets/js/manifest.js?v=ab771239da"></script>
+    <script defer src="/assets/js/vendor.js?v=ab771239da"></script>
+    <script defer src="/assets/js/app.js?v=ab771239da"></script>
+
+      <script type="module" src="/assets/stories/camp-2026/story.js?v=ab771239da"></script>
+
+
+    
+  </body>
+</html>
