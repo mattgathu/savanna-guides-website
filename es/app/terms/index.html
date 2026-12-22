@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>Términos del servicio de Savanna Guides</title>
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preload" href="/assets/css/app.css?v=68fcdce126" as="style" />
+    <link rel="preload" href="/assets/js/manifest.js?v=68fcdce126" as="script" />
+    <link rel="preload" href="/assets/js/vendor.js?v=68fcdce126" as="script" />
+    <link rel="preload" href="/assets/js/app.js?v=68fcdce126" as="script" />
+
+      <link rel="preload" href="/assets/css/post.css?v=68fcdce126" as="style" />
+  <link rel="preload" href="/assets/js/page.js?v=68fcdce126" as="script" />
+
+
+    <style>
+      /* These font-faces are here to make fonts work if the Ghost instance is installed in a subdirectory */
+
+      /* source-sans-pro-regular */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local('SourceSansPro-Regular'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff2?v=68fcdce126") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff?v=68fcdce126") format('woff');
+      }
+
+      /* source-sans-pro-600 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: local('SourceSansPro-SemiBold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff2?v=68fcdce126") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff?v=68fcdce126") format('woff');
+      }
+
+      /* source-sans-pro-700 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: local('SourceSansPro-Bold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff2?v=68fcdce126") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff?v=68fcdce126") format('woff');
+      }
+
+      /* jost-300-light */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-Light.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-300-lightitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-LightItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-400-book */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-Book.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-400-bookitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-BookItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-500-medium */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-Medium.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-500-mediumitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-MediumItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-600-semi */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-Semi.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-600-semiitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-SemiItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-700-bold */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-Bold.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-700-bolditalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-BoldItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* iconmoon */
+      @font-face {
+        font-family: 'icomoon';
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=68fcdce126");
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=68fcdce126#iefix") format('embedded-opentype'),
+        url("/assets/fonts/icomoon/icomoon.ttf?101fc3?v=68fcdce126") format('truetype'),
+        url("/assets/fonts/icomoon/icomoon.woff?101fc3?v=68fcdce126") format('woff'),
+        url("/assets/fonts/icomoon/icomoon.svg?101fc3?v=68fcdce126#icomoon") format('svg');
+      }
+    </style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/css/app.css?v=68fcdce126" media="screen" />
+
+      <link rel="stylesheet" type="text/css" href="/assets/css/post.css?v=68fcdce126" media="screen" />
+
+
+    
+
+    <meta name="description" content="Los términos que se aplican cuando usas la app de Savanna Guides.">
+    <link rel="icon" href="https://savannaguides.com/content/images/size/w256h256/2025/09/app-icon-min-white.png" type="image/png">
+    <link rel="canonical" href="https://savannaguides.com/es/app/terms/">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Savanna Guides">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Términos del servicio de Savanna Guides">
+    <meta property="og:description" content="Los términos que se aplican cuando usas la app de Savanna Guides.">
+    <meta property="og:url" content="https://savannaguides.com/es/app/terms/">
+    <meta property="og:image" content="https://savannaguides.com/content/images/2025/09/DSC04560.JPG">
+    <meta property="article:modified_time" content="2026-12-22T08:43:16.000Z">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Términos del servicio de Savanna Guides">
+    <meta name="twitter:description" content="Los términos que se aplican cuando usas la app de Savanna Guides.">
+    <meta name="twitter:url" content="https://savannaguides.com/es/app/terms/">
+    <meta name="twitter:image" content="https://savannaguides.com/content/images/2025/09/DSC04560.JPG">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Savanna Guides">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Savanna Guides",
+        "url": "https://savannaguides.com/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Savanna Guides",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/09/app-icon-min-white-3.png",
+            "width": 1024,
+            "height": 1024
+        },
+        "sameAs": [
+            "https://savannaguides.com/",
+            "https://www.instagram.com/savannaguides"
+        ]
+    },
+    "headline": "Términos del servicio de Savanna Guides",
+    "url": "https://savannaguides.com/es/app/terms/",
+    "dateModified": "2026-12-22T08:43:16.000Z",
+    "description": "Fecha de entrada en vigor: 27 de enero de 2025 Te damos la bienvenida a Savanna Guides (la «App»), gestionada por Stuck In Low Range («nosotros», «nos» o «nuestro»). Al acceder a la App o utilizarla, aceptas quedar vinculado por estos Términos del servicio (los «Términos»). Si no estás de acuerdo con estos Términos, no uses la App. 1. Uso de la App 1.1. La App se ofrece con fines informativos para ayudar a los usuarios a descubrir parques, atracciones, alojamientos y actividades. 1.2. Debes tener al menos 18 años o contar con el consentimiento de tu padre, madre o tut",
+    "mainEntityOfPage": "https://savannaguides.com/app/terms/",
+    "inLanguage": "es"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.0">
+    <link rel="alternate" type="application/rss+xml" title="Savanna Guides" href="https://savannaguides.com/rss/">
+    
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/sodo-search.min.js" data-key="8d28d3b35d87a2006f6822161a" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/main.css" data-sodo-search="https://savannaguides.com/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://savannaguides.com/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=68fcdce126"></script><style>:root {--ghost-accent-color: #10540d;}</style>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=68fcdce126">
+    <style>
+@font-face {
+  font-family: 'Forta';
+  src: url('/assets/fonts/Forta.woff') format('woff');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: normal;
+}
+</style>
+
+<style>
+  h1, h2, h3, h4, h5, h6 { font-family: 'Forta'; }
+</style> 
+
+
+<style>
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.95rem;
+    color: #1d1f1d; /* charcoal */
+  }
+
+  thead {
+    background: #f3f7f0; /* pale savanna green */
+  }
+
+  th, td {
+    padding: 8px 12px;
+    border: 1px solid #d6e2d1; /* desaturated green-gray */
+    text-align: center;
+  }
+
+  th {
+    color: #10540d; /* savanna green */
+    font-weight: 600;
+  }
+
+  tbody tr:hover {
+    background: #f8faf7; /* subtle hover hint */
+  }
+</style>
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-42V9F2RPQ5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-42V9F2RPQ5');
+</script>
+
+    <style>
+      :root {
+        --primary-subtle-color: var(--ghost-accent-color) !important;
+      }
+    </style>
+
+    <script>
+      // @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+      const ghostHost = "https://savannaguides.com"
+      // @license-end
+    </script>
+
+
+
+
+    <script>
+      if (typeof Storage !== 'undefined') {
+        const currentSavedTheme = localStorage.getItem('theme')
+
+        if (currentSavedTheme && currentSavedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark')
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light')
+        }
+      }
+    </script>
+      <link rel="alternate" hreflang="en" href="https://savannaguides.com/app/terms/" />
+    <link rel="alternate" hreflang="de" href="https://savannaguides.com/de/app/terms/" />
+    <link rel="alternate" hreflang="fr" href="https://savannaguides.com/fr/app/terms/" />
+    <link rel="alternate" hreflang="es" href="https://savannaguides.com/es/app/terms/" />
+    <link rel="alternate" hreflang="it" href="https://savannaguides.com/it/app/terms/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://savannaguides.com/zh/app/terms/" />
+    <link rel="alternate" hreflang="x-default" href="https://savannaguides.com/app/terms/" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+  </head>
+  <body class="page-template page-terms">
+    
+
+
+
+  
+<header class="m-header  js-header"  data-animate="fade-down">
+  <div class="m-mobile-topbar">
+    <button class="m-icon-button in-mobile-topbar js-open-menu" aria-label="Abrir menú" data-i18n="Open menu" data-i18n-attr="aria-label">
+      <span class="icon-menu" aria-hidden="true"></span>
+    </button>
+      <a href="https://savannaguides.com/es/" class="m-logo sg-brand in-mobile-topbar">
+        <span class="sg-brand__mark">
+          <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+        </span>
+        <span class="sg-brand__wordmark">Savanna Guides</span>
+      </a>
+    <button class="m-icon-button in-mobile-topbar js-open-search"  aria-label="Abrir búsqueda" data-i18n="Open search" data-i18n-attr="aria-label">
+      <span class="icon-search" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <div class="m-menu js-menu">
+    <button class="m-icon-button outlined as-close-menu js-close-menu" aria-label="Cerrar menú" data-i18n="Close menu" data-i18n-attr="aria-label">
+      <span class="icon-close"></span>
+    </button>
+    <div class="m-menu__main">
+      <div class="l-wrapper">
+        <div class="m-nav js-main-nav">
+          <nav class="m-nav__left js-main-nav-left" role="navigation" aria-label="Menú principal" data-i18n="Main menu" data-i18n-attr="aria-label">
+            <ul>
+                <li class="only-desktop">
+                  <a href="https://savannaguides.com/es/" class="m-logo sg-brand">
+                    <span class="sg-brand__mark">
+                      <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+                    </span>
+                    <span class="sg-brand__wordmark">Savanna Guides</span>
+                  </a>
+                </li>
+                
+    <li class="nav-home">
+      <a href="https://savannaguides.com/es/">Inicio</a>
+    </li>
+    <li class="nav-app">
+      <a href="https://savannaguides.com/es/app/">App</a>
+    </li>
+    <li class="nav-about">
+      <a href="https://savannaguides.com/es/about/">Acerca de</a>
+    </li>
+
+              <li class="submenu-option js-submenu-option">
+                <button class="m-icon-button in-menu-main more js-toggle-submenu" aria-label="Abrir submenú" data-i18n="Open submenu" data-i18n-attr="aria-label">
+                  <span class="icon-more" aria-hidden="true"></span>
+                </button>
+                <div class="m-submenu js-submenu">
+                  <div class="l-wrapper in-submenu">
+                    <section class="m-recent-articles" data-i18n-fallback>
+                      <h3 class="m-submenu-title in-recent-articles" data-i18n="Recent articles">Artículos recientes</h3>
+                          <div class="swiper js-recent-slider">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                  <a href="/es/camp-2026/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/camp-2026/cover.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/camp-2026/cover.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/camp-2026/cover.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/camp-2026/cover.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/camp-2026/cover.jpg 300w,
+      /content/images/size/w600/2026/12/camp-2026/cover.jpg 600w,
+      /content/images/size/w1000/2026/12/camp-2026/cover.jpg 1000w,
+      /content/images/size/w2000/2026/12/camp-2026/cover.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/camp-2026/cover.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Momentos de acampada, 2026">
+                                      Momentos de acampada, 2026
+                                    </h3>
+                                    <span class="m-recent-article__date">hace 3 horas</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/es/2026-hiking-season/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/hiking-season-2026/michaelson-stream.jpg 300w,
+      /content/images/size/w600/2026/12/hiking-season-2026/michaelson-stream.jpg 600w,
+      /content/images/size/w1000/2026/12/hiking-season-2026/michaelson-stream.jpg 1000w,
+      /content/images/size/w2000/2026/12/hiking-season-2026/michaelson-stream.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/hiking-season-2026/michaelson-stream.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="La temporada de senderismo de 2026: 14 salidas, de Karura Forest a Point Lenana">
+                                      La temporada de senderismo de 2026: 14 salidas, de Karura Forest a Point Lenana
+                                    </h3>
+                                    <span class="m-recent-article__date">hace 15 horas</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/es/kilimambogo-signpost-by-signpost/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/kilimambogo-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/kilimambogo-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/kilimambogo-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/kilimambogo-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/kilimambogo-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Kilimambogo, poste a poste">
+                                      Kilimambogo, poste a poste
+                                    </h3>
+                                    <span class="m-recent-article__date">anteayer</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/es/likii-north-mount-kenya-day-hike/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/likii-north-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/likii-north-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/likii-north-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/likii-north-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/likii-north-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/likii-north-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/likii-north-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/likii-north-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/likii-north-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Likii North: el Mount Kenya en un día">
+                                      Likii North: el Mount Kenya en un día
+                                    </h3>
+                                    <span class="m-recent-article__date">hace 16 días</span>
+                                  </a>
+                                </div>
+                            </div>
+                          </div>
+                    </section>
+                    <section class="m-tags" data-i18n-fallback>
+                      <h3 class="m-submenu-title" data-i18n="Tags">Etiquetas</h3>
+                        <ul>
+                            <li>
+                              <a href="/es/tag/aberdare/">Aberdare</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/campsites/">Campings</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/hikes/">Caminatas</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/kiambu/">Kiambu</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/laikipia/">Laikipia</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/mount-kenya/">Mount Kenya</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/ngare-ndare/">Ngare Ndare</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/ol-donyo-sabuk/">Ol Donyo Sabuk</a>
+                            </li>
+                            <li>
+                              <a href="/es/tag/trails/">Senderos</a>
+                            </li>
+                        </ul>
+                    </section>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </nav>
+          <div class="m-nav__right">
+            <button class="m-icon-button in-menu-main js-open-search"  aria-label="Abrir búsqueda" data-i18n="Open search" data-i18n-attr="aria-label">
+              <span class="icon-search" aria-hidden="true"></span>
+            </button>
+            <div class="m-toggle-darkmode js-tooltip" data-tippy-content="Toggle light/dark mode" data-i18n="Toggle dark mode" data-i18n-attr="data-tippy-content" tabindex="0">
+              <label for="toggle-darkmode" class="sr-only" data-i18n-text>
+                Cambiar modo claro/oscuro
+              </label>
+              <input id="toggle-darkmode" type="checkbox" class="js-toggle-darkmode">
+              <div>
+                <span class="icon-moon moon" aria-hidden="true"></span>
+                <span class="icon-sunny sun" aria-hidden="true"></span>
+              </div>
+            </div>
+            <details class="m-lang-menu js-lang-menu">
+              <summary class="m-lang-switch" aria-label="Elegir idioma">
+                <span class="icon-globe" aria-hidden="true"></span>
+                <span class="m-lang-switch__text" translate="no" data-lang-current>ES</span>
+              </summary>
+              <ul class="m-lang-menu__list" translate="no">
+                <li><a data-lang-link="en" lang="en" hreflang="en" href="/app/terms/">English</a></li>
+                <li><a data-lang-link="de" lang="de" hreflang="de" href="/de/app/terms/">Deutsch</a></li>
+                <li><a data-lang-link="fr" lang="fr" hreflang="fr" href="/fr/app/terms/">Français</a></li>
+                <li><a data-lang-link="es" lang="es" hreflang="es" href="/es/app/terms/" aria-current="true">Español</a></li>
+                <li><a data-lang-link="it" lang="it" hreflang="it" href="/it/app/terms/">Italiano</a></li>
+                <li><a data-lang-link="zh" lang="zh-Hans" hreflang="zh-Hans" href="/zh/app/terms/">简体中文</a></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</header>
+
+<main class="main-wrap">
+    
+  <section class="m-hero no-picture " data-animate="fade">
+    <div class="m-hero__content" data-animate="fade-down">
+      <h1 class="m-hero-title bigger">Términos del servicio de Savanna Guides</h1>
+    </div>
+    </section>
+    <article>
+      <div class="l-content">
+        <div class="l-wrapper in-post" data-animate="fade-up">
+          <div class="l-post-content">
+            <div class="pos-relative js-post-content">
+              <p><strong>Fecha de entrada en vigor:</strong> 27 de enero de 2025</p><p>Te damos la bienvenida a Savanna Guides (la «App»), gestionada por <strong>Stuck In Low Range</strong> («nosotros», «nos» o «nuestro»). Al acceder a la App o utilizarla, aceptas quedar vinculado por estos Términos del servicio (los «Términos»). Si no estás de acuerdo con estos Términos, no uses la App.</p><hr><h2 id="1-use-of-the-app">1. Uso de la App</h2><p>1.1. La App se ofrece con fines informativos para ayudar a los usuarios a descubrir parques, atracciones, alojamientos y actividades.<br>1.2. Debes tener al menos 18 años o contar con el consentimiento de tu padre, madre o tutor para usar la App.<br>1.3. Te comprometes a no utilizar la App con fines ilícitos ni infringiendo las leyes o normativas aplicables.</p><hr><h2 id="2-user-accounts">2. Cuentas de usuario</h2><p>2.1. Algunas funciones de la App pueden requerir que crees una cuenta. Eres responsable de mantener la confidencialidad de tus credenciales de acceso.<br>2.2. Te comprometes a proporcionar información exacta, completa y actualizada al crear una cuenta.</p><hr><h2 id="3-intellectual-property">3. Propiedad intelectual</h2><p>3.1. Todo el contenido de la App, incluidos textos, imágenes, gráficos y logotipos, es de nuestra propiedad o se nos ha concedido bajo licencia, y está protegido por las leyes de propiedad intelectual.<br>3.2. No puedes reproducir, distribuir ni crear obras derivadas a partir del contenido sin nuestro permiso previo por escrito.</p><hr><h2 id="4-third-party-links">4. Enlaces de terceros</h2><p>4.1. La App puede contener enlaces a sitios web o servicios de terceros. No controlamos, respaldamos ni asumimos responsabilidad alguna por el contenido o las prácticas de terceros.<br>4.2. Tus interacciones con sitios web o servicios de terceros se rigen por sus propios términos y políticas.</p><hr><h2 id="5-limitation-of-liability">5. Limitación de responsabilidad</h2><p>5.1. La App se ofrece «tal cual» y «según disponibilidad», sin garantías de ningún tipo, ni expresas ni implícitas.<br>5.2. No somos responsables de ningún daño directo, indirecto, incidental o consecuente derivado de tu uso de la App.<br>5.3. Aunque nos esforzamos por garantizar la exactitud de la información de la App, no garantizamos que esté libre de errores ni que sea completa.</p><hr><h2 id="6-privacy">6. Privacidad</h2><p>6.1. Tu uso de la App también se rige por nuestra <a href="https://savannaguides.com/es/app/privacy/">Política de privacidad</a>.<br>6.2. Al usar la App, aceptas la recopilación y el uso de tus datos tal como se describe en la Política de privacidad.</p><hr><h2 id="7-termination">7. Rescisión</h2><p>7.1. Nos reservamos el derecho de suspender o cancelar tu acceso a la App en cualquier momento, por cualquier motivo y sin previo aviso.<br>7.2. Tras la rescisión, estos Términos seguirán vigentes en la medida necesaria para hacer valer los derechos u obligaciones adquiridos antes de la rescisión.</p><hr><h2 id="8-changes-to-terms">8. Cambios en los Términos</h2><p>8.1. Podemos actualizar estos Términos periódicamente. Cualquier cambio se publicará en la App y entrará en vigor de inmediato tras su publicación.<br>8.2. Si sigues usando la App después de que se publiquen los cambios, se entenderá que aceptas los Términos revisados.</p><hr><h2 id="9-governing-law">9. Legislación aplicable</h2><p>9.1. Estos Términos se rigen e interpretan de conformidad con las leyes de Kenia.<br>9.2. Cualquier disputa derivada de estos Términos quedará sometida a la jurisdicción exclusiva de los tribunales de Kenia.</p><hr><h2 id="10-contact-information">10. Información de contacto</h2><p>Si tienes alguna pregunta o duda sobre estos Términos, escríbenos a:<br><a href="mailto:hello@savannaguides.com">hello@savannaguides.com</a></p><hr><p><strong>Al usar la app de Savanna Guides, reconoces que has leído y comprendido estos Términos del servicio y que los aceptas.</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+</main>
+
+
+
+      
+<div class="m-search js-search" role="dialog" aria-modal="true" aria-label="Buscar" data-i18n="Search" data-i18n-attr="aria-label">
+  <button class="m-icon-button outlined as-close-search js-close-search" aria-label="Cerrar búsqueda" data-i18n="Close search" data-i18n-attr="aria-label">
+    <span class="icon-close" aria-hidden="true"></span>
+  </button>
+  <div class="m-search__content">
+    <form class="m-search__form">
+      <div class="pos-relative">
+        <span class="icon-search m-search-icon" aria-hidden="true"></span>
+        <label for="search-input" class="sr-only" data-i18n="Type to search">
+          Escribe para buscar
+        </label>
+        <input id="search-input" type="text" class="m-input in-search js-input-search" placeholder="Escribe para buscar" data-i18n="Type to search" data-i18n-attr="placeholder">
+      </div>
+    </form>
+    <div class="js-search-results hide"></div>
+    <p class="m-not-found align-center hide js-no-results" data-i18n="No results for your search, try something different.">
+      No hay resultados para tu búsqueda; prueba con otra cosa.
+    </p>
+  </div>
+</div>
+
+    
+<footer class="m-footer">
+  <div class="m-footer__content">
+    <nav class="m-footer-social">
+      <a href="https://savannaguides.com/rss" aria-label="RSS">
+        <span class="icon-rss" aria-hidden="true"></span>
+      </a>
+    </nav>
+    <p class="m-footer-copyright">
+      <span>Savanna Guides © 2026</span>
+    </p>
+
+  </div>
+</footer>
+    <script defer src="/assets/js/manifest.js?v=68fcdce126"></script>
+    <script defer src="/assets/js/vendor.js?v=68fcdce126"></script>
+    <script defer src="/assets/js/app.js?v=68fcdce126"></script>
+
+      <script defer src="/assets/js/page.js?v=68fcdce126"></script>
+
+
+    
+  </body>
+</html>

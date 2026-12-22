@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>Savanna Guides 隐私政策</title>
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preload" href="/assets/css/app.css?v=68fcdce126" as="style" />
+    <link rel="preload" href="/assets/js/manifest.js?v=68fcdce126" as="script" />
+    <link rel="preload" href="/assets/js/vendor.js?v=68fcdce126" as="script" />
+    <link rel="preload" href="/assets/js/app.js?v=68fcdce126" as="script" />
+
+      <link rel="preload" href="/assets/css/post.css?v=68fcdce126" as="style" />
+  <link rel="preload" href="/assets/js/page.js?v=68fcdce126" as="script" />
+
+
+    <style>
+      /* These font-faces are here to make fonts work if the Ghost instance is installed in a subdirectory */
+
+      /* source-sans-pro-regular */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local('SourceSansPro-Regular'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff2?v=68fcdce126") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff?v=68fcdce126") format('woff');
+      }
+
+      /* source-sans-pro-600 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: local('SourceSansPro-SemiBold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff2?v=68fcdce126") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff?v=68fcdce126") format('woff');
+      }
+
+      /* source-sans-pro-700 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: local('SourceSansPro-Bold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff2?v=68fcdce126") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff?v=68fcdce126") format('woff');
+      }
+
+      /* jost-300-light */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-Light.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-300-lightitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-LightItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-400-book */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-Book.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-400-bookitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-BookItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-500-medium */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-Medium.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-500-mediumitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-MediumItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-600-semi */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-Semi.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-600-semiitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-SemiItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-700-bold */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-Bold.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-700-bolditalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-BoldItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* iconmoon */
+      @font-face {
+        font-family: 'icomoon';
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=68fcdce126");
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=68fcdce126#iefix") format('embedded-opentype'),
+        url("/assets/fonts/icomoon/icomoon.ttf?101fc3?v=68fcdce126") format('truetype'),
+        url("/assets/fonts/icomoon/icomoon.woff?101fc3?v=68fcdce126") format('woff'),
+        url("/assets/fonts/icomoon/icomoon.svg?101fc3?v=68fcdce126#icomoon") format('svg');
+      }
+    </style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/css/app.css?v=68fcdce126" media="screen" />
+
+      <link rel="stylesheet" type="text/css" href="/assets/css/post.css?v=68fcdce126" media="screen" />
+
+
+    
+
+    <meta name="description" content="了解 Savanna Guides 应用如何收集、使用、共享和保护你的信息，以及你如何行使数据保护权利。">
+    <link rel="icon" href="https://savannaguides.com/content/images/size/w256h256/2025/09/app-icon-min-white.png" type="image/png">
+    <link rel="canonical" href="https://savannaguides.com/zh/app/privacy/">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Savanna Guides">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Savanna Guides 隐私政策">
+    <meta property="og:description" content="了解 Savanna Guides 应用如何收集、使用、共享和保护你的信息，以及你如何行使数据保护权利。">
+    <meta property="og:url" content="https://savannaguides.com/zh/app/privacy/">
+    <meta property="og:image" content="https://savannaguides.com/content/images/2025/09/DSC04560.JPG">
+    <meta property="article:modified_time" content="2026-12-22T08:43:16.000Z">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Savanna Guides 隐私政策">
+    <meta name="twitter:description" content="了解 Savanna Guides 应用如何收集、使用、共享和保护你的信息，以及你如何行使数据保护权利。">
+    <meta name="twitter:url" content="https://savannaguides.com/zh/app/privacy/">
+    <meta name="twitter:image" content="https://savannaguides.com/content/images/2025/09/DSC04560.JPG">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Savanna Guides">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Savanna Guides",
+        "url": "https://savannaguides.com/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Savanna Guides",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/09/app-icon-min-white-3.png",
+            "width": 1024,
+            "height": 1024
+        },
+        "sameAs": [
+            "https://savannaguides.com/",
+            "https://www.instagram.com/savannaguides"
+        ]
+    },
+    "headline": "Savanna Guides 隐私政策",
+    "url": "https://savannaguides.com/zh/app/privacy/",
+    "dateModified": "2026-12-22T08:43:16.000Z",
+    "description": "生效日期：Sep 17th 2024 Savanna Guides 始终致力于保护你的隐私。本隐私政策说明了在你使用我们的移动应用程序（“应用”）时，我们如何收集、使用、披露和保护你的信息。使用 Savanna Guides 应用，即表示你同意我们依照本政策收集和使用信息。如果你不同意本隐私政策中列出的条款，请不要使用本应用。1. 我们收集的信息 我们收集两类信",
+    "mainEntityOfPage": "https://savannaguides.com/app/privacy/",
+    "inLanguage": "zh-Hans"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.0">
+    <link rel="alternate" type="application/rss+xml" title="Savanna Guides" href="https://savannaguides.com/rss/">
+    
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/sodo-search.min.js" data-key="8d28d3b35d87a2006f6822161a" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/main.css" data-sodo-search="https://savannaguides.com/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://savannaguides.com/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=68fcdce126"></script><style>:root {--ghost-accent-color: #10540d;}</style>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=68fcdce126">
+    <style>
+@font-face {
+  font-family: 'Forta';
+  src: url('/assets/fonts/Forta.woff') format('woff');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: normal;
+}
+</style>
+
+<style>
+  h1, h2, h3, h4, h5, h6 { font-family: 'Forta'; }
+</style> 
+
+
+<style>
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.95rem;
+    color: #1d1f1d; /* charcoal */
+  }
+
+  thead {
+    background: #f3f7f0; /* pale savanna green */
+  }
+
+  th, td {
+    padding: 8px 12px;
+    border: 1px solid #d6e2d1; /* desaturated green-gray */
+    text-align: center;
+  }
+
+  th {
+    color: #10540d; /* savanna green */
+    font-weight: 600;
+  }
+
+  tbody tr:hover {
+    background: #f8faf7; /* subtle hover hint */
+  }
+</style>
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-42V9F2RPQ5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-42V9F2RPQ5');
+</script>
+
+    <style>
+      :root {
+        --primary-subtle-color: var(--ghost-accent-color) !important;
+      }
+    </style>
+
+    <script>
+      // @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+      const ghostHost = "https://savannaguides.com"
+      // @license-end
+    </script>
+
+
+
+
+    <script>
+      if (typeof Storage !== 'undefined') {
+        const currentSavedTheme = localStorage.getItem('theme')
+
+        if (currentSavedTheme && currentSavedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark')
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light')
+        }
+      }
+    </script>
+      <link rel="alternate" hreflang="en" href="https://savannaguides.com/app/privacy/" />
+    <link rel="alternate" hreflang="de" href="https://savannaguides.com/de/app/privacy/" />
+    <link rel="alternate" hreflang="fr" href="https://savannaguides.com/fr/app/privacy/" />
+    <link rel="alternate" hreflang="es" href="https://savannaguides.com/es/app/privacy/" />
+    <link rel="alternate" hreflang="it" href="https://savannaguides.com/it/app/privacy/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://savannaguides.com/zh/app/privacy/" />
+    <link rel="alternate" hreflang="x-default" href="https://savannaguides.com/app/privacy/" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="it_IT" />
+  </head>
+  <body class="page-template page-privacy">
+    
+
+
+
+  
+<header class="m-header  js-header"  data-animate="fade-down">
+  <div class="m-mobile-topbar">
+    <button class="m-icon-button in-mobile-topbar js-open-menu" aria-label="打开菜单" data-i18n="Open menu" data-i18n-attr="aria-label">
+      <span class="icon-menu" aria-hidden="true"></span>
+    </button>
+      <a href="https://savannaguides.com/zh/" class="m-logo sg-brand in-mobile-topbar">
+        <span class="sg-brand__mark">
+          <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+        </span>
+        <span class="sg-brand__wordmark">Savanna Guides</span>
+      </a>
+    <button class="m-icon-button in-mobile-topbar js-open-search"  aria-label="打开搜索" data-i18n="Open search" data-i18n-attr="aria-label">
+      <span class="icon-search" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <div class="m-menu js-menu">
+    <button class="m-icon-button outlined as-close-menu js-close-menu" aria-label="关闭菜单" data-i18n="Close menu" data-i18n-attr="aria-label">
+      <span class="icon-close"></span>
+    </button>
+    <div class="m-menu__main">
+      <div class="l-wrapper">
+        <div class="m-nav js-main-nav">
+          <nav class="m-nav__left js-main-nav-left" role="navigation" aria-label="主菜单" data-i18n="Main menu" data-i18n-attr="aria-label">
+            <ul>
+                <li class="only-desktop">
+                  <a href="https://savannaguides.com/zh/" class="m-logo sg-brand">
+                    <span class="sg-brand__mark">
+                      <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+                    </span>
+                    <span class="sg-brand__wordmark">Savanna Guides</span>
+                  </a>
+                </li>
+                
+    <li class="nav-home">
+      <a href="https://savannaguides.com/zh/">首页</a>
+    </li>
+    <li class="nav-app">
+      <a href="https://savannaguides.com/zh/app/">应用</a>
+    </li>
+    <li class="nav-about">
+      <a href="https://savannaguides.com/zh/about/">关于</a>
+    </li>
+
+              <li class="submenu-option js-submenu-option">
+                <button class="m-icon-button in-menu-main more js-toggle-submenu" aria-label="打开子菜单" data-i18n="Open submenu" data-i18n-attr="aria-label">
+                  <span class="icon-more" aria-hidden="true"></span>
+                </button>
+                <div class="m-submenu js-submenu">
+                  <div class="l-wrapper in-submenu">
+                    <section class="m-recent-articles" data-i18n-fallback>
+                      <h3 class="m-submenu-title in-recent-articles" data-i18n="Recent articles">近期文章</h3>
+                          <div class="swiper js-recent-slider">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                  <a href="/zh/camp-2026/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/camp-2026/cover.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/camp-2026/cover.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/camp-2026/cover.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/camp-2026/cover.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/camp-2026/cover.jpg 300w,
+      /content/images/size/w600/2026/12/camp-2026/cover.jpg 600w,
+      /content/images/size/w1000/2026/12/camp-2026/cover.jpg 1000w,
+      /content/images/size/w2000/2026/12/camp-2026/cover.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/camp-2026/cover.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="露营时光，2026">
+                                      露营时光，2026
+                                    </h3>
+                                    <span class="m-recent-article__date">3小时前</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/zh/2026-hiking-season/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/hiking-season-2026/michaelson-stream.jpg 300w,
+      /content/images/size/w600/2026/12/hiking-season-2026/michaelson-stream.jpg 600w,
+      /content/images/size/w1000/2026/12/hiking-season-2026/michaelson-stream.jpg 1000w,
+      /content/images/size/w2000/2026/12/hiking-season-2026/michaelson-stream.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/hiking-season-2026/michaelson-stream.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="2026 徒步季：从 Karura Forest 到 Point Lenana 的 14 次旅程">
+                                      2026 徒步季：从 Karura Forest 到 Point Lenana 的 14 次旅程
+                                    </h3>
+                                    <span class="m-recent-article__date">15小时前</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/zh/kilimambogo-signpost-by-signpost/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/kilimambogo-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/kilimambogo-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/kilimambogo-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/kilimambogo-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/kilimambogo-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Kilimambogo：一块路标接一块路标">
+                                      Kilimambogo：一块路标接一块路标
+                                    </h3>
+                                    <span class="m-recent-article__date">前天</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/zh/likii-north-mount-kenya-day-hike/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/likii-north-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/likii-north-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/likii-north-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/likii-north-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/likii-north-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/likii-north-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/likii-north-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/likii-north-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/likii-north-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Likii North：Mount Kenya 一日行">
+                                      Likii North：Mount Kenya 一日行
+                                    </h3>
+                                    <span class="m-recent-article__date">16天前</span>
+                                  </a>
+                                </div>
+                            </div>
+                          </div>
+                    </section>
+                    <section class="m-tags" data-i18n-fallback>
+                      <h3 class="m-submenu-title" data-i18n="Tags">标签</h3>
+                        <ul>
+                            <li>
+                              <a href="/zh/tag/aberdare/">Aberdare</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/campsites/">露营地</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/hikes/">徒步</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/kiambu/">Kiambu</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/laikipia/">Laikipia</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/mount-kenya/">Mount Kenya</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/ngare-ndare/">Ngare Ndare</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/ol-donyo-sabuk/">Ol Donyo Sabuk</a>
+                            </li>
+                            <li>
+                              <a href="/zh/tag/trails/">徒步路线</a>
+                            </li>
+                        </ul>
+                    </section>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </nav>
+          <div class="m-nav__right">
+            <button class="m-icon-button in-menu-main js-open-search"  aria-label="打开搜索" data-i18n="Open search" data-i18n-attr="aria-label">
+              <span class="icon-search" aria-hidden="true"></span>
+            </button>
+            <div class="m-toggle-darkmode js-tooltip" data-tippy-content="Toggle light/dark mode" data-i18n="Toggle dark mode" data-i18n-attr="data-tippy-content" tabindex="0">
+              <label for="toggle-darkmode" class="sr-only" data-i18n-text>
+                切换浅色/深色模式
+              </label>
+              <input id="toggle-darkmode" type="checkbox" class="js-toggle-darkmode">
+              <div>
+                <span class="icon-moon moon" aria-hidden="true"></span>
+                <span class="icon-sunny sun" aria-hidden="true"></span>
+              </div>
+            </div>
+            <details class="m-lang-menu js-lang-menu">
+              <summary class="m-lang-switch" aria-label="选择语言">
+                <span class="icon-globe" aria-hidden="true"></span>
+                <span class="m-lang-switch__text" translate="no" data-lang-current>ZH</span>
+              </summary>
+              <ul class="m-lang-menu__list" translate="no">
+                <li><a data-lang-link="en" lang="en" hreflang="en" href="/app/privacy/">English</a></li>
+                <li><a data-lang-link="de" lang="de" hreflang="de" href="/de/app/privacy/">Deutsch</a></li>
+                <li><a data-lang-link="fr" lang="fr" hreflang="fr" href="/fr/app/privacy/">Français</a></li>
+                <li><a data-lang-link="es" lang="es" hreflang="es" href="/es/app/privacy/">Español</a></li>
+                <li><a data-lang-link="it" lang="it" hreflang="it" href="/it/app/privacy/">Italiano</a></li>
+                <li><a data-lang-link="zh" lang="zh-Hans" hreflang="zh-Hans" href="/zh/app/privacy/" aria-current="true">简体中文</a></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</header>
+
+<main class="main-wrap">
+    
+  <section class="m-hero no-picture " data-animate="fade">
+    <div class="m-hero__content" data-animate="fade-down">
+      <h1 class="m-hero-title bigger">Savanna Guides 隐私政策</h1>
+    </div>
+    </section>
+    <article>
+      <div class="l-content">
+        <div class="l-wrapper in-post" data-animate="fade-up">
+          <div class="l-post-content">
+            <div class="pos-relative js-post-content">
+              <p><strong>生效日期：</strong>2024年九月17日</p><p><strong>Savanna Guides</strong> 致力于保护你的隐私。本隐私政策说明你在使用我们的移动应用程序（“应用”）时，我们如何收集、使用、披露和保护你的信息。使用 Savanna Guides 应用即表示你同意我们按照本政策收集和使用信息。如果你不同意本隐私政策中的条款，请不要使用本应用。</p><hr><h2 id="1-information-we-collect">1. 我们收集的信息</h2><p>我们从用户处收集两类信息：<strong>个人信息</strong>和<strong>非个人信息</strong>。</p><h3 id="personal-information">个人信息</h3><p>个人信息是指可用于识别或联系你的数据。在你使用本应用时，应用可能会收集以下个人信息：</p><ul><li><strong>联系信息：</strong>你联系客服或订阅我们的新闻通讯时提供的姓名、电子邮箱地址或电话号码。</li><li><strong>位置数据：</strong>如果你启用了定位服务，我们可能会收集你的实时地理位置，以提供导航服务和附近的兴趣点。</li><li><strong>设备信息：</strong>例如你的设备类型、操作系统版本和唯一设备标识符，用于排查问题和改进我们的服务。</li></ul><p><strong>注意：</strong>位置数据仅用于导航和应用内功能。你可以随时在设备上关闭定位服务，停止共享位置数据。</p><h3 id="non-personal-information">非个人信息</h3><p>非个人信息是指无法用于识别个人身份的匿名或汇总数据。我们收集以下类型的非个人信息：</p><ul><li><strong>使用数据：</strong>关于应用访问和使用方式的信息，包括点击、浏览路径和所用功能。这有助于我们了解用户行为，改进应用的设计和性能。</li><li><strong>崩溃报告与诊断信息：</strong>应用崩溃或出错时自动生成的报告，其中包含设备信息，但不包含个人身份标识。</li></ul><hr><h2 id="2-how-we-use-your-information">2. 我们如何使用你的信息</h2><p>我们将收集到的信息用于以下用途：</p><ul><li><strong>提供和维护应用：</strong>我们使用你的数据来实现导航、离线地图和个性化推荐等核心功能。</li><li><strong>改善用户体验：</strong>分析用户与应用的互动方式，以优化功能、设计和性能。</li><li><strong>与你沟通：</strong>发送更新信息、回复你的咨询并提供客户支持。</li><li><strong>营销与推广：</strong>在征得你同意的前提下，我们可能会向你发送与东非各公园或保护工作相关的资讯、特别优惠和推广活动。</li><li><strong>保障应用安全：</strong>检测并防范技术问题、欺诈或未经授权的访问。</li></ul><hr><h2 id="3-how-we-share-your-information">3. 我们如何共享你的信息</h2><p>我们不会向第三方出售或出租你的个人信息。我们仅可能在以下有限情形下共享信息：</p><ul><li><strong>服务提供商：</strong>我们可能会与第三方服务提供商共享你的信息，以便提供托管、数据分析和客户支持等服务。这些服务商受合同约束，须保护你的信息，且仅可将其用于所提供的服务。</li><li><strong>法律合规：</strong>在法律要求时，或为保护我们的用户、公众或 Savanna Guides 的权利、安全或财产，我们可能会披露你的信息。</li><li><strong>业务转让：</strong>如发生合并、收购或出售我们全部或部分业务的情况，你的信息可能会转移给收购方。</li></ul><hr><h2 id="4-your-data-protection-rights">4. 你的数据保护权利</h2><p>根据你所在的地区，你可能对自己的个人信息享有某些权利，包括：</p><ul><li><strong>访问权：</strong>你有权要求获取我们所持有的关于你的个人信息副本。</li><li><strong>更正权：</strong>你有权要求更正任何与你有关的不准确信息。</li><li><strong>删除权：</strong>在符合法定保留义务的前提下，你有权要求删除你的个人数据。</li><li><strong>退订权：</strong>你可以按照邮件中的退订说明操作，或直接联系我们，选择不再接收营销信息。</li></ul><hr><h2 id="5-data-security">5. 数据安全</h2><p>我们采取合理的预防措施，保护你的个人信息免遭未经授权的访问、使用或披露，包括加密、安全的服务器环境以及定期安全评估。</p><p>尽管我们竭力保护你的信息，但任何互联网传输方式或电子存储方式都无法做到100%安全。因此，我们无法保证其绝对安全。</p><hr><h2 id="6-children%E2%80%99s-privacy">6. 儿童隐私</h2><p>Savanna Guides 不面向13岁以下的儿童。我们不会在知情的情况下收集13岁以下儿童的个人信息。如果我们发现13岁以下的儿童向我们提供了个人信息，将尽快采取措施删除这些数据。如果你是家长或监护人，并认为你的孩子向我们提供了个人信息，请与我们联系。</p><hr><h2 id="7-third-party-links">7. 第三方链接</h2><p>本应用可能包含指向非我们运营的外部网站或服务的链接。请注意，我们不对这些第三方网站的隐私做法负责。建议你查阅所访问的任何第三方网站的隐私政策。</p><hr><h2 id="8-changes-to-this-privacy-policy">8. 本隐私政策的变更</h2><p>我们可能会不时更新本隐私政策。届时，我们将修改本页顶部的“生效日期”。如有重大变更，我们会通过应用或电子邮件通知你。建议你定期查阅本政策，了解我们如何保护你的信息。</p><hr><h2 id="9-contact-us">9. 联系我们</h2><p>如果你对本隐私政策有任何疑问或顾虑，或希望行使你的数据保护权利，请通过以下方式联系我们：</p><p><strong>电子邮箱：</strong><a href="mailto:hello@savannaguides.com">hello@savannaguides.com</a><br><strong>电话：</strong>+254-702-006-545<br><strong>地址：</strong>Savanna Guides, P.O. Box 1246-10400, Nanyuki, Kenya</p><p>感谢你使用 <em>Savanna Guides</em>。在你探索东非自然奇观的旅途中，我们将始终致力于保护你的隐私，为你带来安全、愉快的体验！</p><hr><p>本隐私政策依据全球隐私法规制定，包括 GDPR（《通用数据保护条例》）和 CCPA（《加州消费者隐私法案》）。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+</main>
+
+
+
+      
+<div class="m-search js-search" role="dialog" aria-modal="true" aria-label="搜索" data-i18n="Search" data-i18n-attr="aria-label">
+  <button class="m-icon-button outlined as-close-search js-close-search" aria-label="关闭搜索" data-i18n="Close search" data-i18n-attr="aria-label">
+    <span class="icon-close" aria-hidden="true"></span>
+  </button>
+  <div class="m-search__content">
+    <form class="m-search__form">
+      <div class="pos-relative">
+        <span class="icon-search m-search-icon" aria-hidden="true"></span>
+        <label for="search-input" class="sr-only" data-i18n="Type to search">
+          输入关键词搜索
+        </label>
+        <input id="search-input" type="text" class="m-input in-search js-input-search" placeholder="输入关键词搜索" data-i18n="Type to search" data-i18n-attr="placeholder">
+      </div>
+    </form>
+    <div class="js-search-results hide"></div>
+    <p class="m-not-found align-center hide js-no-results" data-i18n="No results for your search, try something different.">
+      没有找到相关结果，请换个关键词试试。
+    </p>
+  </div>
+</div>
+
+    
+<footer class="m-footer">
+  <div class="m-footer__content">
+    <nav class="m-footer-social">
+      <a href="https://savannaguides.com/rss" aria-label="RSS">
+        <span class="icon-rss" aria-hidden="true"></span>
+      </a>
+    </nav>
+    <p class="m-footer-copyright">
+      <span>Savanna Guides © 2026</span>
+    </p>
+
+  </div>
+</footer>
+    <script defer src="/assets/js/manifest.js?v=68fcdce126"></script>
+    <script defer src="/assets/js/vendor.js?v=68fcdce126"></script>
+    <script defer src="/assets/js/app.js?v=68fcdce126"></script>
+
+      <script defer src="/assets/js/page.js?v=68fcdce126"></script>
+
+
+    
+  </body>
+</html>

@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>Informativa sulla privacy di Savanna Guides</title>
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preload" href="/assets/css/app.css?v=68fcdce126" as="style" />
+    <link rel="preload" href="/assets/js/manifest.js?v=68fcdce126" as="script" />
+    <link rel="preload" href="/assets/js/vendor.js?v=68fcdce126" as="script" />
+    <link rel="preload" href="/assets/js/app.js?v=68fcdce126" as="script" />
+
+      <link rel="preload" href="/assets/css/post.css?v=68fcdce126" as="style" />
+  <link rel="preload" href="/assets/js/page.js?v=68fcdce126" as="script" />
+
+
+    <style>
+      /* These font-faces are here to make fonts work if the Ghost instance is installed in a subdirectory */
+
+      /* source-sans-pro-regular */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local('SourceSansPro-Regular'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff2?v=68fcdce126") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff?v=68fcdce126") format('woff');
+      }
+
+      /* source-sans-pro-600 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: local('SourceSansPro-SemiBold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff2?v=68fcdce126") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff?v=68fcdce126") format('woff');
+      }
+
+      /* source-sans-pro-700 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: local('SourceSansPro-Bold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff2?v=68fcdce126") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff?v=68fcdce126") format('woff');
+      }
+
+      /* jost-300-light */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-Light.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-300-lightitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-LightItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-400-book */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-Book.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-400-bookitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-BookItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-500-medium */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-Medium.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-500-mediumitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-MediumItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-600-semi */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-Semi.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-600-semiitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-SemiItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-700-bold */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-Bold.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* jost-700-bolditalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-BoldItalic.ttf?v=68fcdce126") format('truetype');
+      }
+
+      /* iconmoon */
+      @font-face {
+        font-family: 'icomoon';
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=68fcdce126");
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=68fcdce126#iefix") format('embedded-opentype'),
+        url("/assets/fonts/icomoon/icomoon.ttf?101fc3?v=68fcdce126") format('truetype'),
+        url("/assets/fonts/icomoon/icomoon.woff?101fc3?v=68fcdce126") format('woff'),
+        url("/assets/fonts/icomoon/icomoon.svg?101fc3?v=68fcdce126#icomoon") format('svg');
+      }
+    </style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/css/app.css?v=68fcdce126" media="screen" />
+
+      <link rel="stylesheet" type="text/css" href="/assets/css/post.css?v=68fcdce126" media="screen" />
+
+
+    
+
+    <meta name="description" content="Come l'app Savanna Guides raccoglie, usa, condivide e protegge le tue informazioni, e come esercitare i tuoi diritti in materia di protezione dei dati.">
+    <link rel="icon" href="https://savannaguides.com/content/images/size/w256h256/2025/09/app-icon-min-white.png" type="image/png">
+    <link rel="canonical" href="https://savannaguides.com/it/app/privacy/">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Savanna Guides">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Informativa sulla privacy di Savanna Guides">
+    <meta property="og:description" content="Come l'app Savanna Guides raccoglie, usa, condivide e protegge le tue informazioni, e come esercitare i tuoi diritti in materia di protezione dei dati.">
+    <meta property="og:url" content="https://savannaguides.com/it/app/privacy/">
+    <meta property="og:image" content="https://savannaguides.com/content/images/2025/09/DSC04560.JPG">
+    <meta property="article:modified_time" content="2026-12-22T08:43:16.000Z">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Informativa sulla privacy di Savanna Guides">
+    <meta name="twitter:description" content="Come l'app Savanna Guides raccoglie, usa, condivide e protegge le tue informazioni, e come esercitare i tuoi diritti in materia di protezione dei dati.">
+    <meta name="twitter:url" content="https://savannaguides.com/it/app/privacy/">
+    <meta name="twitter:image" content="https://savannaguides.com/content/images/2025/09/DSC04560.JPG">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Savanna Guides">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Savanna Guides",
+        "url": "https://savannaguides.com/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Savanna Guides",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/09/app-icon-min-white-3.png",
+            "width": 1024,
+            "height": 1024
+        },
+        "sameAs": [
+            "https://savannaguides.com/",
+            "https://www.instagram.com/savannaguides"
+        ]
+    },
+    "headline": "Informativa sulla privacy di Savanna Guides",
+    "url": "https://savannaguides.com/it/app/privacy/",
+    "dateModified": "2026-12-22T08:43:16.000Z",
+    "description": "Data di entrata in vigore: 17 settembre 2024 In Savanna Guides ci impegniamo a proteggere la tua privacy. La presente Informativa sulla privacy spiega come raccogliamo, usiamo, divulghiamo e proteggiamo le tue informazioni quando utilizzi la nostra applicazione mobile (\"App\"). Utilizzando l'App Savanna Guides, accetti la raccolta e l'uso delle informazioni in conformità con questa informativa. Se non accetti i termini descritti nella presente Informativa sulla privacy, ti preghiamo di non utilizzare l'App. 1. Informazioni che raccogliamo Raccogliamo due tipi di informa",
+    "mainEntityOfPage": "https://savannaguides.com/app/privacy/",
+    "inLanguage": "it"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.0">
+    <link rel="alternate" type="application/rss+xml" title="Savanna Guides" href="https://savannaguides.com/rss/">
+    
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/sodo-search.min.js" data-key="8d28d3b35d87a2006f6822161a" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/main.css" data-sodo-search="https://savannaguides.com/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://savannaguides.com/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=68fcdce126"></script><style>:root {--ghost-accent-color: #10540d;}</style>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=68fcdce126">
+    <style>
+@font-face {
+  font-family: 'Forta';
+  src: url('/assets/fonts/Forta.woff') format('woff');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: normal;
+}
+</style>
+
+<style>
+  h1, h2, h3, h4, h5, h6 { font-family: 'Forta'; }
+</style> 
+
+
+<style>
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.95rem;
+    color: #1d1f1d; /* charcoal */
+  }
+
+  thead {
+    background: #f3f7f0; /* pale savanna green */
+  }
+
+  th, td {
+    padding: 8px 12px;
+    border: 1px solid #d6e2d1; /* desaturated green-gray */
+    text-align: center;
+  }
+
+  th {
+    color: #10540d; /* savanna green */
+    font-weight: 600;
+  }
+
+  tbody tr:hover {
+    background: #f8faf7; /* subtle hover hint */
+  }
+</style>
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-42V9F2RPQ5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-42V9F2RPQ5');
+</script>
+
+    <style>
+      :root {
+        --primary-subtle-color: var(--ghost-accent-color) !important;
+      }
+    </style>
+
+    <script>
+      // @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+      const ghostHost = "https://savannaguides.com"
+      // @license-end
+    </script>
+
+
+
+
+    <script>
+      if (typeof Storage !== 'undefined') {
+        const currentSavedTheme = localStorage.getItem('theme')
+
+        if (currentSavedTheme && currentSavedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark')
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light')
+        }
+      }
+    </script>
+      <link rel="alternate" hreflang="en" href="https://savannaguides.com/app/privacy/" />
+    <link rel="alternate" hreflang="de" href="https://savannaguides.com/de/app/privacy/" />
+    <link rel="alternate" hreflang="fr" href="https://savannaguides.com/fr/app/privacy/" />
+    <link rel="alternate" hreflang="es" href="https://savannaguides.com/es/app/privacy/" />
+    <link rel="alternate" hreflang="it" href="https://savannaguides.com/it/app/privacy/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://savannaguides.com/zh/app/privacy/" />
+    <link rel="alternate" hreflang="x-default" href="https://savannaguides.com/app/privacy/" />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+  </head>
+  <body class="page-template page-privacy">
+    
+
+
+
+  
+<header class="m-header  js-header"  data-animate="fade-down">
+  <div class="m-mobile-topbar">
+    <button class="m-icon-button in-mobile-topbar js-open-menu" aria-label="Apri menu" data-i18n="Open menu" data-i18n-attr="aria-label">
+      <span class="icon-menu" aria-hidden="true"></span>
+    </button>
+      <a href="https://savannaguides.com/it/" class="m-logo sg-brand in-mobile-topbar">
+        <span class="sg-brand__mark">
+          <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+        </span>
+        <span class="sg-brand__wordmark">Savanna Guides</span>
+      </a>
+    <button class="m-icon-button in-mobile-topbar js-open-search"  aria-label="Apri ricerca" data-i18n="Open search" data-i18n-attr="aria-label">
+      <span class="icon-search" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <div class="m-menu js-menu">
+    <button class="m-icon-button outlined as-close-menu js-close-menu" aria-label="Chiudi menu" data-i18n="Close menu" data-i18n-attr="aria-label">
+      <span class="icon-close"></span>
+    </button>
+    <div class="m-menu__main">
+      <div class="l-wrapper">
+        <div class="m-nav js-main-nav">
+          <nav class="m-nav__left js-main-nav-left" role="navigation" aria-label="Menu principale" data-i18n="Main menu" data-i18n-attr="aria-label">
+            <ul>
+                <li class="only-desktop">
+                  <a href="https://savannaguides.com/it/" class="m-logo sg-brand">
+                    <span class="sg-brand__mark">
+                      <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+                    </span>
+                    <span class="sg-brand__wordmark">Savanna Guides</span>
+                  </a>
+                </li>
+                
+    <li class="nav-home">
+      <a href="https://savannaguides.com/it/">Home</a>
+    </li>
+    <li class="nav-app">
+      <a href="https://savannaguides.com/it/app/">App</a>
+    </li>
+    <li class="nav-about">
+      <a href="https://savannaguides.com/it/about/">Chi siamo</a>
+    </li>
+
+              <li class="submenu-option js-submenu-option">
+                <button class="m-icon-button in-menu-main more js-toggle-submenu" aria-label="Apri sottomenu" data-i18n="Open submenu" data-i18n-attr="aria-label">
+                  <span class="icon-more" aria-hidden="true"></span>
+                </button>
+                <div class="m-submenu js-submenu">
+                  <div class="l-wrapper in-submenu">
+                    <section class="m-recent-articles" data-i18n-fallback>
+                      <h3 class="m-submenu-title in-recent-articles" data-i18n="Recent articles">Articoli recenti</h3>
+                          <div class="swiper js-recent-slider">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                  <a href="/it/camp-2026/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/camp-2026/cover.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/camp-2026/cover.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/camp-2026/cover.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/camp-2026/cover.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/camp-2026/cover.jpg 300w,
+      /content/images/size/w600/2026/12/camp-2026/cover.jpg 600w,
+      /content/images/size/w1000/2026/12/camp-2026/cover.jpg 1000w,
+      /content/images/size/w2000/2026/12/camp-2026/cover.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/camp-2026/cover.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Momenti in campeggio, 2026">
+                                      Momenti in campeggio, 2026
+                                    </h3>
+                                    <span class="m-recent-article__date">3 ore fa</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/it/2026-hiking-season/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/hiking-season-2026/michaelson-stream.jpg 300w,
+      /content/images/size/w600/2026/12/hiking-season-2026/michaelson-stream.jpg 600w,
+      /content/images/size/w1000/2026/12/hiking-season-2026/michaelson-stream.jpg 1000w,
+      /content/images/size/w2000/2026/12/hiking-season-2026/michaelson-stream.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/hiking-season-2026/michaelson-stream.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="La stagione escursionistica 2026: 14 viaggi da Karura Forest a Point Lenana">
+                                      La stagione escursionistica 2026: 14 viaggi da Karura Forest a Point Lenana
+                                    </h3>
+                                    <span class="m-recent-article__date">15 ore fa</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/it/kilimambogo-signpost-by-signpost/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/kilimambogo-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/kilimambogo-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/kilimambogo-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/kilimambogo-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/kilimambogo-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Kilimambogo, un cartello dopo l'altro">
+                                      Kilimambogo, un cartello dopo l'altro
+                                    </h3>
+                                    <span class="m-recent-article__date">l’altro ieri</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/it/likii-north-mount-kenya-day-hike/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/likii-north-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/likii-north-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/likii-north-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/likii-north-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/likii-north-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/likii-north-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/likii-north-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/likii-north-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/likii-north-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Likii North: il Mount Kenya in un giorno">
+                                      Likii North: il Mount Kenya in un giorno
+                                    </h3>
+                                    <span class="m-recent-article__date">16 giorni fa</span>
+                                  </a>
+                                </div>
+                            </div>
+                          </div>
+                    </section>
+                    <section class="m-tags" data-i18n-fallback>
+                      <h3 class="m-submenu-title" data-i18n="Tags">Tag</h3>
+                        <ul>
+                            <li>
+                              <a href="/it/tag/aberdare/">Aberdare</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/campsites/">Campeggi</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/hikes/">Escursioni</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/kiambu/">Kiambu</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/laikipia/">Laikipia</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/mount-kenya/">Mount Kenya</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/ngare-ndare/">Ngare Ndare</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/ol-donyo-sabuk/">Ol Donyo Sabuk</a>
+                            </li>
+                            <li>
+                              <a href="/it/tag/trails/">Sentieri</a>
+                            </li>
+                        </ul>
+                    </section>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </nav>
+          <div class="m-nav__right">
+            <button class="m-icon-button in-menu-main js-open-search"  aria-label="Apri ricerca" data-i18n="Open search" data-i18n-attr="aria-label">
+              <span class="icon-search" aria-hidden="true"></span>
+            </button>
+            <div class="m-toggle-darkmode js-tooltip" data-tippy-content="Toggle light/dark mode" data-i18n="Toggle dark mode" data-i18n-attr="data-tippy-content" tabindex="0">
+              <label for="toggle-darkmode" class="sr-only" data-i18n-text>
+                Attiva/disattiva modalità chiara/scura
+              </label>
+              <input id="toggle-darkmode" type="checkbox" class="js-toggle-darkmode">
+              <div>
+                <span class="icon-moon moon" aria-hidden="true"></span>
+                <span class="icon-sunny sun" aria-hidden="true"></span>
+              </div>
+            </div>
+            <details class="m-lang-menu js-lang-menu">
+              <summary class="m-lang-switch" aria-label="Scegli la lingua">
+                <span class="icon-globe" aria-hidden="true"></span>
+                <span class="m-lang-switch__text" translate="no" data-lang-current>IT</span>
+              </summary>
+              <ul class="m-lang-menu__list" translate="no">
+                <li><a data-lang-link="en" lang="en" hreflang="en" href="/app/privacy/">English</a></li>
+                <li><a data-lang-link="de" lang="de" hreflang="de" href="/de/app/privacy/">Deutsch</a></li>
+                <li><a data-lang-link="fr" lang="fr" hreflang="fr" href="/fr/app/privacy/">Français</a></li>
+                <li><a data-lang-link="es" lang="es" hreflang="es" href="/es/app/privacy/">Español</a></li>
+                <li><a data-lang-link="it" lang="it" hreflang="it" href="/it/app/privacy/" aria-current="true">Italiano</a></li>
+                <li><a data-lang-link="zh" lang="zh-Hans" hreflang="zh-Hans" href="/zh/app/privacy/">简体中文</a></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</header>
+
+<main class="main-wrap">
+    
+  <section class="m-hero no-picture " data-animate="fade">
+    <div class="m-hero__content" data-animate="fade-down">
+      <h1 class="m-hero-title bigger">Informativa sulla privacy di Savanna Guides</h1>
+    </div>
+    </section>
+    <article>
+      <div class="l-content">
+        <div class="l-wrapper in-post" data-animate="fade-up">
+          <div class="l-post-content">
+            <div class="pos-relative js-post-content">
+              <p><strong>Data di entrata in vigore:</strong> 17 settembre 2024</p><p>In <strong>Savanna Guides</strong> ci impegniamo a proteggere la tua privacy. La presente Informativa sulla privacy spiega come raccogliamo, usiamo, divulghiamo e proteggiamo le tue informazioni quando utilizzi la nostra applicazione mobile ("App"). Utilizzando l'App Savanna Guides, accetti la raccolta e l'uso delle informazioni in conformità con questa informativa. Se non accetti i termini descritti nella presente Informativa sulla privacy, ti preghiamo di non utilizzare l'App.</p><hr><h2 id="1-information-we-collect">1. Informazioni che raccogliamo</h2><p>Raccogliamo due tipi di informazioni dagli utenti: <strong>informazioni personali</strong> e <strong>informazioni non personali</strong>.</p><h3 id="personal-information">Informazioni personali</h3><p>Le informazioni personali sono dati che possono essere utilizzati per identificarti o contattarti. Quando interagisci con l'App, questa può raccogliere le seguenti informazioni personali:</p><ul><li><strong>Dati di contatto:</strong> nome, indirizzo email o numero di telefono quando contatti l'assistenza clienti o ti iscrivi alla nostra newsletter.</li><li><strong>Dati di localizzazione:</strong> se attivi i servizi di localizzazione, possiamo raccogliere la tua posizione geografica in tempo reale per offrirti servizi di navigazione e punti di interesse nelle vicinanze.</li><li><strong>Informazioni sul dispositivo:</strong> ad esempio il tipo di dispositivo, la versione del sistema operativo e gli identificativi univoci del dispositivo, per risolvere problemi tecnici e migliorare i nostri servizi.</li></ul><p><strong>Nota:</strong> i dati di localizzazione vengono utilizzati esclusivamente per la navigazione e per le funzioni dell'app. Puoi scegliere in qualsiasi momento di non condividerli disattivando i servizi di localizzazione sul tuo dispositivo.</p><h3 id="non-personal-information">Informazioni non personali</h3><p>Le informazioni non personali sono dati anonimi o aggregati che non possono essere utilizzati per identificare una persona. Raccogliamo i seguenti tipi di informazioni non personali:</p><ul><li><strong>Dati di utilizzo:</strong> informazioni su come si accede all'app e su come viene utilizzata, inclusi clic, percorsi di navigazione e funzionalità usate. Questo ci aiuta a comprendere il comportamento degli utenti e a migliorare il design e le prestazioni dell'app.</li><li><strong>Segnalazioni di arresti anomali e diagnostica:</strong> report generati automaticamente quando l'app si arresta o non funziona correttamente, che includono informazioni sul dispositivo ma non identificativi personali.</li></ul><hr><h2 id="2-how-we-use-your-information">2. Come utilizziamo le tue informazioni</h2><p>Utilizziamo le informazioni raccolte per diverse finalità:</p><ul><li><strong>Per fornire e mantenere l'App:</strong> utilizziamo i tuoi dati per offrire le funzioni principali dell'app, come la navigazione, le mappe offline e i consigli personalizzati.</li><li><strong>Per migliorare l'esperienza utente:</strong> analizziamo come gli utenti interagiscono con l'app per perfezionarne funzionalità, design e prestazioni.</li><li><strong>Per comunicare con te:</strong> inviarti aggiornamenti, rispondere alle tue richieste e fornirti assistenza clienti.</li><li><strong>Per marketing e promozioni:</strong> con il tuo consenso, possiamo inviarti notizie, offerte speciali e promozioni relative ai parchi o alle iniziative di conservazione in Africa orientale.</li><li><strong>Per garantire la sicurezza dell'App:</strong> individuare problemi tecnici, frodi o accessi non autorizzati e proteggerci da essi.</li></ul><hr><h2 id="3-how-we-share-your-information">3. Come condividiamo le tue informazioni</h2><p>Non vendiamo né cediamo in affitto le tue informazioni personali a terzi. Possiamo condividere informazioni nei seguenti casi limitati:</p><ul><li><strong>Fornitori di servizi:</strong> possiamo condividere le tue informazioni con fornitori di servizi terzi che ci supportano, ad esempio per hosting, analisi e assistenza clienti. Questi fornitori sono contrattualmente obbligati a proteggere le tue informazioni e a utilizzarle solo per i servizi che forniscono.</li><li><strong>Adempimenti di legge:</strong> possiamo divulgare le tue informazioni quando richiesto dalla legge o per tutelare i diritti, la sicurezza o i beni dei nostri utenti, del pubblico o di Savanna Guides.</li><li><strong>Trasferimenti aziendali:</strong> in caso di fusione, acquisizione o vendita di tutta o parte della nostra attività, le tue informazioni potrebbero essere trasferite alla società acquirente.</li></ul><hr><h2 id="4-your-data-protection-rights">4. I tuoi diritti in materia di protezione dei dati</h2><p>A seconda di dove ti trovi, potresti avere determinati diritti relativi alle tue informazioni personali, tra cui:</p><ul><li><strong>Accesso:</strong> hai il diritto di richiedere una copia delle informazioni personali che conserviamo su di te.</li><li><strong>Rettifica:</strong> hai il diritto di richiedere la correzione di qualsiasi informazione inesatta che ti riguarda.</li><li><strong>Cancellazione:</strong> hai il diritto di richiedere la cancellazione dei tuoi dati personali, fatti salvi gli obblighi di conservazione previsti dalla legge.</li><li><strong>Opposizione:</strong> puoi scegliere di non ricevere più comunicazioni di marketing seguendo le istruzioni per annullare l'iscrizione presenti nelle email o contattandoci direttamente.</li></ul><hr><h2 id="5-data-security">5. Sicurezza dei dati</h2><p>Adottiamo misure ragionevoli per proteggere le tue informazioni personali da accessi, usi o divulgazioni non autorizzati, tra cui crittografia, ambienti server sicuri e valutazioni periodiche della sicurezza.</p><p>Pur impegnandoci a proteggere le tue informazioni, nessun metodo di trasmissione via internet o di archiviazione elettronica è sicuro al 100%. Non possiamo quindi garantirne la sicurezza assoluta.</p><hr><h2 id="6-children%E2%80%99s-privacy">6. Privacy dei minori</h2><p>Savanna Guides non è destinata ai minori di 13 anni. Non raccogliamo consapevolmente informazioni personali da minori di 13 anni. Se veniamo a sapere che un minore di 13 anni ci ha fornito informazioni personali, adotteremo le misure necessarie per eliminare tali dati il più rapidamente possibile. Se sei un genitore o un tutore e ritieni che tuo figlio ci abbia fornito informazioni personali, contattaci.</p><hr><h2 id="7-third-party-links">7. Link di terze parti</h2><p>L'App può contenere link a siti web o servizi esterni non gestiti da noi. Tieni presente che non siamo responsabili delle pratiche in materia di privacy di questi siti di terze parti. Ti invitiamo a leggere le informative sulla privacy di tutti i siti di terze parti che visiti.</p><hr><h2 id="8-changes-to-this-privacy-policy">8. Modifiche alla presente Informativa sulla privacy</h2><p>Potremmo aggiornare periodicamente la presente Informativa sulla privacy. In tal caso, modificheremo la "Data di entrata in vigore" in cima a questa pagina. Se le modifiche sono rilevanti, te lo comunicheremo tramite l'App o via email. Ti invitiamo a consultare periodicamente questa informativa per restare informato su come proteggiamo le tue informazioni.</p><hr><h2 id="9-contact-us">9. Contattaci</h2><p>Se hai domande o dubbi sulla presente Informativa sulla privacy, o se desideri esercitare i tuoi diritti in materia di protezione dei dati, contattaci ai seguenti recapiti:</p><p><strong>Email:</strong> <a href="mailto:hello@savannaguides.com">hello@savannaguides.com</a><br><strong>Telefono:</strong> +254-702-006-545<br><strong>Indirizzo:</strong> Savanna Guides, P.O. Box 1246-10400, Nanyuki, Kenya</p><p>Grazie per aver scelto <em>Savanna Guides</em>. Ci impegniamo a tutelare la tua privacy e a offrirti un'esperienza sicura e piacevole mentre esplori le meraviglie naturali dell'Africa orientale!</p><hr><p>La presente Informativa sulla privacy è redatta in conformità con le normative internazionali sulla privacy, tra cui il GDPR (Regolamento generale sulla protezione dei dati) e il CCPA (California Consumer Privacy Act).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+</main>
+
+
+
+      
+<div class="m-search js-search" role="dialog" aria-modal="true" aria-label="Cerca" data-i18n="Search" data-i18n-attr="aria-label">
+  <button class="m-icon-button outlined as-close-search js-close-search" aria-label="Chiudi ricerca" data-i18n="Close search" data-i18n-attr="aria-label">
+    <span class="icon-close" aria-hidden="true"></span>
+  </button>
+  <div class="m-search__content">
+    <form class="m-search__form">
+      <div class="pos-relative">
+        <span class="icon-search m-search-icon" aria-hidden="true"></span>
+        <label for="search-input" class="sr-only" data-i18n="Type to search">
+          Digita per cercare
+        </label>
+        <input id="search-input" type="text" class="m-input in-search js-input-search" placeholder="Digita per cercare" data-i18n="Type to search" data-i18n-attr="placeholder">
+      </div>
+    </form>
+    <div class="js-search-results hide"></div>
+    <p class="m-not-found align-center hide js-no-results" data-i18n="No results for your search, try something different.">
+      Nessun risultato per la tua ricerca, prova con qualcos'altro.
+    </p>
+  </div>
+</div>
+
+    
+<footer class="m-footer">
+  <div class="m-footer__content">
+    <nav class="m-footer-social">
+      <a href="https://savannaguides.com/rss" aria-label="RSS">
+        <span class="icon-rss" aria-hidden="true"></span>
+      </a>
+    </nav>
+    <p class="m-footer-copyright">
+      <span>Savanna Guides © 2026</span>
+    </p>
+
+  </div>
+</footer>
+    <script defer src="/assets/js/manifest.js?v=68fcdce126"></script>
+    <script defer src="/assets/js/vendor.js?v=68fcdce126"></script>
+    <script defer src="/assets/js/app.js?v=68fcdce126"></script>
+
+      <script defer src="/assets/js/page.js?v=68fcdce126"></script>
+
+
+    
+  </body>
+</html>
