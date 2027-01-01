@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>Elephant Hill : une randonnée exigeante à la journée depuis Njabini, dans les Aberdares</title>
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preload" href="/assets/css/app.css?v=488ed24f2b" as="style" />
+    <link rel="preload" href="/assets/js/manifest.js?v=488ed24f2b" as="script" />
+    <link rel="preload" href="/assets/js/vendor.js?v=488ed24f2b" as="script" />
+    <link rel="preload" href="/assets/js/app.js?v=488ed24f2b" as="script" />
+
+      <link rel="preload" href="/assets/css/post.css?v=488ed24f2b" as="style" />
+  <link rel="preload" href="/assets/js/page.js?v=488ed24f2b" as="script" />
+
+
+    <style>
+      /* These font-faces are here to make fonts work if the Ghost instance is installed in a subdirectory */
+
+      /* source-sans-pro-regular */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local('SourceSansPro-Regular'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff2?v=488ed24f2b") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff?v=488ed24f2b") format('woff');
+      }
+
+      /* source-sans-pro-600 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: local('SourceSansPro-SemiBold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff2?v=488ed24f2b") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff?v=488ed24f2b") format('woff');
+      }
+
+      /* source-sans-pro-700 */
+      @font-face {
+        font-family: 'Source Sans Pro';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: local('SourceSansPro-Bold'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff2?v=488ed24f2b") format('woff2'),
+            url("/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff?v=488ed24f2b") format('woff');
+      }
+
+      /* jost-300-light */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-Light.ttf?v=488ed24f2b") format('truetype');
+      }
+
+      /* jost-300-lightitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 300;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-300-LightItalic.ttf?v=488ed24f2b") format('truetype');
+      }
+
+      /* jost-400-book */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-Book.ttf?v=488ed24f2b") format('truetype');
+      }
+
+      /* jost-400-bookitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-400-BookItalic.ttf?v=488ed24f2b") format('truetype');
+      }
+
+      /* jost-500-medium */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-Medium.ttf?v=488ed24f2b") format('truetype');
+      }
+
+      /* jost-500-mediumitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-500-MediumItalic.ttf?v=488ed24f2b") format('truetype');
+      }
+
+      /* jost-600-semi */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-Semi.ttf?v=488ed24f2b") format('truetype');
+      }
+
+      /* jost-600-semiitalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 600;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-600-SemiItalic.ttf?v=488ed24f2b") format('truetype');
+      }
+
+      /* jost-700-bold */
+      @font-face {
+        font-family: 'Jost';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-Bold.ttf?v=488ed24f2b") format('truetype');
+      }
+
+      /* jost-700-bolditalic */
+      @font-face {
+        font-family: 'Jost';
+        font-style: italic;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/Jost-700-BoldItalic.ttf?v=488ed24f2b") format('truetype');
+      }
+
+      /* iconmoon */
+      @font-face {
+        font-family: 'icomoon';
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=488ed24f2b");
+        src: url("/assets/fonts/icomoon/icomoon.eot?101fc3?v=488ed24f2b#iefix") format('embedded-opentype'),
+        url("/assets/fonts/icomoon/icomoon.ttf?101fc3?v=488ed24f2b") format('truetype'),
+        url("/assets/fonts/icomoon/icomoon.woff?101fc3?v=488ed24f2b") format('woff'),
+        url("/assets/fonts/icomoon/icomoon.svg?101fc3?v=488ed24f2b#icomoon") format('svg');
+      }
+    </style>
+
+    <link rel="stylesheet" type="text/css" href="/assets/css/app.css?v=488ed24f2b" media="screen" />
+
+      <link rel="stylesheet" type="text/css" href="/assets/css/post.css?v=488ed24f2b" media="screen" />
+
+
+    
+
+      <meta name="description" content="Elephant Hill est une randonnée aller-retour de 19,5 km entre la Njabini Forest Station et un sommet culminant à environ 3 660 m. Tarifs, durée, itinéraire, dangers et à qui elle s'adresse.">
+    <link rel="icon" href="https://savannaguides.com/content/images/size/w256h256/2025/09/app-icon-min-white.png" type="image/png">
+    <link rel="canonical" href="https://savannaguides.com/fr/trails/elephant-hill/">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Savanna Guides">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Elephant Hill : une randonnée exigeante à la journée depuis Njabini, dans les Aberdares">
+    <meta property="og:description" content="Elephant Hill est une randonnée aller-retour de 19,5 km entre la Njabini Forest Station et un sommet culminant à environ 3 660 m. Tarifs, durée, itinéraire, dangers et à qui elle s'adresse.">
+    <meta property="og:url" content="https://savannaguides.com/fr/trails/elephant-hill/">
+    <meta property="og:image" content="https://savannaguides.com/content/images/2027/01/elephant-hill/cloud-banner.jpg">
+    <meta property="article:modified_time" content="2027-01-01T10:06:46.000Z">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Elephant Hill : une randonnée exigeante à la journée depuis Njabini, dans les Aberdares">
+    <meta name="twitter:description" content="Elephant Hill est une randonnée aller-retour de 19,5 km entre la Njabini Forest Station et un sommet culminant à environ 3 660 m. Tarifs, durée, itinéraire, dangers et à qui elle s'adresse.">
+    <meta name="twitter:url" content="https://savannaguides.com/fr/trails/elephant-hill/">
+    <meta name="twitter:image" content="https://savannaguides.com/content/images/2027/01/elephant-hill/cloud-banner.jpg">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Matt Gathu">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Savanna Guides",
+        "url": "https://savannaguides.com/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png",
+            "width": 60,
+            "height": 60
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Matt Gathu",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://savannaguides.com/content/images/2025/09/app-icon-min-white-3.png",
+            "width": 1024,
+            "height": 1024
+        },
+        "sameAs": [
+            "https://savannaguides.com/about/",
+            "https://www.instagram.com/savannaguides"
+        ]
+    },
+    "headline": "Elephant Hill : une randonnée exigeante à la journée depuis Njabini, dans les Aberdares",
+    "url": "https://savannaguides.com/fr/trails/elephant-hill/",
+    "dateModified": "2027-01-01T10:06:46.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://savannaguides.com/content/images/2027/01/elephant-hill/cloud-banner.jpg"
+    },
+    "description": "Elephant Hill est une randonnée aller-retour de 19,5 km entre la Njabini Forest Station et un sommet culminant à environ 3 660 m. Tarifs, durée, itinéraire, dangers et à qui elle s'adresse.",
+    "mainEntityOfPage": "https://savannaguides.com/trails/elephant-hill/",
+    "inLanguage": "fr"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.0">
+    <link rel="alternate" type="application/rss+xml" title="Savanna Guides" href="https://savannaguides.com/rss/">
+    
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/sodo-search.min.js" data-key="8d28d3b35d87a2006f6822161a" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/main.css" data-sodo-search="https://savannaguides.com/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://savannaguides.com/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=488ed24f2b"></script><style>:root {--ghost-accent-color: #10540d;}</style>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=488ed24f2b">
+    <style>
+@font-face {
+  font-family: 'Forta';
+  src: url('/assets/fonts/Forta.woff') format('woff');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: normal;
+}
+</style>
+
+<style>
+  h1, h2, h3, h4, h5, h6 { font-family: 'Forta'; }
+</style> 
+
+
+<style>
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.95rem;
+    color: #1d1f1d; /* charcoal */
+  }
+
+  thead {
+    background: #f3f7f0; /* pale savanna green */
+  }
+
+  th, td {
+    padding: 8px 12px;
+    border: 1px solid #d6e2d1; /* desaturated green-gray */
+    text-align: center;
+  }
+
+  th {
+    color: #10540d; /* savanna green */
+    font-weight: 600;
+  }
+
+  tbody tr:hover {
+    background: #f8faf7; /* subtle hover hint */
+  }
+</style>
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-42V9F2RPQ5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-42V9F2RPQ5');
+</script>
+
+    <style>
+      :root {
+        --primary-subtle-color: var(--ghost-accent-color) !important;
+      }
+    </style>
+
+    <script>
+      // @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+      const ghostHost = "https://savannaguides.com"
+      // @license-end
+    </script>
+
+
+
+
+    <script>
+      if (typeof Storage !== 'undefined') {
+        const currentSavedTheme = localStorage.getItem('theme')
+
+        if (currentSavedTheme && currentSavedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark')
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light')
+        }
+      }
+    </script>
+      <link rel="alternate" hreflang="en" href="https://savannaguides.com/trails/elephant-hill/" />
+    <link rel="alternate" hreflang="de" href="https://savannaguides.com/de/trails/elephant-hill/" />
+    <link rel="alternate" hreflang="fr" href="https://savannaguides.com/fr/trails/elephant-hill/" />
+    <link rel="alternate" hreflang="es" href="https://savannaguides.com/es/trails/elephant-hill/" />
+    <link rel="alternate" hreflang="it" href="https://savannaguides.com/it/trails/elephant-hill/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://savannaguides.com/zh/trails/elephant-hill/" />
+    <link rel="alternate" hreflang="x-default" href="https://savannaguides.com/trails/elephant-hill/" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+  </head>
+  <body class="page-template page-elephant-hill">
+    
+
+
+
+  
+<header class="m-header with-picture js-header"  data-animate="fade-down">
+  <div class="m-mobile-topbar">
+    <button class="m-icon-button in-mobile-topbar js-open-menu" aria-label="Ouvrir le menu" data-i18n="Open menu" data-i18n-attr="aria-label">
+      <span class="icon-menu" aria-hidden="true"></span>
+    </button>
+      <a href="https://savannaguides.com/fr/" class="m-logo sg-brand in-mobile-topbar">
+        <span class="sg-brand__mark">
+          <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+        </span>
+        <span class="sg-brand__wordmark">Savanna Guides</span>
+      </a>
+    <button class="m-icon-button in-mobile-topbar js-open-search"  aria-label="Ouvrir la recherche" data-i18n="Open search" data-i18n-attr="aria-label">
+      <span class="icon-search" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <div class="m-menu js-menu">
+    <button class="m-icon-button outlined as-close-menu js-close-menu" aria-label="Fermer le menu" data-i18n="Close menu" data-i18n-attr="aria-label">
+      <span class="icon-close"></span>
+    </button>
+    <div class="m-menu__main">
+      <div class="l-wrapper">
+        <div class="m-nav js-main-nav">
+          <nav class="m-nav__left js-main-nav-left" role="navigation" aria-label="Menu principal" data-i18n="Main menu" data-i18n-attr="aria-label">
+            <ul>
+                <li class="only-desktop">
+                  <a href="https://savannaguides.com/fr/" class="m-logo sg-brand">
+                    <span class="sg-brand__mark">
+                      <picture><source type="image/webp" srcset="/content/images/format/webp/2025/10/app-icon-min-white-circle.png.webp"><img src="https://savannaguides.com/content/images/2025/10/app-icon-min-white-circle.png" alt="Savanna Guides" class=""></picture>
+                    </span>
+                    <span class="sg-brand__wordmark">Savanna Guides</span>
+                  </a>
+                </li>
+                
+    <li class="nav-home">
+      <a href="https://savannaguides.com/fr/">Accueil</a>
+    </li>
+    <li class="nav-app">
+      <a href="https://savannaguides.com/fr/app/">Application</a>
+    </li>
+    <li class="nav-about">
+      <a href="https://savannaguides.com/fr/about/">À propos</a>
+    </li>
+
+              <li class="submenu-option js-submenu-option">
+                <button class="m-icon-button in-menu-main more js-toggle-submenu" aria-label="Ouvrir le sous-menu" data-i18n="Open submenu" data-i18n-attr="aria-label">
+                  <span class="icon-more" aria-hidden="true"></span>
+                </button>
+                <div class="m-submenu js-submenu">
+                  <div class="l-wrapper in-submenu">
+                    <section class="m-recent-articles" data-i18n-fallback>
+                      <h3 class="m-submenu-title in-recent-articles" data-i18n="Recent articles">Articles récents</h3>
+                          <div class="swiper js-recent-slider">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                  <a href="/fr/camp-2026/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/camp-2026/cover.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/camp-2026/cover.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/camp-2026/cover.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/camp-2026/cover.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/camp-2026/cover.jpg 300w,
+      /content/images/size/w600/2026/12/camp-2026/cover.jpg 600w,
+      /content/images/size/w1000/2026/12/camp-2026/cover.jpg 1000w,
+      /content/images/size/w2000/2026/12/camp-2026/cover.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/camp-2026/cover.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Moments de camping, 2026">
+                                      Moments de camping, 2026
+                                    </h3>
+                                    <span class="m-recent-article__date">il y a 10 jours</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/fr/2026-hiking-season/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/hiking-season-2026/michaelson-stream.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/hiking-season-2026/michaelson-stream.jpg 300w,
+      /content/images/size/w600/2026/12/hiking-season-2026/michaelson-stream.jpg 600w,
+      /content/images/size/w1000/2026/12/hiking-season-2026/michaelson-stream.jpg 1000w,
+      /content/images/size/w2000/2026/12/hiking-season-2026/michaelson-stream.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/hiking-season-2026/michaelson-stream.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="La saison de randonnée 2026 : 14 sorties, de Karura Forest à Point Lenana">
+                                      La saison de randonnée 2026 : 14 sorties, de Karura Forest à Point Lenana
+                                    </h3>
+                                    <span class="m-recent-article__date">il y a 11 jours</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/fr/kilimambogo-signpost-by-signpost/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/kilimambogo-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/kilimambogo-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/kilimambogo-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/kilimambogo-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/kilimambogo-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/kilimambogo-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Le Kilimambogo, panneau après panneau">
+                                      Le Kilimambogo, panneau après panneau
+                                    </h3>
+                                    <span class="m-recent-article__date">il y a 12 jours</span>
+                                  </a>
+                                </div>
+                                <div class="swiper-slide">
+                                  <a href="/fr/likii-north-mount-kenya-day-hike/" class="m-recent-article">
+                                    <div class="m-recent-article__picture ">
+                                        <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2026/12/likii-north-story/hero.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2026/12/likii-north-story/hero.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2026/12/likii-north-story/hero.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2026/12/likii-north-story/hero.jpg.webp 2000w
+    "
+    sizes="300px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2026/12/likii-north-story/hero.jpg 300w,
+      /content/images/size/w600/2026/12/likii-north-story/hero.jpg 600w,
+      /content/images/size/w1000/2026/12/likii-north-story/hero.jpg 1000w,
+      /content/images/size/w2000/2026/12/likii-north-story/hero.jpg 2000w
+    "
+    sizes="300px"
+    src="/content/images/size/w300/2026/12/likii-north-story/hero.jpg"
+    alt=""
+    loading="lazy"
+    
+  />
+</picture>
+                                    </div>
+                                    <h3 class="m-recent-article__title js-recent-article-title" title="Likii North : le Mount Kenya en une journée">
+                                      Likii North : le Mount Kenya en une journée
+                                    </h3>
+                                    <span class="m-recent-article__date">le mois dernier</span>
+                                  </a>
+                                </div>
+                            </div>
+                          </div>
+                    </section>
+                    <section class="m-tags" data-i18n-fallback>
+                      <h3 class="m-submenu-title" data-i18n="Tags">Tags</h3>
+                        <ul>
+                            <li>
+                              <a href="/fr/tag/aberdare/">Aberdare</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/campsites/">Campings</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/hikes/">Randonnées</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/kiambu/">Kiambu</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/laikipia/">Laikipia</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/mount-kenya/">Mount Kenya</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/ngare-ndare/">Ngare Ndare</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/ol-donyo-sabuk/">Ol Donyo Sabuk</a>
+                            </li>
+                            <li>
+                              <a href="/fr/tag/trails/">Sentiers</a>
+                            </li>
+                        </ul>
+                    </section>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </nav>
+          <div class="m-nav__right">
+            <button class="m-icon-button in-menu-main js-open-search"  aria-label="Ouvrir la recherche" data-i18n="Open search" data-i18n-attr="aria-label">
+              <span class="icon-search" aria-hidden="true"></span>
+            </button>
+            <div class="m-toggle-darkmode js-tooltip" data-tippy-content="Toggle light/dark mode" data-i18n="Toggle dark mode" data-i18n-attr="data-tippy-content" tabindex="0">
+              <label for="toggle-darkmode" class="sr-only" data-i18n-text>
+                Basculer en mode clair/sombre
+              </label>
+              <input id="toggle-darkmode" type="checkbox" class="js-toggle-darkmode">
+              <div>
+                <span class="icon-moon moon" aria-hidden="true"></span>
+                <span class="icon-sunny sun" aria-hidden="true"></span>
+              </div>
+            </div>
+            <details class="m-lang-menu js-lang-menu">
+              <summary class="m-lang-switch" aria-label="Choisir la langue">
+                <span class="icon-globe" aria-hidden="true"></span>
+                <span class="m-lang-switch__text" translate="no" data-lang-current>FR</span>
+              </summary>
+              <ul class="m-lang-menu__list" translate="no">
+                <li><a data-lang-link="en" lang="en" hreflang="en" href="/trails/elephant-hill/">English</a></li>
+                <li><a data-lang-link="de" lang="de" hreflang="de" href="/de/trails/elephant-hill/">Deutsch</a></li>
+                <li><a data-lang-link="fr" lang="fr" hreflang="fr" href="/fr/trails/elephant-hill/" aria-current="true">Français</a></li>
+                <li><a data-lang-link="es" lang="es" hreflang="es" href="/es/trails/elephant-hill/">Español</a></li>
+                <li><a data-lang-link="it" lang="it" hreflang="it" href="/it/trails/elephant-hill/">Italiano</a></li>
+                <li><a data-lang-link="zh" lang="zh-Hans" hreflang="zh-Hans" href="/zh/trails/elephant-hill/">简体中文</a></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</header>
+
+<main class="main-wrap">
+    
+  <section class="m-hero with-picture" data-animate="fade">
+    <div class="m-hero__picture ">
+      <picture class="sg-picture">
+  <source
+    type="image/webp"
+    srcset="
+      /content/images/size/w300/format/webp/2027/01/elephant-hill/cloud-banner.jpg.webp 300w,
+      /content/images/size/w600/format/webp/2027/01/elephant-hill/cloud-banner.jpg.webp 600w,
+      /content/images/size/w1000/format/webp/2027/01/elephant-hill/cloud-banner.jpg.webp 1000w,
+      /content/images/size/w2000/format/webp/2027/01/elephant-hill/cloud-banner.jpg.webp 2000w
+    "
+    sizes="(max-width: 600px) 600px, (max-width: 1000px) 1000px, 2000px"
+  />
+  <img
+    
+    srcset="
+      /content/images/size/w300/2027/01/elephant-hill/cloud-banner.jpg 300w,
+      /content/images/size/w600/2027/01/elephant-hill/cloud-banner.jpg 600w,
+      /content/images/size/w1000/2027/01/elephant-hill/cloud-banner.jpg 1000w,
+      /content/images/size/w2000/2027/01/elephant-hill/cloud-banner.jpg 2000w
+    "
+    sizes="(max-width: 600px) 600px, (max-width: 1000px) 1000px, 2000px"
+    src="/content/images/size/w1000/2027/01/elephant-hill/cloud-banner.jpg"
+    alt="Des nuages envahissant une vallée en contrebas d'une pente couverte de bruyères, juste sous le sommet d'Elephant Hill"
+    
+    
+  />
+</picture>
+    </div>
+    <div class="m-hero__content" data-animate="fade-down">
+      <h1 class="m-hero-title bigger">Elephant Hill : une randonnée exigeante à la journée depuis Njabini, dans les Aberdares</h1>
+        <p class="m-hero-description">Elephant Hill est une randonnée aller-retour de 19,5 km entre la Njabini Forest Station et un sommet culminant à environ 3 660 m. Tarifs, durée, itinéraire, dangers et à qui elle s'adresse.</p>
+    </div>
+    </section>
+    <article class="sg-trail">
+      <div class="l-content">
+        <div class="l-wrapper in-post" data-animate="fade-up">
+          <div class="l-post-content">
+            <div class="sg-trail__byline">
+              <a href="/fr/author/sgt/" rel="author" translate="no">Matt Gathu</a>
+              <span aria-hidden="true">&bull;</span>
+              <span>Mis à jour</span>
+              <time datetime="2027-01-01">1 janv. 2027</time>
+            </div>
+            <div class="pos-relative js-post-content">
+              <p>Elephant Hill est un sommet d'environ 3 660 m situé dans le sud des Aberdares. L'itinéraire habituel est une randonnée à la journée depuis la Njabini Forest Station : 19,5 km aller-retour par le même chemin, pour environ 1 100 m de dénivelé positif. Comptez 7 à 10 heures. Elle convient aux personnes qui randonnent déjà régulièrement et sont capables d'affronter une longue et raide montée en altitude. Ce n'est pas une bonne première randonnée.</p><p>J'ai gravi Elephant Hill à plusieurs reprises. La dernière fois, c'était le 8 juillet 2026, seul et avec un sac de camping d'environ 14 kg. Cette fois-là, j'ai dormi près du sommet avant de poursuivre la traversée du massif le lendemain.</p><h2 id="the-hike-at-a-glance">La randonnée en bref</h2>
+<!--kg-card-begin: html-->
+<table>
+  <tbody>
+    <tr><th scope="row">Distance</th><td>19,5 km, aller-retour</td></tr>
+    <tr><th scope="row">Dénivelé</th><td>Environ 1 100 m</td></tr>
+    <tr><th scope="row">Point culminant</th><td>Environ 3 660 m. Le panneau du sommet indique 12 000 ft.</td></tr>
+    <tr><th scope="row">Durée</th><td>7 à 10 heures, aller et retour</td></tr>
+    <tr><th scope="row">Difficulté</th><td>Difficile : longue, raide et en altitude</td></tr>
+    <tr><th scope="row">Départ et arrivée</th><td>Njabini Forest Station, environ 2 530 m</td></tr>
+    <tr><th scope="row">Tarif</th><td>KES 232 par jour pour les citoyens kenyans, Kenya Forest Service (KFS), juillet 2026</td></tr>
+    <tr><th scope="row">Guide</th><td>Conseillé si vous ne connaissez pas l'itinéraire. Des randonneurs s'y sont déjà perdus.</td></tr>
+    <tr><th scope="row">Eau</th><td>À emporter en totalité</td></tr>
+  </tbody>
+</table>
+<!--kg-card-end: html-->
+<figure class="kg-card kg-image-card"><picture><source type="image/webp" srcset="/content/images/size/w600/format/webp/2027/01/elephant-hill/route-map.jpg.webp 600w, /content/images/size/w1000/format/webp/2027/01/elephant-hill/route-map.jpg.webp 1000w, /content/images/size/w1600/format/webp/2027/01/elephant-hill/route-map.jpg.webp 1600w, /content/images/format/webp/2027/01/elephant-hill/route-map.jpg.webp 2002w" sizes="(min-width: 720px) 720px"><img src="https://savannaguides.com/content/images/size/w1000/2027/01/elephant-hill/route-map.jpg" class="kg-image" alt="Carte du sentier partant de la Njabini Forest Station vers le nord-est jusqu'à la bambouseraie, puis vers le nord en passant par le Point of Despair et The Tail jusqu'à Elephant Hill" loading="lazy" width="2000" height="1862" srcset="https://savannaguides.com/content/images/size/w600/2027/01/elephant-hill/route-map.jpg 600w, https://savannaguides.com/content/images/size/w1000/2027/01/elephant-hill/route-map.jpg 1000w, https://savannaguides.com/content/images/size/w1600/2027/01/elephant-hill/route-map.jpg 1600w, https://savannaguides.com/content/images/2027/01/elephant-hill/route-map.jpg 2002w" sizes="(min-width: 720px) 720px"></picture></figure><h2 id="the-route">L'itinéraire</h2><p><strong>Piste forestière et grands arbres, de 0 à 5 km.</strong> Depuis la station, vous montez en pente douce sur environ 5 km, d'abord par une piste forestière, puis par un sentier entre de grands arbres. C'est la partie facile. Elle représente environ 400 m de dénivelé.</p><p><strong>La bambouseraie, à partir de 5 km.</strong> Vers 2 930 m, le sentier pénètre dans les bambous et se fait plus raide. En juillet, il était boueux par endroits, mais je suis passé sans difficulté.</p><figure class="kg-card kg-image-card"><img src="https://savannaguides.com/content/images/size/w1000/2027/01/elephant-hill/bamboo.jpg" class="kg-image" alt="Un large sentier tapissé de feuilles de bambou sèches, entre deux murs de grands bambous" loading="lazy" width="1500" height="2000" srcset="https://savannaguides.com/content/images/size/w600/2027/01/elephant-hill/bamboo.jpg 600w, https://savannaguides.com/content/images/size/w1000/2027/01/elephant-hill/bamboo.jpg 1000w, https://savannaguides.com/content/images/2027/01/elephant-hill/bamboo.jpg 1500w" sizes="(min-width: 720px) 720px"></figure><p><strong>Le Point of Despair, 7 km.</strong> Les randonneurs l'appellent aussi Desperado. C'est une halte située vers 3 250 m, juste au-dessus des bambous, où je me suis arrêté pour déjeuner. La montée la plus raide vient ensuite : environ 260 m de dénivelé sur un peu plus de 1 km, sur de la terre nue et des rochers, entre des bruyères arborescentes géantes.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2027/01/elephant-hill/rocky-path.jpg" class="kg-image" alt="Un sentier raide de terre nue et de rochers montant près d'un arbre mort et de bruyères géantes" loading="lazy" width="1500" height="2000" srcset="https://savannaguides.com/content/images/size/w600/2027/01/elephant-hill/rocky-path.jpg 600w, https://savannaguides.com/content/images/size/w1000/2027/01/elephant-hill/rocky-path.jpg 1000w, https://savannaguides.com/content/images/2027/01/elephant-hill/rocky-path.jpg 1500w" sizes="(min-width: 720px) 720px"><figcaption>Entre le Point of Despair et The Tail.</figcaption></figure><p><strong>The Tail, 8 km.</strong> Un panneau signale ce point à 3 513 m. Les arbres s'arrêtent ici, et vous suivez une crête dégagée sur les 1,5 derniers kilomètres. La montée est plus facile, mais il n'y a aucun abri contre le vent ou la pluie.</p><figure class="kg-card kg-image-card"><img src="https://savannaguides.com/content/images/size/w1000/2027/01/elephant-hill/the-tail.jpg" class="kg-image" alt="Un panneau brun-rouge indiquant « The Tail, altitude 3 513 m, ne jetez pas de déchets », parmi des arbustes et des fleurs rouges" loading="lazy" width="2000" height="1500" srcset="https://savannaguides.com/content/images/size/w600/2027/01/elephant-hill/the-tail.jpg 600w, https://savannaguides.com/content/images/size/w1000/2027/01/elephant-hill/the-tail.jpg 1000w, https://savannaguides.com/content/images/size/w1600/2027/01/elephant-hill/the-tail.jpg 1600w, https://savannaguides.com/content/images/2027/01/elephant-hill/the-tail.jpg 2000w" sizes="(min-width: 720px) 720px"></figure><p><strong>Le sommet, 9,7 km.</strong> Le sommet n'est que roche nue et herbe rase, avec un grand panneau en bois. Le retour se fait par le même chemin.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img src="https://savannaguides.com/content/images/size/w1000/2027/01/elephant-hill/summit-board.jpg" class="kg-image" alt="Un panneau en bois sur deux poteaux indiquant « Aberdare National Park, Elephant Hill Summit », devant une colline boisée sombre" loading="lazy" width="1500" height="2000" srcset="https://savannaguides.com/content/images/size/w600/2027/01/elephant-hill/summit-board.jpg 600w, https://savannaguides.com/content/images/size/w1000/2027/01/elephant-hill/summit-board.jpg 1000w, https://savannaguides.com/content/images/2027/01/elephant-hill/summit-board.jpg 1500w" sizes="(min-width: 720px) 720px"><figcaption>Le panneau du sommet à six heures et demie.</figcaption></figure>
+<!--kg-card-begin: html-->
+<div class="sg-trail-app">
+<a class="sg-ticket" href="https://savannaguides.com/links/trails/ke-elephant-hill" aria-label="Ouvrir Elephant Hill dans l'application Savanna Guides">
+  <span class="sg-ticket__main">
+    <span class="sg-ticket__head">
+      <span class="sg-ticket__kicker">Application Savanna Guides · Sentier</span>
+      <span class="sg-ticket__serial">KE · Aberdares</span>
+    </span>
+    <span class="sg-ticket__title">Elephant Hill</span>
+    <span class="sg-ticket__fields">
+      <span class="sg-ticket__field"><span class="sg-ticket__label">Distance</span><span class="sg-ticket__value">19,5 km</span></span>
+      <span class="sg-ticket__field"><span class="sg-ticket__label">Dénivelé positif</span><span class="sg-ticket__value">1 085 m</span></span>
+      <span class="sg-ticket__field"><span class="sg-ticket__label">Itinéraire</span><span class="sg-ticket__value">Aller-retour</span></span>
+      <span class="sg-ticket__field"><span class="sg-ticket__label">Départ</span><span class="sg-ticket__value">Njabini</span></span>
+    </span>
+    <span class="sg-ticket__note">Téléchargez gratuitement ce sentier pour l'utiliser hors ligne. Il comprend la trace GPS et les points de passage.</span>
+  </span>
+  <span class="sg-ticket__stub">
+    <span class="sg-ticket__action">Ouvrir le sentier</span>
+    <span class="sg-ticket__barcode" aria-hidden="true"></span>
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
+  </span>
+</a>
+<figure class="sg-trail-app__qr"><img src="https://savannaguides.com/content/images/2027/01/elephant-hill/app-qr.svg" width="132" height="132" loading="lazy" alt="QR code du sentier d'Elephant Hill dans l'application Savanna Guides"><figcaption>Scannez pour ouvrir le sentier sur votre téléphone.</figcaption></figure>
+</div>
+<!--kg-card-end: html-->
+<h2 id="how-it-went">Mon expérience</h2><p>J'ai quitté la station vers onze heures sous un ciel bleu. Lorsque j'ai atteint les bruyères, les nuages avaient envahi les arbres. Je suis arrivé au panneau du sommet à six heures et demie, plus de sept heures après mon départ. La lenteur s'expliquait par le poids du sac, et j'étais heureux d'y être parvenu.</p><p>Ce soir-là, les nuages s'étendaient sous la crête. J'ai planté ma tente juste sous le sommet, à l'abri du vent.</p><p>Ne suivez pas mon exemple pour l'heure de départ. Cela n'a fonctionné que parce que je ne redescendais pas le jour même.</p><h2 id="hazards">Dangers</h2><ul><li><strong>Se perdre.</strong> Des randonneurs se sont déjà égarés sur cette montagne. Faites appel à un guide si vous ne connaissez pas l'itinéraire, et enregistrez-le sur votre téléphone.</li><li><strong>Manquer de lumière.</strong> Partez au plus tard à sept heures du matin. Si la randonnée vous prend dix heures, vous serez de retour à dix-sept heures. Emportez une lampe frontale.</li><li><strong>Froid, vent et nuages.</strong> Le temps change rapidement au-dessus de la limite des arbres. Prévoyez une couche chaude et une veste de pluie, même par une matinée dégagée.</li><li><strong>Terrain glissant.</strong> Les bambous et la terre raide qui les surplombe sont plus délicats à la descente, quand la fatigue se fait sentir. Portez des chaussures offrant une bonne adhérence.</li><li><strong>Altitude.</strong> Vous dépassez les 3 600 m en une seule journée. En cas de violent mal de tête ou de nausée, redescendez.</li><li><strong>Buffles.</strong> Ils vivent dans ces forêts. Renseignez-vous à la station sur les observations récentes.</li><li><strong>Pas de réseau sur certaines portions du parcours.</strong> Informez quelqu'un de votre programme avant de partir.</li></ul><h2 id="fees-and-access">Tarifs et accès</h2><p>Vous payez les droits au KFS à la Njabini Forest Station, avant le départ. En juillet 2026, j'ai payé le tarif citoyen de KES 232 par jour. Je ne connais pas les tarifs pour les résidents et les non-résidents.</p><p>Le panneau du sommet indique « Aberdare National Park », et le parc applique ses propres tarifs. Je n'ai payé que le droit d'accès à la forêt. Demandez à la station si vous devez également payer le parc.</p><p>Un guide est conseillé, car des randonneurs se sont déjà perdus. J'ai marché sans guide parce que je connaissais l'itinéraire. Certains voyagistes affirment qu'une escorte armée est obligatoire, d'autres qu'elle est facultative. Je n'en avais pas. Renseignez-vous à la station avant de partir.</p><p>Les tarifs et les règles évoluent. Vérifiez-les auprès du Kenya Forest Service avant votre voyage.</p><h2 id="getting-there">Y aller</h2><p>La randonnée commence à la Njabini Forest Station, à la sortie de la ville de Njabini, dans le comté de Nyandarua.</p><ul><li><strong>En matatu :</strong> j'ai pris un matatu de Nairobi à Njabini, puis un boda boda (moto-taxi) jusqu'à la station.</li><li><strong>En voiture :</strong> vous pouvez vous rendre en voiture jusqu'à la station, où se trouve un parking. Les voyagistes estiment le trajet depuis Nairobi à environ deux heures.</li></ul><h2 id="before-you-go">Avant de partir</h2><ul><li><strong>Saison :</strong> janvier, février et de juillet à septembre sont généralement les meilleurs mois. Après de fortes pluies, la bambouseraie est un véritable bourbier.</li><li><strong>Eau :</strong> emportez au moins 3 L. J'ai transporté toute mon eau, sans compter en trouver en chemin.</li><li><strong>Nourriture :</strong> prévoyez un déjeuner et des en-cas. Le Point of Despair est un bon endroit pour manger avant la partie raide.</li></ul><h2 id="going-further">Aller plus loin</h2><p>Les randonneurs aguerris poursuivent d'Elephant Hill jusqu'au Mount Kinangop, à 3 906 m, et reviennent le jour même. Cela représente 28 km et 12 à 14 heures de marche. <a href="https://savannaguides.com/links/trails/ke-elephant-hill-mount-kinangop">Ouvrir Elephant Hill et Mount Kinangop dans l'application</a>.</p><p>J'ai plutôt traversé d'Elephant Hill à Mutarakwa. Cette marche est racontée dans <a href="https://savannaguides.com/fr/2026-hiking-season/">La saison de randonnée 2026</a>. Pour une autre randonnée dans les Aberdares, lisez <a href="https://savannaguides.com/fr/hiking-mount-satima-via-dragons-teeth/">Satima sous la pluie</a>.</p><div class="kg-card kg-button-card kg-align-left"><a href="https://savannaguides.com/links/trails/ke-elephant-hill" class="kg-btn kg-btn-accent">Téléchargez gratuitement ce sentier pour une utilisation hors ligne</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+</main>
+
+
+
+      
+<div class="m-search js-search" role="dialog" aria-modal="true" aria-label="Rechercher" data-i18n="Search" data-i18n-attr="aria-label">
+  <button class="m-icon-button outlined as-close-search js-close-search" aria-label="Fermer la recherche" data-i18n="Close search" data-i18n-attr="aria-label">
+    <span class="icon-close" aria-hidden="true"></span>
+  </button>
+  <div class="m-search__content">
+    <form class="m-search__form">
+      <div class="pos-relative">
+        <span class="icon-search m-search-icon" aria-hidden="true"></span>
+        <label for="search-input" class="sr-only" data-i18n="Type to search">
+          Tapez pour rechercher
+        </label>
+        <input id="search-input" type="text" class="m-input in-search js-input-search" placeholder="Tapez pour rechercher" data-i18n="Type to search" data-i18n-attr="placeholder">
+      </div>
+    </form>
+    <div class="js-search-results hide"></div>
+    <p class="m-not-found align-center hide js-no-results" data-i18n="No results for your search, try something different.">
+      Aucun résultat pour votre recherche. Essayez autre chose.
+    </p>
+  </div>
+</div>
+
+    
+<footer class="m-footer">
+  <div class="m-footer__content">
+    <nav class="m-footer-social">
+      <a href="https://savannaguides.com/rss" aria-label="RSS">
+        <span class="icon-rss" aria-hidden="true"></span>
+      </a>
+    </nav>
+    <p class="m-footer-copyright">
+      <span>Savanna Guides © 2027</span>
+    </p>
+
+  </div>
+</footer>
+    <script defer src="/assets/js/manifest.js?v=488ed24f2b"></script>
+    <script defer src="/assets/js/vendor.js?v=488ed24f2b"></script>
+    <script defer src="/assets/js/app.js?v=488ed24f2b"></script>
+    <script defer src="/assets/js/app-taps.js?v=488ed24f2b"></script>
+
+      <script defer src="/assets/js/page.js?v=488ed24f2b"></script>
+
+
+    
+  </body>
+</html>
